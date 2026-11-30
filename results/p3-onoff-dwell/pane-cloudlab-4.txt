@@ -1,0 +1,1929 @@
+slow-path       	ratio: 0.00
+
+
+sending report for episode 447, reportSequence=447500
+notify learning agent for episode 447, exchangeSequence=447600
+epoch: 447, received next protocol: hotstuff
+[EPISODE REPORT] episode 447: protocol = hotstuff , throughput = 12916.51req/s ,
+ episode time = 0.7742027s, overall time = 790.9019728302956s , time-ms = 179602
+2801111
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  447
+{3} processCheckpoints, checkpointNum:  447
+{3} Update last stable checkpoint to  447
+{3} processCheckpoints, checkpointNum:  447
+sending report for episode 448, reportSequence=448500
+notify learning agent for episode 448, exchangeSequence=448600
+epoch: 448, received next protocol: hotstuff
+[EPISODE REPORT] episode 448: protocol = hotstuff , throughput = 12567.43req/s ,
+ episode time = 0.7957079s, overall time = 791.6976807117462s , time-ms = 179602
+2801907
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  448
+{3} Update last stable checkpoint to  448
+{3} processCheckpoints, checkpointNum:  448
+{3} processCheckpoints, checkpointNum:  448
+sending report for episode 449, reportSequence=449500
+notify learning agent for episode 449, exchangeSequence=449600
+epoch: 449, received next protocol: hotstuff
+[EPISODE REPORT] episode 449: protocol = hotstuff , throughput = 12285.75req/s ,
+ episode time = 0.8139513s, overall time = 792.5116320252419s , time-ms = 179602
+2802721
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  449
+{3} processCheckpoints, checkpointNum:  449
+{3} Update last stable checkpoint to  449
+{3} processCheckpoints, checkpointNum:  449
+sending report for episode 450, reportSequence=450500
+notify learning agent for episode 450, exchangeSequence=450600
+epoch: 450, received next protocol: hotstuff
+[EPISODE REPORT] episode 450: protocol = hotstuff , throughput = 12300.62req/s ,
+ episode time = 0.81296706s, overall time = 793.3245990872383s , time-ms = 17960
+22803534
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  450
+{3} processCheckpoints, checkpointNum:  450
+{3} Update last stable checkpoint to  450
+{3} processCheckpoints, checkpointNum:  450
+02:13:23.743  Sending benchmark results to server.
+02:13:23.744  -- Node 3
+block-execute   	avg: 16.04ms, max: 67.99ms, count: 3819
+current-episode 	value: 451
+current-protocol	value: hotstuff
+in-dark			value: false
+last-executed-sequence	num: 451262
+message-process 	avg: 5.13ms, max: 40.23ms, count: 23861
+proposal (since-start)	count: 11050
+request-queue   	avg: 20.70ms, max: 55.38ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 451, reportSequence=451500
+notify learning agent for episode 451, exchangeSequence=451600
+epoch: 451, received next protocol: hotstuff
+[EPISODE REPORT] episode 451: protocol = hotstuff , throughput = 13052.62req/s ,
+ episode time = 0.7661295s, overall time = 794.0907285809517s , time-ms = 179602
+2804301
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  451
+{3} processCheckpoints, checkpointNum:  451
+{3} Update last stable checkpoint to  451
+{3} processCheckpoints, checkpointNum:  451
+sending report for episode 452, reportSequence=452500
+notify learning agent for episode 452, exchangeSequence=452600
+epoch: 452, received next protocol: hotstuff
+[EPISODE REPORT] episode 452: protocol = hotstuff , throughput = 12788.70req/s ,
+ episode time = 0.7819402s, overall time = 794.8726688027382s , time-ms = 179602
+2805083
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  452
+{3} processCheckpoints, checkpointNum:  452
+{3} Update last stable checkpoint to  452
+{3} processCheckpoints, checkpointNum:  452
+sending report for episode 453, reportSequence=453500
+notify learning agent for episode 453, exchangeSequence=453600
+epoch: 453, received next protocol: hotstuff
+[EPISODE REPORT] episode 453: protocol = hotstuff , throughput = 13438.50req/s ,
+ episode time = 0.7441305s, overall time = 795.6167992949486s , time-ms = 179602
+2805827
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  453
+{3} processCheckpoints, checkpointNum:  453
+{3} Update last stable checkpoint to  453
+{3} processCheckpoints, checkpointNum:  453
+sending report for episode 454, reportSequence=454500
+notify learning agent for episode 454, exchangeSequence=454600
+epoch: 454, received next protocol: hotstuff
+[EPISODE REPORT] episode 454: protocol = hotstuff , throughput = 12524.54req/s ,
+ episode time = 0.7984323s, overall time = 796.4152315855026s , time-ms = 179602
+2806626
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  454
+{3} processCheckpoints, checkpointNum:  454
+{3} Update last stable checkpoint to  454
+{3} processCheckpoints, checkpointNum:  454
+02:13:26.751  Sending benchmark results to server.
+02:13:26.754  -- Node 3
+block-execute   	avg: 14.22ms, max: 52.19ms, count: 3812
+current-episode 	value: 455
+current-protocol	value: hotstuff
+in-dark			value: false
+last-executed-sequence	num: 455146
+message-process 	avg: 5.59ms, max: 42.34ms, count: 23750
+proposal (since-start)	count: 12046
+request-queue   	avg: 22.21ms, max: 63.91ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 455, reportSequence=455500
+notify learning agent for episode 455, exchangeSequence=455600
+epoch: 455, received next protocol: hotstuff
+[EPISODE REPORT] episode 455: protocol = hotstuff , throughput = 13394.10req/s ,
+ episode time = 0.7465973s, overall time = 797.1618288755417s , time-ms = 179602
+2807372
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  455
+{3} processCheckpoints, checkpointNum:  455
+{3} Update last stable checkpoint to  455
+{3} processCheckpoints, checkpointNum:  455
+sending report for episode 456, reportSequence=456500
+notify learning agent for episode 456, exchangeSequence=456600
+epoch: 456, received next protocol: hotstuff
+[EPISODE REPORT] episode 456: protocol = hotstuff , throughput = 13030.69req/s ,
+ episode time = 0.7674193s, overall time = 797.9292481541634s , time-ms = 179602
+2808140
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  456
+{3} processCheckpoints, checkpointNum:  456
+{3} Update last stable checkpoint to  456
+{3} processCheckpoints, checkpointNum:  456
+sending report for episode 457, reportSequence=457500
+notify learning agent for episode 457, exchangeSequence=457600
+epoch: 457, received next protocol: hotstuff
+[EPISODE REPORT] episode 457: protocol = hotstuff , throughput = 13068.65req/s ,
+ episode time = 0.76519s, overall time = 798.6944381594658s , time-ms = 17960228
+08905
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  457
+{3} processCheckpoints, checkpointNum:  457
+{3} Update last stable checkpoint to  457
+{3} processCheckpoints, checkpointNum:  457
+sending report for episode 458, reportSequence=458500
+notify learning agent for episode 458, exchangeSequence=458600
+epoch: 458, received next protocol: hotstuff
+[EPISODE REPORT] episode 458: protocol = hotstuff , throughput = 12653.28req/s ,
+ episode time = 0.79030895s, overall time = 799.4847471117973s , time-ms = 17960
+22809696
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  458
+{3} Update last stable checkpoint to  458
+{3} processCheckpoints, checkpointNum:  458
+{3} processCheckpoints, checkpointNum:  458
+02:13:29.757  Sending benchmark results to server.
+02:13:29.757  -- Node 3
+block-execute   	avg: 15.75ms, max: 53.67ms, count: 3907
+current-episode 	value: 459
+current-protocol	value: hotstuff
+in-dark			value: false
+last-executed-sequence	num: 459049
+message-process 	avg: 4.55ms, max: 43.01ms, count: 24553
+proposal (since-start)	count: 13000
+request-queue   	avg: 19.98ms, max: 56.44ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 459, reportSequence=459500
+notify learning agent for episode 459, exchangeSequence=459600
+epoch: 459, received next protocol: hotstuff
+[EPISODE REPORT] episode 459: protocol = hotstuff , throughput = 13156.03req/s ,
+ episode time = 0.7601075s, overall time = 800.2448546290398s , time-ms = 179602
+2810456
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  459
+{3} processCheckpoints, checkpointNum:  459
+{3} Update last stable checkpoint to  459
+{3} processCheckpoints, checkpointNum:  459
+sending report for episode 460, reportSequence=460500
+notify learning agent for episode 460, exchangeSequence=460600
+epoch: 460, received next protocol: hotstuff
+[EPISODE REPORT] episode 460: protocol = hotstuff , throughput = 13037.95req/s ,
+ episode time = 0.76699173s, overall time = 801.0118463635445s , time-ms = 17960
+22811223
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  460
+{3} processCheckpoints, checkpointNum:  460
+{3} Update last stable checkpoint to  460
+{3} processCheckpoints, checkpointNum:  460
+sending report for episode 461, reportSequence=461500
+notify learning agent for episode 461, exchangeSequence=461600
+epoch: 461, received next protocol: hotstuff
+[EPISODE REPORT] episode 461: protocol = hotstuff , throughput = 13295.80req/s ,
+ episode time = 0.752117s, overall time = 801.763963341713s , time-ms = 17960228
+11975
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  461
+{3} processCheckpoints, checkpointNum:  461
+{3} Update last stable checkpoint to  461
+{3} processCheckpoints, checkpointNum:  461
+sending report for episode 462, reportSequence=462500
+notify learning agent for episode 462, exchangeSequence=462600
+epoch: 462, received next protocol: hotstuff
+[EPISODE REPORT] episode 462: protocol = hotstuff , throughput = 12918.29req/s ,
+ episode time = 0.77409637s, overall time = 802.5380597114563s , time-ms = 17960
+22812750
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  462
+{3} processCheckpoints, checkpointNum:  462
+{3} Update last stable checkpoint to  462
+{3} processCheckpoints, checkpointNum:  462
+02:13:32.766  Sending benchmark results to server.
+02:13:32.767  -- Node 3
+block-execute   	avg: 14.40ms, max: 43.61ms, count: 3890
+current-episode 	value: 463
+current-protocol	value: hotstuff
+in-dark			value: false
+last-executed-sequence	num: 463012
+message-process 	avg: 4.76ms, max: 41.17ms, count: 24187
+proposal (since-start)	count: 14000
+request-queue   	avg: 21.68ms, max: 64.43ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 463, reportSequence=463500
+notify learning agent for episode 463, exchangeSequence=463600
+epoch: 463, received next protocol: hotstuff
+[EPISODE REPORT] episode 463: protocol = hotstuff , throughput = 12700.03req/s ,
+ episode time = 0.7873995s, overall time = 803.3254591822624s , time-ms = 179602
+2813537
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  463
+{3} processCheckpoints, checkpointNum:  463
+{3} Update last stable checkpoint to  463
+{3} processCheckpoints, checkpointNum:  463
+sending report for episode 464, reportSequence=464500
+notify learning agent for episode 464, exchangeSequence=464600
+epoch: 464, received next protocol: hotstuff
+[EPISODE REPORT] episode 464: protocol = hotstuff , throughput = 13156.33req/s ,
+ episode time = 0.7600903s, overall time = 804.0855494737625s , time-ms = 179602
+2814298
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  464
+{3} processCheckpoints, checkpointNum:  464
+{3} Update last stable checkpoint to  464
+{3} processCheckpoints, checkpointNum:  464
+sending report for episode 465, reportSequence=465500
+notify learning agent for episode 465, exchangeSequence=465600
+epoch: 465, received next protocol: hotstuff
+[EPISODE REPORT] episode 465: protocol = hotstuff , throughput = 13122.25req/s ,
+ episode time = 0.76206464s, overall time = 804.8476141095161s , time-ms = 17960
+22815060
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  465
+{3} processCheckpoints, checkpointNum:  465
+{3} Update last stable checkpoint to  465
+{3} processCheckpoints, checkpointNum:  465
+sending report for episode 466, reportSequence=466500
+notify learning agent for episode 466, exchangeSequence=466600
+epoch: 466, received next protocol: hotstuff
+02:13:35.777  Sending benchmark results to server.
+02:13:35.778  -- Node 3
+block-execute   	avg: 15.38ms, max: 56.58ms, count: 3905
+current-episode 	value: 466
+current-protocol	value: hotstuff
+in-dark			value: false
+last-executed-sequence	num: 466942
+message-process 	avg: 5.53ms, max: 43.33ms, count: 24470
+proposal (since-start)	count: 14950
+request-queue   	avg: 21.56ms, max: 55.55ms
+slow-path       	ratio: 0.00
+
+
+[EPISODE REPORT] episode 466: protocol = hotstuff , throughput = 13220.74req/s ,
+ episode time = 0.7563872s, overall time = 805.6040012836456s , time-ms = 179602
+2815816
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  466
+{3} processCheckpoints, checkpointNum:  466
+{3} Update last stable checkpoint to  466
+{3} processCheckpoints, checkpointNum:  466
+sending report for episode 467, reportSequence=467500
+notify learning agent for episode 467, exchangeSequence=467600
+epoch: 467, received next protocol: hotstuff
+[EPISODE REPORT] episode 467: protocol = hotstuff , throughput = 12757.91req/s ,
+ episode time = 0.78382736s, overall time = 806.3878286480904s , time-ms = 17960
+22816600
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  467
+{3} processCheckpoints, checkpointNum:  467
+{3} Update last stable checkpoint to  467
+{3} processCheckpoints, checkpointNum:  467
+sending report for episode 468, reportSequence=468500
+notify learning agent for episode 468, exchangeSequence=468600
+epoch: 468, received next protocol: hotstuff
+[EPISODE REPORT] episode 468: protocol = hotstuff , throughput = 12251.29req/s ,
+ episode time = 0.81624043s, overall time = 807.2040690779686s , time-ms = 17960
+22817417
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  468
+{3} processCheckpoints, checkpointNum:  468
+{3} Update last stable checkpoint to  468
+{3} processCheckpoints, checkpointNum:  468
+sending report for episode 469, reportSequence=469500
+notify learning agent for episode 469, exchangeSequence=469600
+epoch: 469, received next protocol: hotstuff
+[EPISODE REPORT] episode 469: protocol = hotstuff , throughput = 12413.14req/s ,
+ episode time = 0.8055982s, overall time = 808.0096672773361s , time-ms = 179602
+2818222
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  469
+{3} processCheckpoints, checkpointNum:  469
+{3} Update last stable checkpoint to  469
+{3} processCheckpoints, checkpointNum:  469
+sending report for episode 470, reportSequence=470500
+notify learning agent for episode 470, exchangeSequence=470600
+epoch: 470, received next protocol: hotstuff
+02:13:38.780  Sending benchmark results to server.
+02:13:38.781  -- Node 3
+block-execute   	avg: 15.10ms, max: 52.03ms, count: 3858
+current-episode 	value: 470
+current-protocol	value: hotstuff
+in-dark			value: false
+last-executed-sequence	num: 470663
+message-process 	avg: 5.20ms, max: 37.47ms, count: 24206
+proposal (since-start)	count: 15900
+request-queue   	avg: 21.03ms, max: 67.61ms
+slow-path       	ratio: 0.00
+
+
+[EPISODE REPORT] episode 470: protocol = hotstuff , throughput = 12734.09req/s ,
+ episode time = 0.7852936s, overall time = 808.7949608564377s , time-ms = 179602
+2819008
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  470
+{3} processCheckpoints, checkpointNum:  470
+{3} Update last stable checkpoint to  470
+{3} processCheckpoints, checkpointNum:  470
+sending report for episode 471, reportSequence=471500
+notify learning agent for episode 471, exchangeSequence=471600
+epoch: 471, received next protocol: hotstuff
+[EPISODE REPORT] episode 471: protocol = hotstuff , throughput = 12921.70req/s ,
+ episode time = 0.7738919s, overall time = 809.5688527822495s , time-ms = 179602
+2819782
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  471
+{3} processCheckpoints, checkpointNum:  471
+{3} Update last stable checkpoint to  471
+{3} processCheckpoints, checkpointNum:  471
+sending report for episode 472, reportSequence=472500
+notify learning agent for episode 472, exchangeSequence=472600
+epoch: 472, received next protocol: hotstuff
+[EPISODE REPORT] episode 472: protocol = hotstuff , throughput = 12889.54req/s ,
+ episode time = 0.775823s, overall time = 810.3446757793427s , time-ms = 1796022
+820558
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  472
+{3} processCheckpoints, checkpointNum:  472
+{3} Update last stable checkpoint to  472
+{3} processCheckpoints, checkpointNum:  472
+sending report for episode 473, reportSequence=473500
+notify learning agent for episode 473, exchangeSequence=473600
+epoch: 473, received next protocol: hotstuff
+[EPISODE REPORT] episode 473: protocol = hotstuff , throughput = 13322.23req/s ,
+ episode time = 0.7506249s, overall time = 811.0953006744385s , time-ms = 179602
+2821309
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  473
+{3} processCheckpoints, checkpointNum:  473
+{3} Update last stable checkpoint to  473
+{3} processCheckpoints, checkpointNum:  473
+sending report for episode 474, reportSequence=474500
+notify learning agent for episode 474, exchangeSequence=474600
+02:13:41.788  Sending benchmark results to server.
+02:13:41.788  -- Node 3
+block-execute   	avg: 16.39ms, max: 47.56ms, count: 3799
+current-episode 	value: 474
+current-protocol	value: hotstuff
+in-dark			value: false
+last-executed-sequence	num: 474612
+message-process 	avg: 5.16ms, max: 39.90ms, count: 23735
+proposal (since-start)	count: 16900
+request-queue   	avg: 20.26ms, max: 63.57ms
+slow-path       	ratio: 0.00
+
+
+epoch: 474, received next protocol: hotstuff
+[EPISODE REPORT] episode 474: protocol = hotstuff , throughput = 13231.82req/s ,
+ episode time = 0.75575405s, overall time = 811.8510547280312s , time-ms = 17960
+22822065
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  474
+{3} processCheckpoints, checkpointNum:  474
+{3} Update last stable checkpoint to  474
+{3} processCheckpoints, checkpointNum:  474
+sending report for episode 475, reportSequence=475500
+notify learning agent for episode 475, exchangeSequence=475600
+epoch: 475, received next protocol: hotstuff
+[EPISODE REPORT] episode 475: protocol = hotstuff , throughput = 13083.20req/s ,
+ episode time = 0.76433897s, overall time = 812.6153936982155s , time-ms = 17960
+22822829
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  475
+{3} processCheckpoints, checkpointNum:  475
+{3} Update last stable checkpoint to  475
+{3} processCheckpoints, checkpointNum:  475
+sending report for episode 476, reportSequence=476500
+notify learning agent for episode 476, exchangeSequence=476600
+epoch: 476, received next protocol: hotstuff
+[EPISODE REPORT] episode 476: protocol = hotstuff , throughput = 12774.89req/s ,
+ episode time = 0.78278553s, overall time = 813.3981792330742s , time-ms = 17960
+22823612
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  476
+{3} processCheckpoints, checkpointNum:  476
+{3} Update last stable checkpoint to  476
+{3} processCheckpoints, checkpointNum:  476
+sending report for episode 477, reportSequence=477500
+notify learning agent for episode 477, exchangeSequence=477600
+epoch: 477, received next protocol: hotstuff
+[EPISODE REPORT] episode 477: protocol = hotstuff , throughput = 12808.59req/s ,
+ episode time = 0.7807259s, overall time = 814.1789051294327s , time-ms = 179602
+2824393
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  477
+{3} processCheckpoints, checkpointNum:  477
+{3} Update last stable checkpoint to  477
+{3} processCheckpoints, checkpointNum:  477
+sending report for episode 478, reportSequence=478500
+02:13:44.798  Sending benchmark results to server.
+02:13:44.798  -- Node 3
+block-execute   	avg: 14.07ms, max: 43.48ms, count: 3949
+current-episode 	value: 478
+current-protocol	value: hotstuff
+in-dark			value: false
+last-executed-sequence	num: 478541
+message-process 	avg: 4.06ms, max: 38.38ms, count: 24660
+proposal (since-start)	count: 17850
+request-queue   	avg: 22.17ms, max: 60.06ms
+slow-path       	ratio: 0.00
+
+
+notify learning agent for episode 478, exchangeSequence=478600
+epoch: 478, received next protocol: hotstuff
+[EPISODE REPORT] episode 478: protocol = hotstuff , throughput = 12981.20req/s ,
+ episode time = 0.77034456s, overall time = 814.9492496848106s , time-ms = 17960
+22825163
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  478
+{3} processCheckpoints, checkpointNum:  478
+{3} Update last stable checkpoint to  478
+{3} processCheckpoints, checkpointNum:  478
+sending report for episode 479, reportSequence=479500
+notify learning agent for episode 479, exchangeSequence=479600
+epoch: 479, received next protocol: hotstuff
+[EPISODE REPORT] episode 479: protocol = hotstuff , throughput = 12825.31req/s ,
+ episode time = 0.77970827s, overall time = 815.7289579510689s , time-ms = 17960
+22825943
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  479
+{3} processCheckpoints, checkpointNum:  479
+{3} Update last stable checkpoint to  479
+{3} processCheckpoints, checkpointNum:  479
+sending report for episode 480, reportSequence=480500
+notify learning agent for episode 480, exchangeSequence=480600
+epoch: 480, received next protocol: hotstuff
+[EPISODE REPORT] episode 480: protocol = hotstuff , throughput = 12757.93req/s ,
+ episode time = 0.7838262s, overall time = 816.5127841234207s , time-ms = 179602
+2826727
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  480
+{3} processCheckpoints, checkpointNum:  480
+{3} Update last stable checkpoint to  480
+{3} processCheckpoints, checkpointNum:  480
+sending report for episode 481, reportSequence=481500
+notify learning agent for episode 481, exchangeSequence=481600
+epoch: 481, received next protocol: hotstuff
+[EPISODE REPORT] episode 481: protocol = hotstuff , throughput = 13043.54req/s ,
+ episode time = 0.766663s, overall time = 817.2794471383095s , time-ms = 1796022
+827494
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  481
+{3} processCheckpoints, checkpointNum:  481
+{3} Update last stable checkpoint to  481
+{3} processCheckpoints, checkpointNum:  481
+02:13:47.800  Sending benchmark results to server.
+02:13:47.800  -- Node 3
+block-execute   	avg: 15.29ms, max: 61.43ms, count: 3871
+current-episode 	value: 482
+current-protocol	value: hotstuff
+in-dark			value: false
+last-executed-sequence	num: 482420
+message-process 	avg: 4.37ms, max: 29.03ms, count: 24154
+proposal (since-start)	count: 18850
+request-queue   	avg: 20.15ms, max: 51.92ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 482, reportSequence=482500
+notify learning agent for episode 482, exchangeSequence=482600
+epoch: 482, received next protocol: hotstuff
+[EPISODE REPORT] episode 482: protocol = hotstuff , throughput = 13169.07req/s ,
+ episode time = 0.75935525s, overall time = 818.0388023853302s , time-ms = 17960
+22828253
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  482
+{3} processCheckpoints, checkpointNum:  482
+{3} Update last stable checkpoint to  482
+{3} processCheckpoints, checkpointNum:  482
+sending report for episode 483, reportSequence=483500
+notify learning agent for episode 483, exchangeSequence=483600
+epoch: 483, received next protocol: hotstuff
+[EPISODE REPORT] episode 483: protocol = hotstuff , throughput = 13263.22req/s ,
+ episode time = 0.7539646s, overall time = 818.7927669882774s , time-ms = 179602
+2829008
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  483
+{3} processCheckpoints, checkpointNum:  483
+{3} Update last stable checkpoint to  483
+{3} processCheckpoints, checkpointNum:  483
+sending report for episode 484, reportSequence=484500
+notify learning agent for episode 484, exchangeSequence=484600
+epoch: 484, received next protocol: hotstuff
+[EPISODE REPORT] episode 484: protocol = hotstuff , throughput = 13230.54req/s ,
+ episode time = 0.755827s, overall time = 819.5485939979553s , time-ms = 1796022
+829764
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  484
+{3} processCheckpoints, checkpointNum:  484
+{3} Update last stable checkpoint to  484
+{3} processCheckpoints, checkpointNum:  484
+sending report for episode 485, reportSequence=485500
+notify learning agent for episode 485, exchangeSequence=485600
+epoch: 485, received next protocol: hotstuff
+[EPISODE REPORT] episode 485: protocol = hotstuff , throughput = 12856.61req/s ,
+ episode time = 0.77781016s, overall time = 820.3264041543007s , time-ms = 17960
+22830541
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  485
+{3} Update last stable checkpoint to  485
+{3} processCheckpoints, checkpointNum:  485
+{3} processCheckpoints, checkpointNum:  485
+02:13:50.807  Sending benchmark results to server.
+02:13:50.807  -- Node 3
+block-execute   	avg: 15.35ms, max: 60.40ms, count: 3928
+current-episode 	value: 486
+current-protocol	value: hotstuff
+in-dark			value: false
+last-executed-sequence	num: 486348
+message-process 	avg: 4.61ms, max: 31.35ms, count: 24596
+proposal (since-start)	count: 19850
+request-queue   	avg: 20.32ms, max: 51.80ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 486, reportSequence=486500
+notify learning agent for episode 486, exchangeSequence=486600
+epoch: 486, received next protocol: hotstuff
+[EPISODE REPORT] episode 486: protocol = hotstuff , throughput = 13197.18req/s ,
+ episode time = 0.75773764s, overall time = 821.0841417908669s , time-ms = 17960
+22831299
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  486
+{3} processCheckpoints, checkpointNum:  486
+{3} Update last stable checkpoint to  486
+{3} processCheckpoints, checkpointNum:  486
+sending report for episode 487, reportSequence=487500
+notify learning agent for episode 487, exchangeSequence=487600
+epoch: 487, received next protocol: hotstuff
+[EPISODE REPORT] episode 487: protocol = hotstuff , throughput = 13362.89req/s ,
+ episode time = 0.7483409s, overall time = 821.8324826955795s , time-ms = 179602
+2832048
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  487
+{3} processCheckpoints, checkpointNum:  487
+{3} Update last stable checkpoint to  487
+{3} processCheckpoints, checkpointNum:  487
+sending report for episode 488, reportSequence=488500
+notify learning agent for episode 488, exchangeSequence=488600
+epoch: 488, received next protocol: hotstuff
+[EPISODE REPORT] episode 488: protocol = hotstuff , throughput = 12230.30req/s ,
+ episode time = 0.81764114s, overall time = 822.65012383461s , time-ms = 1796022
+832866
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  488
+{3} processCheckpoints, checkpointNum:  488
+{3} Update last stable checkpoint to  488
+{3} processCheckpoints, checkpointNum:  488
+sending report for episode 489, reportSequence=489500
+notify learning agent for episode 489, exchangeSequence=489600
+epoch: 489, received next protocol: hotstuff
+[EPISODE REPORT] episode 489: protocol = hotstuff , throughput = 13066.92req/s ,
+ episode time = 0.76529133s, overall time = 823.4154151678085s , time-ms = 17960
+22833631
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  489
+{3} processCheckpoints, checkpointNum:  489
+{3} Update last stable checkpoint to  489
+{3} processCheckpoints, checkpointNum:  489
+02:13:53.815  Sending benchmark results to server.
+02:13:53.819  -- Node 3
+block-execute   	avg: 16.12ms, max: 57.90ms, count: 3918
+current-episode 	value: 490
+current-protocol	value: hotstuff
+in-dark			value: false
+last-executed-sequence	num: 490241
+message-process 	avg: 4.03ms, max: 25.76ms, count: 24335
+proposal (since-start)	count: 20800
+request-queue   	avg: 19.07ms, max: 53.88ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 490, reportSequence=490500
+notify learning agent for episode 490, exchangeSequence=490600
+epoch: 490, received next protocol: hotstuff
+[EPISODE REPORT] episode 490: protocol = hotstuff , throughput = 13059.61req/s ,
+ episode time = 0.76571965s, overall time = 824.1811348199844s , time-ms = 17960
+22834397
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  490
+{3} processCheckpoints, checkpointNum:  490
+{3} Update last stable checkpoint to  490
+{3} processCheckpoints, checkpointNum:  490
+sending report for episode 491, reportSequence=491500
+notify learning agent for episode 491, exchangeSequence=491600
+epoch: 491, received next protocol: hotstuff
+[EPISODE REPORT] episode 491: protocol = hotstuff , throughput = 12904.85req/s ,
+ episode time = 0.7749023s, overall time = 824.9560371041298s , time-ms = 179602
+2835172
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  491
+{3} processCheckpoints, checkpointNum:  491
+{3} Update last stable checkpoint to  491
+{3} processCheckpoints, checkpointNum:  491
+sending report for episode 492, reportSequence=492500
+notify learning agent for episode 492, exchangeSequence=492600
+epoch: 492, received next protocol: hotstuff
+[EPISODE REPORT] episode 492: protocol = hotstuff , throughput = 13257.26req/s ,
+ episode time = 0.75430375s, overall time = 825.7103408575058s , time-ms = 17960
+22835927
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  492
+{3} processCheckpoints, checkpointNum:  492
+{3} Update last stable checkpoint to  492
+{3} processCheckpoints, checkpointNum:  492
+sending report for episode 493, reportSequence=493500
+notify learning agent for episode 493, exchangeSequence=493600
+epoch: 493, received next protocol: hotstuff
+[EPISODE REPORT] episode 493: protocol = hotstuff , throughput = 12954.13req/s ,
+ episode time = 0.7719543s, overall time = 826.4822951555252s , time-ms = 179602
+2836699
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  493
+{3} processCheckpoints, checkpointNum:  493
+{3} Update last stable checkpoint to  493
+{3} processCheckpoints, checkpointNum:  493
+02:13:56.827  Sending benchmark results to server.
+02:13:56.830  -- Node 3
+block-execute   	avg: 16.28ms, max: 56.76ms, count: 3848
+current-episode 	value: 494
+current-protocol	value: hotstuff
+in-dark			value: false
+last-executed-sequence	num: 494148
+message-process 	avg: 5.48ms, max: 45.98ms, count: 23991
+proposal (since-start)	count: 21799
+request-queue   	avg: 21.51ms, max: 54.31ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 494, reportSequence=494500
+notify learning agent for episode 494, exchangeSequence=494600
+epoch: 494, received next protocol: hotstuff
+[EPISODE REPORT] episode 494: protocol = hotstuff , throughput = 13101.21req/s ,
+ episode time = 0.76328856s, overall time = 827.2455837130547s , time-ms = 17960
+22837462
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  494
+{3} processCheckpoints, checkpointNum:  494
+{3} Update last stable checkpoint to  494
+{3} processCheckpoints, checkpointNum:  494
+sending report for episode 495, reportSequence=495500
+notify learning agent for episode 495, exchangeSequence=495600
+epoch: 495, received next protocol: hotstuff
+[EPISODE REPORT] episode 495: protocol = hotstuff , throughput = 12922.96req/s ,
+ episode time = 0.7738168s, overall time = 828.019400537014s , time-ms = 1796022
+838236
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  495
+{3} processCheckpoints, checkpointNum:  495
+{3} Update last stable checkpoint to  495
+{3} processCheckpoints, checkpointNum:  495
+sending report for episode 496, reportSequence=496500
+notify learning agent for episode 496, exchangeSequence=496600
+epoch: 496, received next protocol: hotstuff
+[EPISODE REPORT] episode 496: protocol = hotstuff , throughput = 12863.96req/s ,
+ episode time = 0.77736545s, overall time = 828.7967659831047s , time-ms = 17960
+22839014
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  496
+{3} processCheckpoints, checkpointNum:  496
+{3} Update last stable checkpoint to  496
+{3} processCheckpoints, checkpointNum:  496
+sending report for episode 497, reportSequence=497500
+notify learning agent for episode 497, exchangeSequence=497600
+epoch: 497, received next protocol: hotstuff
+[EPISODE REPORT] episode 497: protocol = hotstuff , throughput = 13069.71req/s ,
+ episode time = 0.7651279s, overall time = 829.5618938803673s , time-ms = 179602
+2839779
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  497
+{3} processCheckpoints, checkpointNum:  497
+{3} Update last stable checkpoint to  497
+{3} processCheckpoints, checkpointNum:  497
+02:13:59.835  Sending benchmark results to server.
+02:13:59.835  -- Node 3
+block-execute   	avg: 15.51ms, max: 47.43ms, count: 3917
+current-episode 	value: 498
+current-protocol	value: hotstuff
+in-dark			value: false
+last-executed-sequence	num: 498049
+message-process 	avg: 4.04ms, max: 29.49ms, count: 24624
+proposal (since-start)	count: 22750
+request-queue   	avg: 20.65ms, max: 55.51ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 498, reportSequence=498500
+notify learning agent for episode 498, exchangeSequence=498600
+epoch: 498, received next protocol: hotstuff
+[EPISODE REPORT] episode 498: protocol = hotstuff , throughput = 13093.26req/s ,
+ episode time = 0.7637519s, overall time = 830.3256458044052s , time-ms = 179602
+2840543
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  498
+{3} processCheckpoints, checkpointNum:  498
+{3} Update last stable checkpoint to  498
+{3} processCheckpoints, checkpointNum:  498
+sending report for episode 499, reportSequence=499500
+notify learning agent for episode 499, exchangeSequence=499600
+epoch: 499, received next protocol: hotstuff
+[EPISODE REPORT] episode 499: protocol = hotstuff , throughput = 13065.53req/s ,
+ episode time = 0.765373s, overall time = 831.0910187959671s , time-ms = 1796022
+841308
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  499
+{3} processCheckpoints, checkpointNum:  499
+{3} Update last stable checkpoint to  499
+{3} processCheckpoints, checkpointNum:  499
+sending report for episode 500, reportSequence=500500
+notify learning agent for episode 500, exchangeSequence=500600
+epoch: 500, received next protocol: hotstuff
+[EPISODE REPORT] episode 500: protocol = hotstuff , throughput = 13237.59req/s ,
+ episode time = 0.7554243s, overall time = 831.8464431166649s , time-ms = 179602
+2842064
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  500
+{3} processCheckpoints, checkpointNum:  500
+{3} Update last stable checkpoint to  500
+{3} processCheckpoints, checkpointNum:  500
+sending report for episode 501, reportSequence=501500
+notify learning agent for episode 501, exchangeSequence=501600
+epoch: 501, received next protocol: hotstuff
+[EPISODE REPORT] episode 501: protocol = hotstuff , throughput = 13186.31req/s ,
+ episode time = 0.75836205s, overall time = 832.6048051714897s , time-ms = 17960
+22842822
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  501
+{3} processCheckpoints, checkpointNum:  501
+{3} Update last stable checkpoint to  501
+{3} processCheckpoints, checkpointNum:  501
+02:14:02.835  Sending benchmark results to server.
+02:14:02.836  -- Node 3
+block-execute   	avg: 17.24ms, max: 49.88ms, count: 3907
+current-episode 	value: 502
+current-protocol	value: hotstuff
+in-dark			value: false
+last-executed-sequence	num: 502002
+message-process 	avg: 5.12ms, max: 31.37ms, count: 24397
+proposal (since-start)	count: 23750
+request-queue   	avg: 19.91ms, max: 56.36ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 502, reportSequence=502500
+notify learning agent for episode 502, exchangeSequence=502600
+epoch: 502, received next protocol: hotstuff
+[EPISODE REPORT] episode 502: protocol = hotstuff , throughput = 12674.00req/s ,
+ episode time = 0.7890168s, overall time = 833.3938219547272s , time-ms = 179602
+2843611
+{3} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+{3} processCheckpoints, checkpointNum:  502
+{3} Update last stable checkpoint to  502
+{3} processCheckpoints, checkpointNum:  502
+{3} processCheckpoints, checkpointNum:  502
+sending report for episode 503, reportSequence=503500
+notify learning agent for episode 503, exchangeSequence=503600
+epoch: 503, received next protocol: pbft
+[EPISODE REPORT] episode 503: protocol = hotstuff , throughput = 12985.43req/s ,
+ episode time = 0.77009374s, overall time = 834.1639156937599s , time-ms = 17960
+22844382
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  503
+{3} processCheckpoints, checkpointNum:  503
+{3} Update last stable checkpoint to  503
+{3} processCheckpoints, checkpointNum:  503
+sending report for episode 504, reportSequence=504500
+notify learning agent for episode 504, exchangeSequence=504600
+epoch: 504, received next protocol: pbft
+[EPISODE REPORT] episode 504: protocol = pbft , throughput = 9041.71req/s , epis
+ode time = 1.1059852s, overall time = 835.2699008584023s , time-ms = 17960228454
+88
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  504
+{3} processCheckpoints, checkpointNum:  504
+{3} Update last stable checkpoint to  504
+{3} processCheckpoints, checkpointNum:  504
+02:14:05.835  Sending benchmark results to server.
+02:14:05.836  -- Node 3
+block-execute   	avg: 15.75ms, max: 49.66ms, count: 3896
+current-episode 	value: 505
+current-protocol	value: pbft
+in-dark			value: false
+last-executed-sequence	num: 505353
+message-process 	avg: 4.64ms, max: 36.23ms, count: 24382
+proposal (since-start)	count: 24250
+request-queue   	avg: 20.29ms, max: 50.43ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 505, reportSequence=505500
+notify learning agent for episode 505, exchangeSequence=505600
+epoch: 505, received next protocol: pbft
+[EPISODE REPORT] episode 505: protocol = pbft , throughput = 10085.76req/s , epi
+sode time = 0.9914965s, overall time = 836.2613973617554s , time-ms = 1796022846
+479
+{3} nextProtocol = pbft
+{3} processCheckpoints, checkpointNum:  505
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  505
+{3} Update last stable checkpoint to  505
+{3} processCheckpoints, checkpointNum:  505
+sending report for episode 506, reportSequence=506500
+notify learning agent for episode 506, exchangeSequence=506600
+epoch: 506, received next protocol: pbft
+[EPISODE REPORT] episode 506: protocol = pbft , throughput = 10160.44req/s , epi
+sode time = 0.9842092s, overall time = 837.2456065416336s , time-ms = 1796022847
+464
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  506
+{3} processCheckpoints, checkpointNum:  506
+{3} Update last stable checkpoint to  506
+{3} processCheckpoints, checkpointNum:  506
+sending report for episode 507, reportSequence=507500
+notify learning agent for episode 507, exchangeSequence=507600
+epoch: 507, received next protocol: pbft
+[EPISODE REPORT] episode 507: protocol = pbft , throughput = 10080.45req/s , epi
+sode time = 0.9920192s, overall time = 838.2376257181168s , time-ms = 1796022848
+456
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  507
+{3} processCheckpoints, checkpointNum:  507
+{3} Update last stable checkpoint to  507
+{3} processCheckpoints, checkpointNum:  507
+02:14:08.837  Sending benchmark results to server.
+02:14:08.837  -- Node 3
+block-execute   	avg: 1.50ms, max: 28.57ms, count: 2961
+current-episode 	value: 508
+current-protocol	value: pbft
+in-dark			value: false
+last-executed-sequence	num: 508361
+message-process 	avg: 494.13us, max: 12.91ms, count: 17906
+proposal (since-start)	count: 24250
+request-queue   	avg: 47.73ms, max: 113.59ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 508, reportSequence=508500
+notify learning agent for episode 508, exchangeSequence=508600
+epoch: 508, received next protocol: pbft
+{3} processCheckpoints, checkpointNum:  508
+[EPISODE REPORT] episode 508: protocol = pbft , throughput = 9993.80req/s , epis
+ode time = 1.0006204s, overall time = 839.2382460832596s , time-ms = 17960228494
+57
+{3} processCheckpoints, checkpointNum:  508
+{3} Update last stable checkpoint to  508
+{3} nextProtocol = pbft
+{3} processCheckpoints, checkpointNum:  508
+leader mode set to be stable for the next episode
+sending report for episode 509, reportSequence=509500
+notify learning agent for episode 509, exchangeSequence=509600
+epoch: 509, received next protocol: pbft
+[EPISODE REPORT] episode 509: protocol = pbft , throughput = 9935.57req/s , epis
+ode time = 1.006485s, overall time = 840.2447310686111s , time-ms = 179602285046
+3
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  509
+{3} processCheckpoints, checkpointNum:  509
+{3} Update last stable checkpoint to  509
+{3} processCheckpoints, checkpointNum:  509
+sending report for episode 510, reportSequence=510500
+notify learning agent for episode 510, exchangeSequence=510600
+epoch: 510, received next protocol: pbft
+[EPISODE REPORT] episode 510: protocol = pbft , throughput = 10022.96req/s , epi
+sode time = 0.9977091s, overall time = 841.2424401640892s , time-ms = 1796022851
+461
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  510
+{3} processCheckpoints, checkpointNum:  510
+{3} Update last stable checkpoint to  510
+{3} processCheckpoints, checkpointNum:  510
+02:14:11.844  Sending benchmark results to server.
+02:14:11.844  -- Node 3
+block-execute   	avg: 545.21us, max: 10.39ms, count: 3004
+current-episode 	value: 511
+current-protocol	value: pbft
+in-dark			value: false
+last-executed-sequence	num: 511384
+message-process 	avg: 271.93us, max: 10.07ms, count: 18024
+proposal (since-start)	count: 24250
+request-queue   	avg: 47.87ms, max: 69.74ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 511, reportSequence=511500
+notify learning agent for episode 511, exchangeSequence=511600
+epoch: 511, received next protocol: pbft
+[EPISODE REPORT] episode 511: protocol = pbft , throughput = 10065.11req/s , epi
+sode time = 0.9935313s, overall time = 842.2359714508057s , time-ms = 1796022852
+455
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  511
+{3} processCheckpoints, checkpointNum:  511
+{3} Update last stable checkpoint to  511
+{3} processCheckpoints, checkpointNum:  511
+sending report for episode 512, reportSequence=512500
+notify learning agent for episode 512, exchangeSequence=512600
+epoch: 512, received next protocol: pbft
+{3} processCheckpoints, checkpointNum:  512
+[EPISODE REPORT] episode 512: protocol = pbft , throughput = 10016.34req/s , epi
+sode time = 0.9983683s, overall time = 843.2343397736549s , time-ms = 1796022853
+453
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  512
+{3} Update last stable checkpoint to  512
+{3} processCheckpoints, checkpointNum:  512
+sending report for episode 513, reportSequence=513500
+notify learning agent for episode 513, exchangeSequence=513600
+epoch: 513, received next protocol: pbft
+[EPISODE REPORT] episode 513: protocol = pbft , throughput = 9827.17req/s , epis
+ode time = 1.0175867s, overall time = 844.2519264817238s , time-ms = 17960228544
+71
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  513
+{3} processCheckpoints, checkpointNum:  513
+{3} Update last stable checkpoint to  513
+{3} processCheckpoints, checkpointNum:  513
+02:14:14.847  Sending benchmark results to server.
+02:14:14.847  -- Node 3
+block-execute   	avg: 555.21us, max: 6.32ms, count: 3019
+current-episode 	value: 514
+current-protocol	value: pbft
+in-dark			value: false
+last-executed-sequence	num: 514386
+message-process 	avg: 272.72us, max: 5.37ms, count: 18112
+proposal (since-start)	count: 24250
+request-queue   	avg: 47.62ms, max: 68.43ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 514, reportSequence=514500
+notify learning agent for episode 514, exchangeSequence=514600
+epoch: 514, received next protocol: pbft
+[EPISODE REPORT] episode 514: protocol = pbft , throughput = 10068.41req/s , epi
+sode time = 0.9932053s, overall time = 845.245131790638s , time-ms = 17960228554
+65
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  514
+{3} processCheckpoints, checkpointNum:  514
+{3} Update last stable checkpoint to  514
+{3} processCheckpoints, checkpointNum:  514
+sending report for episode 515, reportSequence=515500
+notify learning agent for episode 515, exchangeSequence=515600
+epoch: 515, received next protocol: pbft
+[EPISODE REPORT] episode 515: protocol = pbft , throughput = 10043.71req/s , epi
+sode time = 0.99564844s, overall time = 846.2407802343369s , time-ms = 179602285
+6460
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  515
+{3} processCheckpoints, checkpointNum:  515
+{3} Update last stable checkpoint to  515
+{3} processCheckpoints, checkpointNum:  515
+sending report for episode 516, reportSequence=516500
+notify learning agent for episode 516, exchangeSequence=516600
+epoch: 516, received next protocol: pbft
+[EPISODE REPORT] episode 516: protocol = pbft , throughput = 10118.09req/s , epi
+sode time = 0.9883289s, overall time = 847.229109108448s , time-ms = 17960228574
+49
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  516
+{3} processCheckpoints, checkpointNum:  516
+{3} Update last stable checkpoint to  516
+{3} processCheckpoints, checkpointNum:  516
+02:14:17.856  Sending benchmark results to server.
+02:14:17.856  -- Node 3
+block-execute   	avg: 548.96us, max: 4.27ms, count: 2996
+current-episode 	value: 517
+current-protocol	value: pbft
+in-dark			value: false
+last-executed-sequence	num: 517423
+message-process 	avg: 266.43us, max: 5.19ms, count: 17977
+proposal (since-start)	count: 24250
+request-queue   	avg: 47.77ms, max: 74.37ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 517, reportSequence=517500
+notify learning agent for episode 517, exchangeSequence=517600
+epoch: 517, received next protocol: pbft
+[EPISODE REPORT] episode 517: protocol = pbft , throughput = 9857.17req/s , epis
+ode time = 1.0144897s, overall time = 848.2435987591743s , time-ms = 17960228584
+64
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  517
+{3} processCheckpoints, checkpointNum:  517
+{3} Update last stable checkpoint to  517
+{3} processCheckpoints, checkpointNum:  517
+sending report for episode 518, reportSequence=518500
+notify learning agent for episode 518, exchangeSequence=518600
+epoch: 518, received next protocol: pbft
+[EPISODE REPORT] episode 518: protocol = pbft , throughput = 10064.26req/s , epi
+sode time = 0.9936152s, overall time = 849.2372139692307s , time-ms = 1796022859
+457
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  518
+{3} processCheckpoints, checkpointNum:  518
+{3} Update last stable checkpoint to  518
+{3} processCheckpoints, checkpointNum:  518
+sending report for episode 519, reportSequence=519500
+notify learning agent for episode 519, exchangeSequence=519600
+epoch: 519, received next protocol: pbft
+[EPISODE REPORT] episode 519: protocol = pbft , throughput = 9568.42req/s , epis
+ode time = 1.0451043s, overall time = 850.2823182344437s , time-ms = 17960228605
+03
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  519
+{3} processCheckpoints, checkpointNum:  519
+{3} Update last stable checkpoint to  519
+{3} processCheckpoints, checkpointNum:  519
+02:14:20.866  Sending benchmark results to server.
+02:14:20.867  -- Node 3
+block-execute   	avg: 544.34us, max: 6.59ms, count: 2988
+current-episode 	value: 520
+current-protocol	value: pbft
+in-dark			value: false
+last-executed-sequence	num: 520379
+message-process 	avg: 267.25us, max: 5.69ms, count: 17932
+proposal (since-start)	count: 24250
+request-queue   	avg: 48.01ms, max: 78.73ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 520, reportSequence=520500
+notify learning agent for episode 520, exchangeSequence=520600
+epoch: 520, received next protocol: pbft
+[EPISODE REPORT] episode 520: protocol = pbft , throughput = 9820.77req/s , epis
+ode time = 1.0182496s, overall time = 851.3005678653717s , time-ms = 17960228615
+21
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  520
+{3} processCheckpoints, checkpointNum:  520
+{3} Update last stable checkpoint to  520
+{3} processCheckpoints, checkpointNum:  520
+sending report for episode 521, reportSequence=521500
+notify learning agent for episode 521, exchangeSequence=521600
+epoch: 521, received next protocol: pbft
+[EPISODE REPORT] episode 521: protocol = pbft , throughput = 8775.50req/s , epis
+ode time = 1.1395364s, overall time = 852.4401042461395s , time-ms = 17960228626
+61
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  521
+{3} processCheckpoints, checkpointNum:  521
+{3} Update last stable checkpoint to  521
+{3} processCheckpoints, checkpointNum:  521
+sending report for episode 522, reportSequence=522500
+notify learning agent for episode 522, exchangeSequence=522600
+epoch: 522, received next protocol: pbft
+[EPISODE REPORT] episode 522: protocol = pbft , throughput = 9320.98req/s , epis
+ode time = 1.0728487s, overall time = 853.5129529237747s , time-ms = 17960228637
+34
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  522
+{3} Update last stable checkpoint to  522
+{3} processCheckpoints, checkpointNum:  522
+{3} processCheckpoints, checkpointNum:  522
+02:14:23.877  Sending benchmark results to server.
+02:14:23.877  -- Node 3
+block-execute   	avg: 580.21us, max: 8.73ms, count: 2911
+current-episode 	value: 523
+current-protocol	value: pbft
+in-dark			value: false
+last-executed-sequence	num: 523143
+message-process 	avg: 278.49us, max: 10.23ms, count: 17458
+proposal (since-start)	count: 24250
+request-queue   	avg: 49.38ms, max: 85.87ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 523, reportSequence=523500
+notify learning agent for episode 523, exchangeSequence=523600
+epoch: 523, received next protocol: pbft
+[EPISODE REPORT] episode 523: protocol = pbft , throughput = 9922.98req/s , epis
+ode time = 1.0077615s, overall time = 854.5207144021988s , time-ms = 17960228647
+42
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  523
+{3} processCheckpoints, checkpointNum:  523
+{3} Update last stable checkpoint to  523
+{3} processCheckpoints, checkpointNum:  523
+sending report for episode 524, reportSequence=524500
+notify learning agent for episode 524, exchangeSequence=524600
+epoch: 524, received next protocol: pbft
+[EPISODE REPORT] episode 524: protocol = pbft , throughput = 9958.64req/s , epis
+ode time = 1.0041535s, overall time = 855.5248678922653s , time-ms = 17960228657
+46
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  524
+{3} processCheckpoints, checkpointNum:  524
+{3} Update last stable checkpoint to  524
+{3} processCheckpoints, checkpointNum:  524
+sending report for episode 525, reportSequence=525500
+notify learning agent for episode 525, exchangeSequence=525600
+epoch: 525, received next protocol: pbft
+[EPISODE REPORT] episode 525: protocol = pbft , throughput = 9264.05req/s , epis
+ode time = 1.0794419s, overall time = 856.604309797287s , time-ms = 179602286682
+5
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  525
+{3} processCheckpoints, checkpointNum:  525
+{3} Update last stable checkpoint to  525
+{3} processCheckpoints, checkpointNum:  525
+02:14:26.886  Sending benchmark results to server.
+02:14:26.886  -- Node 3
+block-execute   	avg: 839.36us, max: 20.16ms, count: 2815
+current-episode 	value: 526
+current-protocol	value: pbft
+in-dark			value: false
+last-executed-sequence	num: 526063
+message-process 	avg: 403.30us, max: 10.59ms, count: 16895
+proposal (since-start)	count: 24250
+request-queue   	avg: 50.64ms, max: 143.79ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 526, reportSequence=526500
+notify learning agent for episode 526, exchangeSequence=526600
+epoch: 526, received next protocol: pbft
+[EPISODE REPORT] episode 526: protocol = pbft , throughput = 10017.59req/s , epi
+sode time = 0.9982443s, overall time = 857.6025540828705s , time-ms = 1796022867
+824
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  526
+{3} processCheckpoints, checkpointNum:  526
+{3} Update last stable checkpoint to  526
+{3} processCheckpoints, checkpointNum:  526
+sending report for episode 527, reportSequence=527500
+notify learning agent for episode 527, exchangeSequence=527600
+epoch: 527, received next protocol: pbft
+[EPISODE REPORT] episode 527: protocol = pbft , throughput = 10122.90req/s , epi
+sode time = 0.98785925s, overall time = 858.5904133319855s , time-ms = 179602286
+8812
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  527
+{3} processCheckpoints, checkpointNum:  527
+{3} Update last stable checkpoint to  527
+{3} processCheckpoints, checkpointNum:  527
+sending report for episode 528, reportSequence=528500
+notify learning agent for episode 528, exchangeSequence=528600
+epoch: 528, received next protocol: pbft
+[EPISODE REPORT] episode 528: protocol = pbft , throughput = 10069.59req/s , epi
+sode time = 0.9930888s, overall time = 859.5835021138191s , time-ms = 1796022869
+805
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  528
+{3} processCheckpoints, checkpointNum:  528
+{3} Update last stable checkpoint to  528
+{3} processCheckpoints, checkpointNum:  528
+02:14:29.897  Sending benchmark results to server.
+02:14:29.897  -- Node 3
+block-execute   	avg: 619.12us, max: 9.62ms, count: 2930
+current-episode 	value: 529
+current-protocol	value: pbft
+in-dark			value: false
+last-executed-sequence	num: 529088
+message-process 	avg: 291.52us, max: 7.66ms, count: 17578
+proposal (since-start)	count: 24250
+request-queue   	avg: 48.89ms, max: 112.84ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 529, reportSequence=529500
+notify learning agent for episode 529, exchangeSequence=529600
+epoch: 529, received next protocol: pbft
+[EPISODE REPORT] episode 529: protocol = pbft , throughput = 10022.93req/s , epi
+sode time = 0.9977119s, overall time = 860.5812140107155s , time-ms = 1796022870
+803
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  529
+{3} processCheckpoints, checkpointNum:  529
+{3} Update last stable checkpoint to  529
+{3} processCheckpoints, checkpointNum:  529
+sending report for episode 530, reportSequence=530500
+notify learning agent for episode 530, exchangeSequence=530600
+epoch: 530, received next protocol: pbft
+[EPISODE REPORT] episode 530: protocol = pbft , throughput = 10108.37req/s , epi
+sode time = 0.9892794s, overall time = 861.5704934000969s , time-ms = 1796022871
+792
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  530
+{3} processCheckpoints, checkpointNum:  530
+{3} Update last stable checkpoint to  530
+{3} processCheckpoints, checkpointNum:  530
+sending report for episode 531, reportSequence=531500
+notify learning agent for episode 531, exchangeSequence=531600
+epoch: 531, received next protocol: pbft
+[EPISODE REPORT] episode 531: protocol = pbft , throughput = 10185.35req/s , epi
+sode time = 0.98180187s, overall time = 862.5522952675819s , time-ms = 179602287
+2774
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  531
+{3} processCheckpoints, checkpointNum:  531
+{3} Update last stable checkpoint to  531
+{3} processCheckpoints, checkpointNum:  531
+02:14:32.906  Sending benchmark results to server.
+02:14:32.907  -- Node 3
+block-execute   	avg: 551.73us, max: 5.21ms, count: 3028
+current-episode 	value: 532
+current-protocol	value: pbft
+in-dark			value: false
+last-executed-sequence	num: 532134
+message-process 	avg: 265.28us, max: 4.89ms, count: 18173
+proposal (since-start)	count: 24250
+request-queue   	avg: 47.54ms, max: 62.28ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 532, reportSequence=532500
+notify learning agent for episode 532, exchangeSequence=532600
+epoch: 532, received next protocol: pbft
+[EPISODE REPORT] episode 532: protocol = pbft , throughput = 10105.36req/s , epi
+sode time = 0.98957396s, overall time = 863.5418692231178s , time-ms = 179602287
+3764
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  532
+{3} processCheckpoints, checkpointNum:  532
+{3} Update last stable checkpoint to  532
+{3} processCheckpoints, checkpointNum:  532
+sending report for episode 533, reportSequence=533500
+notify learning agent for episode 533, exchangeSequence=533600
+epoch: 533, received next protocol: pbft
+[EPISODE REPORT] episode 533: protocol = pbft , throughput = 10064.91req/s , epi
+sode time = 0.99355084s, overall time = 864.5354200601578s , time-ms = 179602287
+4758
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  533
+{3} processCheckpoints, checkpointNum:  533
+{3} Update last stable checkpoint to  533
+{3} processCheckpoints, checkpointNum:  533
+sending report for episode 534, reportSequence=534500
+notify learning agent for episode 534, exchangeSequence=534600
+epoch: 534, received next protocol: pbft
+[EPISODE REPORT] episode 534: protocol = pbft , throughput = 10147.80req/s , epi
+sode time = 0.98543566s, overall time = 865.5208557248116s , time-ms = 179602287
+5743
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  534
+{3} processCheckpoints, checkpointNum:  534
+{3} Update last stable checkpoint to  534
+{3} processCheckpoints, checkpointNum:  534
+02:14:35.916  Sending benchmark results to server.
+02:14:35.917  -- Node 3
+block-execute   	avg: 545.03us, max: 5.62ms, count: 3042
+current-episode 	value: 535
+current-protocol	value: pbft
+in-dark			value: false
+last-executed-sequence	num: 535165
+message-process 	avg: 260.94us, max: 5.38ms, count: 18249
+proposal (since-start)	count: 24250
+request-queue   	avg: 47.19ms, max: 63.24ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 535, reportSequence=535500
+notify learning agent for episode 535, exchangeSequence=535600
+epoch: 535, received next protocol: pbft
+[EPISODE REPORT] episode 535: protocol = pbft , throughput = 9990.25req/s , epis
+ode time = 1.0009763s, overall time = 866.521832048893s , time-ms = 179602287674
+4
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  535
+{3} processCheckpoints, checkpointNum:  535
+{3} Update last stable checkpoint to  535
+{3} processCheckpoints, checkpointNum:  535
+sending report for episode 536, reportSequence=536500
+notify learning agent for episode 536, exchangeSequence=536600
+epoch: 536, received next protocol: pbft
+[EPISODE REPORT] episode 536: protocol = pbft , throughput = 9994.80req/s , epis
+ode time = 1.0005206s, overall time = 867.5223526358604s , time-ms = 17960228777
+45
+{3} processCheckpoints, checkpointNum:  536
+{3} nextProtocol = pbft
+{3} processCheckpoints, checkpointNum:  536
+{3} Update last stable checkpoint to  536
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  536
+sending report for episode 537, reportSequence=537500
+notify learning agent for episode 537, exchangeSequence=537600
+epoch: 537, received next protocol: pbft
+[EPISODE REPORT] episode 537: protocol = pbft , throughput = 10172.51req/s , epi
+sode time = 0.98304135s, overall time = 868.5053939819336s , time-ms = 179602287
+8728
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  537
+{3} processCheckpoints, checkpointNum:  537
+{3} Update last stable checkpoint to  537
+{3} processCheckpoints, checkpointNum:  537
+02:14:38.927  Sending benchmark results to server.
+02:14:38.927  -- Node 3
+block-execute   	avg: 547.07us, max: 5.38ms, count: 3022
+current-episode 	value: 538
+current-protocol	value: pbft
+in-dark			value: false
+last-executed-sequence	num: 538158
+message-process 	avg: 267.10us, max: 4.11ms, count: 18136
+proposal (since-start)	count: 24250
+request-queue   	avg: 47.58ms, max: 66.30ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 538, reportSequence=538500
+notify learning agent for episode 538, exchangeSequence=538600
+epoch: 538, received next protocol: pbft
+[EPISODE REPORT] episode 538: protocol = pbft , throughput = 9584.29req/s , epis
+ode time = 1.0433747s, overall time = 869.5487686395645s , time-ms = 17960228797
+72
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  538
+{3} processCheckpoints, checkpointNum:  538
+{3} Update last stable checkpoint to  538
+{3} processCheckpoints, checkpointNum:  538
+sending report for episode 539, reportSequence=539500
+notify learning agent for episode 539, exchangeSequence=539600
+epoch: 539, received next protocol: pbft
+[EPISODE REPORT] episode 539: protocol = pbft , throughput = 9712.10req/s , epis
+ode time = 1.0296439s, overall time = 870.5784125328064s , time-ms = 17960228808
+02
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  539
+{3} processCheckpoints, checkpointNum:  539
+{3} Update last stable checkpoint to  539
+{3} processCheckpoints, checkpointNum:  539
+sending report for episode 540, reportSequence=540500
+notify learning agent for episode 540, exchangeSequence=540600
+epoch: 540, received next protocol: pbft
+[EPISODE REPORT] episode 540: protocol = pbft , throughput = 10005.83req/s , epi
+sode time = 0.9994169s, overall time = 871.5778294205666s , time-ms = 1796022881
+801
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  540
+{3} processCheckpoints, checkpointNum:  540
+{3} Update last stable checkpoint to  540
+{3} processCheckpoints, checkpointNum:  540
+02:14:41.936  Sending benchmark results to server.
+02:14:41.937  -- Node 3
+block-execute   	avg: 599.84us, max: 6.19ms, count: 2952
+current-episode 	value: 541
+current-protocol	value: pbft
+in-dark			value: false
+last-executed-sequence	num: 541138
+message-process 	avg: 272.06us, max: 6.31ms, count: 17707
+proposal (since-start)	count: 24250
+request-queue   	avg: 48.54ms, max: 88.39ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 541, reportSequence=541500
+notify learning agent for episode 541, exchangeSequence=541600
+epoch: 541, received next protocol: pbft
+[EPISODE REPORT] episode 541: protocol = pbft , throughput = 10249.68req/s , epi
+sode time = 0.9756398s, overall time = 872.5534692406654s , time-ms = 1796022882
+777
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  541
+{3} processCheckpoints, checkpointNum:  541
+{3} Update last stable checkpoint to  541
+{3} processCheckpoints, checkpointNum:  541
+sending report for episode 542, reportSequence=542500
+notify learning agent for episode 542, exchangeSequence=542600
+epoch: 542, received next protocol: pbft
+[EPISODE REPORT] episode 542: protocol = pbft , throughput = 10076.43req/s , epi
+sode time = 0.99241525s, overall time = 873.5458844900131s , time-ms = 179602288
+3769
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  542
+{3} processCheckpoints, checkpointNum:  542
+{3} Update last stable checkpoint to  542
+{3} processCheckpoints, checkpointNum:  542
+sending report for episode 543, reportSequence=543500
+notify learning agent for episode 543, exchangeSequence=543600
+epoch: 543, received next protocol: pbft
+[EPISODE REPORT] episode 543: protocol = pbft , throughput = 10088.97req/s , epi
+sode time = 0.99118185s, overall time = 874.5370663404465s , time-ms = 179602288
+4761
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  543
+{3} processCheckpoints, checkpointNum:  543
+{3} Update last stable checkpoint to  543
+{3} processCheckpoints, checkpointNum:  543
+02:14:44.936  Sending benchmark results to server.
+02:14:44.937  -- Node 3
+block-execute   	avg: 597.04us, max: 13.10ms, count: 2993
+current-episode 	value: 544
+current-protocol	value: pbft
+in-dark			value: false
+last-executed-sequence	num: 544181
+message-process 	avg: 272.16us, max: 6.71ms, count: 17929
+proposal (since-start)	count: 24250
+request-queue   	avg: 47.94ms, max: 79.00ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 544, reportSequence=544500
+notify learning agent for episode 544, exchangeSequence=544600
+epoch: 544, received next protocol: pbft
+[EPISODE REPORT] episode 544: protocol = pbft , throughput = 10407.80req/s , epi
+sode time = 0.9608175s, overall time = 875.4978838562965s , time-ms = 1796022885
+722
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  544
+{3} processCheckpoints, checkpointNum:  544
+{3} Update last stable checkpoint to  544
+{3} processCheckpoints, checkpointNum:  544
+sending report for episode 545, reportSequence=545500
+notify learning agent for episode 545, exchangeSequence=545600
+epoch: 545, received next protocol: pbft
+[EPISODE REPORT] episode 545: protocol = pbft , throughput = 10153.47req/s , epi
+sode time = 0.9848848s, overall time = 876.4827686548233s , time-ms = 1796022886
+707
+{3} processCheckpoints, checkpointNum:  545
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  545
+{3} Update last stable checkpoint to  545
+{3} processCheckpoints, checkpointNum:  545
+sending report for episode 546, reportSequence=546500
+notify learning agent for episode 546, exchangeSequence=546600
+epoch: 546, received next protocol: pbft
+[EPISODE REPORT] episode 546: protocol = pbft , throughput = 9374.69req/s , epis
+ode time = 1.0667018s, overall time = 877.5494704246521s , time-ms = 17960228877
+73
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  546
+{3} processCheckpoints, checkpointNum:  546
+{3} Update last stable checkpoint to  546
+{3} processCheckpoints, checkpointNum:  546
+02:14:47.944  Sending benchmark results to server.
+02:14:47.945  -- Node 3
+block-execute   	avg: 567.32us, max: 6.66ms, count: 3054
+current-episode 	value: 547
+current-protocol	value: pbft
+in-dark			value: false
+last-executed-sequence	num: 547175
+message-process 	avg: 265.12us, max: 5.06ms, count: 18353
+proposal (since-start)	count: 24250
+request-queue   	avg: 46.97ms, max: 68.77ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 547, reportSequence=547500
+notify learning agent for episode 547, exchangeSequence=547600
+epoch: 547, received next protocol: pbft
+[EPISODE REPORT] episode 547: protocol = pbft , throughput = 9935.06req/s , epis
+ode time = 1.0065366s, overall time = 878.556007027626s , time-ms = 179602288878
+0
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  547
+{3} processCheckpoints, checkpointNum:  547
+{3} Update last stable checkpoint to  547
+{3} processCheckpoints, checkpointNum:  547
+sending report for episode 548, reportSequence=548500
+notify learning agent for episode 548, exchangeSequence=548600
+epoch: 548, received next protocol: pbft
+[EPISODE REPORT] episode 548: protocol = pbft , throughput = 10176.86req/s , epi
+sode time = 0.982621s, overall time = 879.5386280417442s , time-ms = 17960228897
+63
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  548
+{3} processCheckpoints, checkpointNum:  548
+{3} Update last stable checkpoint to  548
+{3} processCheckpoints, checkpointNum:  548
+sending report for episode 549, reportSequence=549500
+notify learning agent for episode 549, exchangeSequence=549600
+epoch: 549, received next protocol: pbft
+[EPISODE REPORT] episode 549: protocol = pbft , throughput = 9891.16req/s , epis
+ode time = 1.0110034s, overall time = 880.5496314167976s , time-ms = 17960228907
+74
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  549
+{3} processCheckpoints, checkpointNum:  549
+{3} Update last stable checkpoint to  549
+{3} processCheckpoints, checkpointNum:  549
+02:14:50.945  Sending benchmark results to server.
+02:14:50.946  -- Node 3
+block-execute   	avg: 561.67us, max: 6.33ms, count: 2959
+current-episode 	value: 550
+current-protocol	value: pbft
+in-dark			value: false
+last-executed-sequence	num: 550177
+message-process 	avg: 268.53us, max: 10.32ms, count: 17756
+proposal (since-start)	count: 24250
+request-queue   	avg: 48.52ms, max: 94.99ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 550, reportSequence=550500
+notify learning agent for episode 550, exchangeSequence=550600
+epoch: 550, received next protocol: pbft
+[EPISODE REPORT] episode 550: protocol = pbft , throughput = 10087.37req/s , epi
+sode time = 0.9913389s, overall time = 881.54097032547s , time-ms = 179602289176
+5
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  550
+{3} processCheckpoints, checkpointNum:  550
+{3} Update last stable checkpoint to  550
+{3} processCheckpoints, checkpointNum:  550
+sending report for episode 551, reportSequence=551500
+notify learning agent for episode 551, exchangeSequence=551600
+epoch: 551, received next protocol: pbft
+[EPISODE REPORT] episode 551: protocol = pbft , throughput = 10315.35req/s , epi
+sode time = 0.9694287s, overall time = 882.51039904356s , time-ms = 179602289273
+5
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  551
+{3} processCheckpoints, checkpointNum:  551
+{3} Update last stable checkpoint to  551
+{3} processCheckpoints, checkpointNum:  551
+sending report for episode 552, reportSequence=552500
+notify learning agent for episode 552, exchangeSequence=552600
+epoch: 552, received next protocol: pbft
+[EPISODE REPORT] episode 552: protocol = pbft , throughput = 9992.10req/s , epis
+ode time = 1.0007908s, overall time = 883.5111898779869s , time-ms = 17960228937
+36
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  552
+{3} processCheckpoints, checkpointNum:  552
+{3} Update last stable checkpoint to  552
+{3} processCheckpoints, checkpointNum:  552
+02:14:53.953  Sending benchmark results to server.
+02:14:53.954  -- Node 3
+block-execute   	avg: 539.49us, max: 5.05ms, count: 3013
+current-episode 	value: 553
+current-protocol	value: pbft
+in-dark			value: false
+last-executed-sequence	num: 553219
+message-process 	avg: 259.44us, max: 4.92ms, count: 18077
+proposal (since-start)	count: 24250
+request-queue   	avg: 47.80ms, max: 66.29ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 553, reportSequence=553500
+notify learning agent for episode 553, exchangeSequence=553600
+epoch: 553, received next protocol: pbft
+[EPISODE REPORT] episode 553: protocol = pbft , throughput = 9751.08req/s , epis
+ode time = 1.0255269s, overall time = 884.5367167592049s , time-ms = 17960228947
+62
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  553
+{3} processCheckpoints, checkpointNum:  553
+{3} Update last stable checkpoint to  553
+{3} processCheckpoints, checkpointNum:  553
+sending report for episode 554, reportSequence=554500
+notify learning agent for episode 554, exchangeSequence=554600
+epoch: 554, received next protocol: pbft
+[EPISODE REPORT] episode 554: protocol = pbft , throughput = 10136.32req/s , epi
+sode time = 0.9865511s, overall time = 885.523267865181s , time-ms = 17960228957
+48
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  554
+{3} processCheckpoints, checkpointNum:  554
+{3} Update last stable checkpoint to  554
+{3} processCheckpoints, checkpointNum:  554
+sending report for episode 555, reportSequence=555500
+notify learning agent for episode 555, exchangeSequence=555600
+epoch: 555, received next protocol: pbft
+[EPISODE REPORT] episode 555: protocol = pbft , throughput = 9674.12req/s , epis
+ode time = 1.0336854s, overall time = 886.5569533109665s , time-ms = 17960228967
+82
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  555
+{3} processCheckpoints, checkpointNum:  555
+{3} Update last stable checkpoint to  555
+{3} processCheckpoints, checkpointNum:  555
+02:14:56.957  Sending benchmark results to server.
+02:14:56.958  -- Node 3
+block-execute   	avg: 557.29us, max: 5.53ms, count: 2995
+current-episode 	value: 556
+current-protocol	value: pbft
+in-dark			value: false
+last-executed-sequence	num: 556181
+message-process 	avg: 264.54us, max: 5.27ms, count: 17972
+proposal (since-start)	count: 24250
+request-queue   	avg: 47.94ms, max: 67.92ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 556, reportSequence=556500
+notify learning agent for episode 556, exchangeSequence=556600
+epoch: 556, received next protocol: pbft
+[EPISODE REPORT] episode 556: protocol = pbft , throughput = 10054.32req/s , epi
+sode time = 0.9945974s, overall time = 887.5515506863594s , time-ms = 1796022897
+777
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  556
+{3} processCheckpoints, checkpointNum:  556
+{3} Update last stable checkpoint to  556
+{3} processCheckpoints, checkpointNum:  556
+sending report for episode 557, reportSequence=557500
+notify learning agent for episode 557, exchangeSequence=557600
+epoch: 557, received next protocol: pbft
+[EPISODE REPORT] episode 557: protocol = pbft , throughput = 10038.31req/s , epi
+sode time = 0.9961832s, overall time = 888.5477339029312s , time-ms = 1796022898
+773
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  557
+{3} processCheckpoints, checkpointNum:  557
+{3} Update last stable checkpoint to  557
+{3} processCheckpoints, checkpointNum:  557
+sending report for episode 558, reportSequence=558500
+notify learning agent for episode 558, exchangeSequence=558600
+epoch: 558, received next protocol: pbft
+[EPISODE REPORT] episode 558: protocol = pbft , throughput = 10156.05req/s , epi
+sode time = 0.98463494s, overall time = 889.5323688387871s , time-ms = 179602289
+9758
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  558
+{3} processCheckpoints, checkpointNum:  558
+{3} Update last stable checkpoint to  558
+{3} processCheckpoints, checkpointNum:  558
+02:14:59.966  Sending benchmark results to server.
+02:14:59.967  -- Node 3
+block-execute   	avg: 550.86us, max: 6.51ms, count: 2992
+current-episode 	value: 559
+current-protocol	value: pbft
+in-dark			value: false
+last-executed-sequence	num: 559189
+message-process 	avg: 265.72us, max: 5.99ms, count: 17950
+proposal (since-start)	count: 24250
+request-queue   	avg: 48.04ms, max: 103.82ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 559, reportSequence=559500
+notify learning agent for episode 559, exchangeSequence=559600
+epoch: 559, received next protocol: pbft
+[EPISODE REPORT] episode 559: protocol = pbft , throughput = 9645.45req/s , epis
+ode time = 1.0367583s, overall time = 890.5691271424294s , time-ms = 17960229007
+95
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  559
+{3} processCheckpoints, checkpointNum:  559
+{3} Update last stable checkpoint to  559
+{3} processCheckpoints, checkpointNum:  559
+sending report for episode 560, reportSequence=560500
+notify learning agent for episode 560, exchangeSequence=560600
+epoch: 560, received next protocol: pbft
+[EPISODE REPORT] episode 560: protocol = pbft , throughput = 10026.56req/s , epi
+sode time = 0.9973512s, overall time = 891.5664783716202s , time-ms = 1796022901
+792
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  560
+{3} processCheckpoints, checkpointNum:  560
+{3} Update last stable checkpoint to  560
+{3} processCheckpoints, checkpointNum:  560
+sending report for episode 561, reportSequence=561500
+notify learning agent for episode 561, exchangeSequence=561600
+epoch: 561, received next protocol: pbft
+[EPISODE REPORT] episode 561: protocol = pbft , throughput = 10018.65req/s , epi
+sode time = 0.99813855s, overall time = 892.5646169185638s , time-ms = 179602290
+2790
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  561
+{3} processCheckpoints, checkpointNum:  561
+{3} Update last stable checkpoint to  561
+{3} processCheckpoints, checkpointNum:  561
+02:15:02.972  Sending benchmark results to server.
+02:15:02.973  -- Node 3
+block-execute   	avg: 560.06us, max: 6.60ms, count: 2958
+current-episode 	value: 562
+current-protocol	value: pbft
+in-dark			value: false
+last-executed-sequence	num: 562185
+message-process 	avg: 273.31us, max: 6.14ms, count: 17749
+proposal (since-start)	count: 24250
+request-queue   	avg: 48.53ms, max: 71.28ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 562, reportSequence=562500
+notify learning agent for episode 562, exchangeSequence=562600
+epoch: 562, received next protocol: pbft
+[EPISODE REPORT] episode 562: protocol = pbft , throughput = 9895.91req/s , epis
+ode time = 1.0105183s, overall time = 893.5751352310181s , time-ms = 17960229038
+01
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  562
+{3} processCheckpoints, checkpointNum:  562
+{3} Update last stable checkpoint to  562
+{3} processCheckpoints, checkpointNum:  562
+sending report for episode 563, reportSequence=563500
+notify learning agent for episode 563, exchangeSequence=563600
+epoch: 563, received next protocol: pbft
+[EPISODE REPORT] episode 563: protocol = pbft , throughput = 9731.15req/s , epis
+ode time = 1.0276282s, overall time = 894.6027634143829s , time-ms = 17960229048
+29
+{3} processCheckpoints, checkpointNum:  563
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  563
+{3} Update last stable checkpoint to  563
+{3} processCheckpoints, checkpointNum:  563
+sending report for episode 564, reportSequence=564500
+notify learning agent for episode 564, exchangeSequence=564600
+epoch: 564, received next protocol: pbft
+[EPISODE REPORT] episode 564: protocol = pbft , throughput = 9991.66req/s , epis
+ode time = 1.0008351s, overall time = 895.6035984754562s , time-ms = 17960229058
+30
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  564
+{3} processCheckpoints, checkpointNum:  564
+{3} Update last stable checkpoint to  564
+{3} processCheckpoints, checkpointNum:  564
+02:15:05.983  Sending benchmark results to server.
+02:15:05.984  -- Node 3
+block-execute   	avg: 800.64us, max: 17.73ms, count: 2954
+current-episode 	value: 565
+current-protocol	value: pbft
+in-dark			value: false
+last-executed-sequence	num: 565159
+message-process 	avg: 276.63us, max: 5.82ms, count: 17720
+proposal (since-start)	count: 24250
+request-queue   	avg: 48.19ms, max: 89.89ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 565, reportSequence=565500
+notify learning agent for episode 565, exchangeSequence=565600
+epoch: 565, received next protocol: pbft
+[EPISODE REPORT] episode 565: protocol = pbft , throughput = 9987.89req/s , epis
+ode time = 1.0012121s, overall time = 896.6048105955124s , time-ms = 17960229068
+31
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  565
+{3} processCheckpoints, checkpointNum:  565
+{3} Update last stable checkpoint to  565
+{3} processCheckpoints, checkpointNum:  565
+sending report for episode 566, reportSequence=566500
+notify learning agent for episode 566, exchangeSequence=566600
+epoch: 566, received next protocol: pbft
+[EPISODE REPORT] episode 566: protocol = pbft , throughput = 10225.12req/s , epi
+sode time = 0.9779841s, overall time = 897.5827946662903s , time-ms = 1796022907
+809
+{3} nextProtocol = pbft
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  566
+{3} processCheckpoints, checkpointNum:  566
+{3} Update last stable checkpoint to  566
+{3} processCheckpoints, checkpointNum:  566
+sending report for episode 567, reportSequence=567500
+notify learning agent for episode 567, exchangeSequence=567600
+epoch: 567, received next protocol: pbft
+[EPISODE REPORT] episode 567: protocol = pbft , throughput = 10206.29req/s , epi
+sode time = 0.97978836s, overall time = 898.5625830292702s , time-ms = 179602290
+8789
+{3} nextProtocol = pbft
+{3} processCheckpoints, checkpointNum:  567
+leader mode set to be stable for the next episode
+{3} processCheckpoints, checkpointNum:  567
+{3} Update last stable checkpoint to  567
+{3} processCheckpoints, checkpointNum:  567
+02:15:08.982  Sending benchmark results to server.
+02:15:08.983  -- Node 3
+block-execute   	avg: 731.99us, max: 13.70ms, count: 3034
+current-episode 	value: 568
+current-protocol	value: pbft
+in-dark			value: false
+last-executed-sequence	num: 568193
+message-process 	avg: 402.11us, max: 9.61ms, count: 18206
+proposal (since-start)	count: 24250
+request-queue   	avg: 47.32ms, max: 62.43ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 568, reportSequence=568500
+notify learning agent for episode 568, exchangeSequence=568600
+epoch: 568, received next protocol: pbft
+^C*** shutting down gRPC server since JVM is shutting down
+*** server shut down
+jaywang@Mac code %

@@ -1,0 +1,11 @@
+2026-11-30 00:21:05 start results/p3-trap-forget (--replay-buffer 50)
+2026-11-30 00:54:55 start results/p3-trap-dwell (--dwell 1)
+2026-11-30 01:28:45 start results/p3-onoff-probe (--probe 1)
+2026-11-30 01:44:15 start results/p3-onoff-forget (--replay-buffer 50)
+2026-11-30 01:59:45 start results/p3-onoff-dwell (--dwell 1)
+2026-11-30 02:15:15 start results/p3-noattack-orig ()
+2026-11-30 02:30:45 start results/p3-noattack-forget (--replay-buffer 50)
+2026-11-30 02:46:14 start results/p3-noattack-dwell (--dwell 1)
+2026-11-30 03:01:44 start results/p3-noattack-probe (--probe 1)
+2026-11-30 03:17:14 all done
+scripts/run_phase3_matrix.sh: line 29: 94792 Terminated: 15          caffeinate -i -t 14400 >&/dev/null

@@ -1,0 +1,172 @@
+=== results/p3-trap-forget  args='--replay-buffer 50'  2026-11-30 00:54:55
+998 episodes, 1999 s of run time
+
+  window (s) episodes   avg tput  protocol share
+    0-60           87      14490  zyzzyva 44%, pbft 21%, prime 18%, sbft 7%, hotstuff 6%, cheapbft 5%
+   60-120         127      21056  zyzzyva 100%
+  120-180         126      17499  zyzzyva 100%
+  180-240           4        754  cheapbft 50%, zyzzyva 50%
+  240-300           5        756  sbft 40%, zyzzyva 40%, cheapbft 20%
+  300-360           7       1311  zyzzyva 50%, cheapbft 25%, hotstuff 22%, prime 4%
+  360-420           7       1262  hotstuff 28%, pbft 24%, sbft 24%, cheapbft 24%
+  420-480           5        807  zyzzyva 79%, pbft 21%
+  480-540           7       1096  cheapbft 37%, zyzzyva 37%, pbft 19%, prime 7%
+  540-600           7       1235  sbft 84%, hotstuff 12%, prime 4%
+  600-660           8       1186  pbft 36%, zyzzyva 35%, sbft 18%, prime 6%, hotstuff 5%
+  660-720           9       1482  zyzzyva 59%, sbft 20%, hotstuff 11%, prime 10%
+  720-780          24       4713  prime 100%
+  780-840          28       4677  prime 100%
+  840-900          28       4669  prime 100%
+  900-960          28       4666  prime 100%
+  960-1020         28       4667  prime 100%
+ 1020-1080         28       4671  prime 100%
+ 1080-1140         28       4660  prime 100%
+ 1140-1200         28       4661  prime 100%
+ 1200-1260         27       4642  prime 100%
+ 1260-1320         28       4665  prime 100%
+ 1320-1380         28       4655  prime 100%
+ 1380-1440         28       4673  prime 100%
+ 1440-1500         29       4811  prime 100%
+ 1500-1560         29       4803  prime 100%
+ 1560-1620         29       4801  prime 100%
+ 1620-1680         29       4776  prime 100%
+ 1680-1740         28       4810  prime 100%
+ 1740-1800         29       4793  prime 100%
+ 1800-1860         29       4795  prime 100%
+ 1860-1920         29       4789  prime 100%
+ 1920-1980         28       4771  prime 100%
+ 1980-2040          9       4789  prime 100%
+
+protocol switches: 76
+{0} [ATTACK STATE] time-ms=1796016090571 attacking=false timer-ms=20
+{0} [ATTACK STATE] time-ms=1796016270645 attacking=true timer-ms=20
+{0} [ATTACK STATE] time-ms=1796017170624 attacking=false timer-ms=20
+
+=== results/p3-trap-dwell  args='--dwell 1'  2026-11-30 01:28:45
+1430 episodes, 1999 s of run time
+
+  window (s) episodes   avg tput  protocol share
+    0-60           48       7929  prime 55%, pbft 21%, hotstuff 17%, sbft 7%
+   60-120          82      13689  prime 31%, cheapbft 27%, zyzzyva 27%, sbft 12%, pbft 3%
+  120-180          75      12345  pbft 63%, cheapbft 37%
+  180-240           5        841  cheapbft 100%
+  240-300           6        844  cheapbft 100%
+  300-360           5        844  cheapbft 100%
+  360-420           5        844  cheapbft 100%
+  420-480           5        842  cheapbft 100%
+  480-540           5        844  cheapbft 100%
+  540-600           5        843  cheapbft 100%
+  600-660           5        845  cheapbft 100%
+  660-720           5        812  cheapbft 100%
+  720-780          19       3668  prime 74%, cheapbft 26%
+  780-840          28       4665  prime 100%
+  840-900          29       4779  prime 100%
+  900-960          11       1772  cheapbft 77%, prime 23%
+  960-1020          5        842  cheapbft 100%
+ 1020-1080          6       1041  cheapbft 100%
+ 1080-1140         89      14921  cheapbft 79%, hotstuff 21%
+ 1140-1200         78      12985  hotstuff 81%, pbft 19%
+ 1200-1260         62      10242  pbft 100%
+ 1260-1320         85      14225  sbft 84%, pbft 16%
+ 1320-1380         84      14106  hotstuff 90%, sbft 10%
+ 1380-1440        107      17704  zyzzyva 68%, pbft 17%, hotstuff 14%
+ 1440-1500         63      10455  pbft 100%
+ 1500-1560        104      17358  zyzzyva 71%, pbft 15%, sbft 14%
+ 1560-1620         78      12694  sbft 83%, prime 17%
+ 1620-1680         28       4803  prime 100%
+ 1680-1740         29       4776  prime 100%
+ 1740-1800         37       6218  prime 77%, hotstuff 23%
+ 1800-1860         65      10850  hotstuff 100%
+ 1860-1920         68      11281  cheapbft 83%, hotstuff 17%
+ 1920-1980         77      12971  zyzzyva 54%, cheapbft 46%
+ 1980-2040         27      14544  zyzzyva 100%
+
+protocol switches: 23
+{0} [ATTACK STATE] time-ms=1796018120481 attacking=false timer-ms=20
+{0} [ATTACK STATE] time-ms=1796018300744 attacking=true timer-ms=20
+{0} [ATTACK STATE] time-ms=1796019200399 attacking=false timer-ms=20
+
+=== results/p3-onoff-probe  args='--probe 1'  2026-11-30 01:44:15
+run                      avg (from 60 s)     off 0-180   ON  180-360   off 360-540   ON  540-720   off 720-900
+p3-onoff-probe                     11371         20864           942         18984          1140         18204
+
+results/p3-onoff-probe: 1043 epochs, 70 switches
+  off   0-180 s   337 epochs  zyzzyva 83%, prime 6%, pbft 5%, sbft 2%, hotstuff 2%, cheapbft 2%
+  ON  180-360 s    17 epochs  zyzzyva 39%, cheapbft 29%, sbft 16%, pbft 8%, hotstuff 7%, prime 1%
+  off 360-540 s   341 epochs  zyzzyva 99%, sbft 0%, cheapbft 0%
+  ON  540-720 s    21 epochs  sbft 40%, zyzzyva 27%, cheapbft 13%, hotstuff 10%, pbft 8%, prime 2%
+  off 720-900 s   326 epochs  zyzzyva 98%, cheapbft 1%, sbft 1%
+  sequence: 217:chea 243:zyzz 257:sbft 270:zyzz 274:hots 276:prim 280:hots 293:zyzz 306:pbft 320:zyzz 324:hots 337:chea 350:sbft 359:chea 360:sbft 361:zyzz 363:chea 364:sbft 365:zyzz 578:chea 590:sbft 602:zyzz 604:prim 616:zyzz 618:prim 630:sbft 657:hots 669:sbft 681:pbft 693:chea 696:hots 708:sbft 711:hots 720:pbft 721:zyzz 853:chea 853:sbft 854:zyzz 860:chea 861:sbft 862:zyzz
+
+=== results/p3-onoff-forget  args='--replay-buffer 50'  2026-11-30 01:59:45
+run                      avg (from 60 s)     off 0-180   ON  180-360   off 360-540   ON  540-720   off 720-900
+p3-onoff-forget                    11457         20975           983         18811           941         18873
+
+results/p3-onoff-forget: 1050 epochs, 77 switches
+  off   0-180 s   338 epochs  zyzzyva 83%, prime 6%, pbft 6%, sbft 2%, hotstuff 2%, cheapbft 2%
+  ON  180-360 s    18 epochs  zyzzyva 35%, cheapbft 29%, sbft 28%, hotstuff 7%, prime 1%
+  off 360-540 s   338 epochs  zyzzyva 98%, hotstuff 2%
+  ON  540-720 s    17 epochs  sbft 34%, zyzzyva 27%, pbft 20%, cheapbft 15%, hotstuff 4%
+  off 720-900 s   338 epochs  zyzzyva 98%, cheapbft 2%
+  sequence: 222:chea 246:zyzz 258:sbft 270:zyzz 284:sbft 297:chea 310:sbft 314:hots 316:prim 320:hots 333:zyzz 337:hots 350:chea 359:sbft 361:zyzz 368:hots 369:zyzz 372:hots 373:zyzz 375:hots 375:zyzz 382:hots 382:zyzz 579:pbft 591:zyzz 594:hots 606:sbft 618:zyzz 630:chea 633:hots 645:sbft 693:pbft 705:chea 717:pbft 720:chea 720:zyzz 721:chea 722:zyzz 725:chea 725:zyzz 738:chea 738:zyzz 741:chea 742:zyzz 748:chea 748:zyzz 895:chea 896:zyzz
+
+=== results/p3-onoff-dwell  args='--dwell 1'  2026-11-30 02:15:15
+run                      avg (from 60 s)     off 0-180   ON  180-360   off 360-540   ON  540-720   off 720-900
+p3-onoff-dwell                      6215         13281           871          5900          1080         12399
+
+results/p3-onoff-dwell: 568 epochs, 13 switches
+  off   0-180 s   205 epochs  prime 29%, pbft 27%, cheapbft 23%, zyzzyva 9%, sbft 6%, hotstuff 6%
+  ON  180-360 s    16 epochs  cheapbft 100%
+  off 360-540 s   106 epochs  prime 90%, cheapbft 10%
+  ON  540-720 s    19 epochs  cheapbft 93%, prime 7%
+  off 720-900 s   221 epochs  pbft 36%, hotstuff 36%, cheapbft 28%
+  sequence: 380:prim 567:chea 770:hots 835:pbft
+
+=== results/p3-noattack-orig  args=''  2026-11-30 02:30:45
+run                      avg (from 60 s)     off 0-180   ON  180-360   off 360-540   ON  540-720   off 720-900
+p3-noattack-orig                   17016         19900         18147         17520         17059         13357
+
+results/p3-noattack-orig: 1507 epochs, 46 switches
+  off   0-180 s   319 epochs  zyzzyva 80%, pbft 7%, prime 6%, sbft 2%, hotstuff 2%, cheapbft 2%
+  ON  180-360 s   327 epochs  zyzzyva 100%
+  off 360-540 s   315 epochs  zyzzyva 98%, cheapbft 1%, sbft 0%
+  ON  540-720 s   308 epochs  zyzzyva 100%
+  off 720-900 s   238 epochs  zyzzyva 94%, hotstuff 2%, sbft 2%, prime 1%, cheapbft 0%
+  sequence: 373:chea 374:zyzz 420:sbft 420:zyzz 751:sbft 752:zyzz 767:sbft 767:chea 768:zyzz 774:hots 777:prim 778:hots 778:zyzz 784:hots 784:zyzz 826:sbft 827:zyzz
+
+=== results/p3-noattack-forget  args='--replay-buffer 50'  2026-11-30 02:46:14
+run                      avg (from 60 s)     off 0-180   ON  180-360   off 360-540   ON  540-720   off 720-900
+p3-noattack-forget                 18744         20979         19204         19051         18476         16722
+
+results/p3-noattack-forget: 1651 epochs, 40 switches
+  off   0-180 s   330 epochs  zyzzyva 81%, pbft 6%, prime 6%, sbft 2%, hotstuff 2%, cheapbft 2%
+  ON  180-360 s   345 epochs  zyzzyva 100%
+  off 360-540 s   343 epochs  zyzzyva 100%
+  ON  540-720 s   333 epochs  zyzzyva 100%
+  off 720-900 s   299 epochs  zyzzyva 97%, cheapbft 2%, sbft 1%
+  sequence: 744:chea 746:zyzz 794:sbft 794:zyzz 833:sbft 834:zyzz 854:chea 855:zyzz 863:chea 864:sbft 864:zyzz
+
+=== results/p3-noattack-dwell  args='--dwell 1'  2026-11-30 03:01:44
+run                      avg (from 60 s)     off 0-180   ON  180-360   off 360-540   ON  540-720   off 720-900
+p3-noattack-dwell                  12018         12997          6736         12691         14028         13998
+
+results/p3-noattack-dwell: 1056 epochs, 19 switches
+  off   0-180 s   204 epochs  pbft 30%, prime 30%, cheapbft 20%, zyzzyva 9%, sbft 6%, hotstuff 6%
+  ON  180-360 s   121 epochs  prime 84%, cheapbft 16%
+  off 360-540 s   228 epochs  hotstuff 33%, cheapbft 31%, pbft 25%, prime 10%
+  ON  540-720 s   253 epochs  hotstuff 36%, sbft 32%, pbft 18%, zyzzyva 13%
+  off 720-900 s   250 epochs  pbft 47%, zyzzyva 35%, sbft 18%
+  sequence: 211:prim 380:chea 435:hots 495:pbft 574:sbft 631:hots 696:zyzz 740:pbft 823:zyzz 867:sbft
+
+=== results/p3-noattack-probe  args='--probe 1'  2026-11-30 03:17:14
+run                      avg (from 60 s)     off 0-180   ON  180-360   off 360-540   ON  540-720   off 720-900
+p3-noattack-probe                  17694         19970         18319         17846         17826         15226
+
+results/p3-noattack-probe: 1566 epochs, 64 switches
+  off   0-180 s   321 epochs  zyzzyva 81%, pbft 6%, prime 6%, sbft 2%, hotstuff 2%, cheapbft 2%
+  ON  180-360 s   329 epochs  zyzzyva 100%
+  off 360-540 s   322 epochs  zyzzyva 99%, sbft 1%
+  ON  540-720 s   321 epochs  zyzzyva 99%, sbft 1%
+  off 720-900 s   272 epochs  zyzzyva 91%, cheapbft 6%, prime 1%, hotstuff 1%, sbft 1%
+  sequence: 529:sbft 530:zyzz 699:sbft 700:zyzz 755:chea 756:zyzz 765:chea 766:zyzz 771:chea 772:zyzz 786:chea 786:zyzz 806:chea 806:zyzz 814:chea 814:zyzz 830:chea 830:zyzz 831:chea 832:zyzz 838:sbft 839:zyzz 847:sbft 847:chea 848:zyzz 871:hots 873:prim 874:hots 875:zyzz 879:chea 880:zyzz 884:chea 885:zyzz 892:chea 893:zyzz
+

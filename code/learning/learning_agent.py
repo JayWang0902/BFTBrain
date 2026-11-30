@@ -33,6 +33,10 @@ parser.add_argument('--probe-low-ratio', type=float, default=0.5, help="Settled 
 parser.add_argument('--probe-ok-ratio', type=float, default=0.7, help="A probe succeeds if its throughput >= ratio x best seen for that protocol [Optional]")
 parser.add_argument('--probe-base', type=int, default=10, help="Initial mean probe interval, in epochs [Optional]")
 parser.add_argument('--probe-cap', type=int, default=320, help="Maximum mean probe interval, in epochs [Optional]")
+# BFTide-style dwell period (baseline). Off by default.
+parser.add_argument('--dwell', type=int, default=0, help="1 = enable BFTide-style dwell period [Optional]")
+parser.add_argument('--dwell-base', type=int, default=5, help="Minimum epochs on a protocol before switching again [Optional]")
+parser.add_argument('--dwell-cap', type=int, default=80, help="Maximum dwell, in epochs [Optional]")
 args = parser.parse_args()
 
 request_queue = queue.Queue()
@@ -567,6 +571,45 @@ class Prober:
         return target
 
 
+class Dweller:
+    """BFTide-style switching damping, used as a baseline (Bhujel et al., 2026).
+
+    A switch happens only if (1) at least `dwell` epochs have passed since the last switch and
+    (2) the model proposed the same target in two consecutive decisions. A rapid re-switch
+    (within 2 x dwell epochs of the previous one) doubles the dwell, up to a cap; a long stable
+    period (4 x dwell epochs) resets it. Deterministic, so all agents agree.
+    """
+
+    def __init__(self):
+        self.dwell = args.dwell_base
+        self.since_switch = 0
+        self.last_protocol = None
+        self.candidate = None
+
+    def observe(self, current_protocol):
+        if current_protocol != self.last_protocol:
+            if self.last_protocol is not None and self.since_switch < 2 * self.dwell:
+                self.dwell = min(self.dwell * 2, args.dwell_cap)
+            self.since_switch = 0
+            self.candidate = None
+        else:
+            self.since_switch += 1
+            if self.since_switch >= 4 * self.dwell:
+                self.dwell = args.dwell_base
+        self.last_protocol = current_protocol
+
+    def filter(self, current_protocol, decision):
+        if decision == current_protocol:
+            self.candidate = None
+            return decision
+        if self.since_switch < self.dwell:
+            return current_protocol
+        if self.candidate != decision:
+            self.candidate = decision
+            return current_protocol
+        return decision
+
+
 def run_agent(agent_stub):
     # init 
     actions = []
@@ -605,6 +648,7 @@ def run_agent(agent_stub):
     logging.info('learning agent has been initialized.')
 
     prober = Prober() if args.probe else None
+    dweller = Dweller() if args.dwell else None
     prev_current_protocol = None  # protocol of the epoch whose throughput arrives as the reward
 
     for episode in range(args.episodes):
@@ -628,6 +672,8 @@ def run_agent(agent_stub):
 
         if prober is not None:
             prober.observe(episode, current_protocol, prev_current_protocol, data[REWARD])
+        if dweller is not None:
+            dweller.observe(current_protocol)
         prev_current_protocol = current_protocol
 
         # discard warm up episodes
@@ -638,8 +684,15 @@ def run_agent(agent_stub):
 
         # retrain and inference
         best_protocol, training_overhead, inference_overhead = model.retrain_and_predict(state, current_protocol)
+        model_choice = best_protocol
         if prober is not None:
             best_protocol = prober.maybe_probe(episode, current_protocol, best_protocol)
+        if dweller is not None:
+            best_protocol = dweller.filter(current_protocol, best_protocol)
+        if best_protocol != model_choice and hasattr(model, 'on_hold_buckets'):
+            # the model's own choice will not run: release its "being explored" mark,
+            # otherwise an untried transition would be predicted -inf forever
+            model.on_hold_buckets.pop((current_protocol, model_choice), None)
 
         # record the state and action for the next episode
         actions.append((current_protocol, best_protocol))

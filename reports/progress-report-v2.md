@@ -2,11 +2,11 @@
 
 Nov 6, 2026 · Jay Wang, David Jiang
 
-> Working version after the intermediate report. Adds the bait-and-stay result (Key result 3, Appendix F) and the revised Phase 3 plan. The submitted version is `progress-report-2026-11.*`.
+> Working version after the intermediate report. Adds the bait-and-stay result (Key result 3, Appendix F) and the first Phase 3 results (Key result 4, Appendix G). The submitted version is `progress-report-2026-11.*`.
 
 ## Summary
 
-An attacker that controls the timing of its behavior can exploit how BFTBrain, a learning-based BFT system, adapts: short on/off attacks cancel the benefit of adapting, and a long attack followed by a stop strands BFTBrain on a slow protocol (about 73% throughput lost with no attack in progress). Phase 3 will let the selector find out when an attack has ended.
+An attacker that controls the timing of its behavior can exploit how BFTBrain, a learning-based BFT system, adapts: short on/off attacks cancel the benefit of adapting, and a long attack followed by a stop strands BFTBrain on a slow protocol (about 73% throughput lost with no attack in progress). Our defense, randomized probing, lets the selector find out when an attack has ended: it escapes the trap and costs nothing without an attack, while two baselines (forgetting, BFTide's dwell period) do not escape or cost throughput everywhere.
 
 ## Motivation and story
 
@@ -18,9 +18,11 @@ An attacker that controls the timing of its behavior can exploit how BFTBrain, a
 
 **What we found.** It depends on the attack's timing. With short on/off attacks, BFTBrain never finishes adapting: during attacks it performs like an attacked Zyzzyva, and when an attack stops it sees the slowness disappear and returns within seconds, so adaptation simply brings no benefit. With an attack longer than BFTBrain's ~10-minute adaptation time, it settles on Prime, the only protocol the attack cannot slow down. Under Prime the attack is invisible, so when the attacker stops, BFTBrain cannot tell and stays on slow Prime. The bait-and-stay attack works.
 
-**What we will do.** Under Prime the attack cannot be observed, so the selector has to test: occasionally and at random times, try the fast protocol for one short epoch, stay if it is fast, and back off if it is not. Random timing means an attacker who wants to keep the system stranded must stay ready to attack all the time, which costs as much as attacking a fixed protocol.
+**What we did about it.** Under Prime the attack cannot be observed, so the selector has to test: occasionally and at random times, try the fast protocol for one short epoch, stay if it is fast, and back off if it is not. Random timing means an attacker who wants to keep the system stranded must stay ready to attack all the time, which costs as much as attacking a fixed protocol.
 
-In one sentence: a learning-based protocol selector can be lured onto a slow protocol and left there, and we aim to let it find its way back.
+In our first experiments this works: the selector returns to the fast protocol about 3.5 minutes after the attack ends.
+
+In one sentence: a learning-based protocol selector can be lured onto a slow protocol and left there, and randomized probing lets it find its way back.
 
 ## Roadmap
 
@@ -35,29 +37,19 @@ Phase 1 is complete and Phase 2 is a short, three-run experiment for the Nov 7 u
 
 3. **A long attack, then a stop, strands BFTBrain (bait-and-stay).** Attacked for 15 minutes, BFTBrain settles on Prime after ~10 minutes; after the attack stops it stays on Prime for the rest of the run (~5 minutes in one run, ~15 minutes and ~440 epochs in a repeat) at ~4,800 req/s instead of ~18,000 on Zyzzyva. BFTBrain's other model structures do not avoid this: one under-explores, the other falls into the same trap faster (Appendix F).
 
+4. **Randomized probing gets BFTBrain out; simple fixes do not.** After the trap attack ends, BFTBrain with probing averages 13,908 req/s (back on Zyzzyva after 209 s), versus ~4,800 for the original and for forgetting, which both stay on Prime. A BFTide-style dwell period does escape, but slowly and erratically (11,705), and it costs about 30% even without an attack. Probing matches the original under short on/off attacks and without an attack (Appendix G).
+
 ![Throughput over time: during attacks BFTBrain falls with Zyzzyva to ~830 req/s; Prime holds ~4,800](figures/phase2-throughput.png)
 
-## Next steps (Phase 3): letting the selector find out an attack has ended
+## Next steps
 
-Next, we will build randomized probing with back-off, then time-capped epochs, and compare them with simple forgetting and BFTide's dwell period.
+Phase 3's first round is done (Key result 4). Three additions make it ready for a paper:
 
-**First result.** In the trap test, randomized probing brings BFTBrain back to Zyzzyva 209 s after the attack ends (the original never returns within 15 minutes), at the cost of three failed probes during the attack (`results/phase3-trap-probe`).
+1. **Probe-aware attacker.** An attacker that knows about probing and resumes the attack whenever the selector leaves Prime. With random probe times it must stay ready all the time; we will measure what that costs it and what it gains.
+2. **Repeats.** Every result so far is a single run; we will repeat the key runs three times to get error bars.
+3. **Probe tuning.** Return after a long attack takes ~3.5 minutes because the probe interval grows to 160 epochs during the attack; a lower cap should shorten this at the price of more failed probes.
 
-| Approach | Idea | Role |
-| --- | --- | --- |
-| Randomized probing with back-off | After settling on a protocol chosen under attack, occasionally try the best attack-free protocol for one epoch at a random time; stay if fast, otherwise return and double the interval | Ours (core) |
-| Time-capped epochs | Cap epoch duration so a failed probe costs ~2 s instead of ~10 s; also speeds the initial adaptation | Ours |
-| Forgetting | Bounded replay buffer (already in BFTBrain) so "leaving Prime is bad" eventually expires | Baseline |
-| Dwell period (BFTide) | Stay at least k epochs after a switch; double k after a rapid re-switch | Baseline |
-
-Dropped from the earlier plan: attack memory (it would keep the selector on Prime longer and worsen the trap). Deprioritized: shared learning models (Appendix F).
-
-Evaluation:
-
-1. Trap test (long attack, then stop): time to return to Zyzzyva after the attack ends.
-2. Short on/off attack: no regression.
-3. No attack: probe overhead.
-4. Probe-aware attacker that resumes the attack as soon as the selector leaves Prime.
+Time-capped epochs (making each failed probe cheaper) are deferred.
 
 ## References
 
@@ -208,3 +200,20 @@ Why the short on/off attacks (Key result 2) did not trigger this: each attack la
 | One model per target protocol | 8,345 | Finds Prime in the second attack, then stays on Prime after it ends (4,794 vs. ~18,000) |
 
 Single runs on one machine; the trap is clear-cut (no exit from Prime in ~150 epochs) and has a mechanism confirmed in the agents' logs, and a repeat with a 15-minute post-attack window showed the same (no exit in ~440 epochs).
+
+## G. Phase 3: probing vs. forgetting vs. dwell period
+
+Each system ran in three scenarios (`results/p3-*`, summary in `results/p3-summary.txt`). Forgetting is BFTBrain's own `--replay-buffer 50`. The dwell period is our implementation of BFTide's rule: switch only if the same target is proposed twice in a row and at least k epochs (5, doubling up to 80 after rapid re-switching) have passed since the last switch. Average throughput in req/s.
+
+| System | Trap: after the attack ends | On/off attack | No attack |
+| --- | --- | --- | --- |
+| Original | 4,791 (stays on Prime) | 10,930 | 17,016 |
+| + forgetting | 4,740 (stays on Prime) | 11,457 | 18,744 |
+| + dwell period | 11,705 (wanders, back on Prime for ~3 min) | 6,215 | 12,018 |
+| + probing | **13,908** (Zyzzyva after 209 s) | 11,371 | 17,694 |
+
+- **Forgetting cannot help** with the trap. Old samples are only dropped when new ones arrive, and once the selector stays on Prime, "leaving Prime is bad" gets no new samples.
+- **The dwell period slows every switch**, including switching away from a bad choice. Without an attack, an early exploratory switch to Prime was held for ~170 epochs.
+- **Throughput drift.** Every no-attack run, the original included, loses throughput in its last minutes, so the drift comes from the single-machine setup, not from the defenses.
+- **Caveat:** single runs; differences below ~2,000 req/s are within noise.
+

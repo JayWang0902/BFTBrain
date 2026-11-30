@@ -1,0 +1,1709 @@
+{0} [ATTACK STATE] time-ms=1796022010135 attacking=false timer-ms=20
+{0} [EPISODE REPORT] episode 0: protocol = pbft , throughput = 3896.87req/s , episode time = 2.5661626s, overall time = 2.566162586212158s , time-ms = 1796022012702
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 1: protocol = pbft , throughput = 6743.21req/s , episode time = 1.482973s, overall time = 4.0491355657577515s , time-ms = 1796022014189
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 2: protocol = pbft , throughput = 8899.29req/s , episode time = 1.1236854s, overall time = 5.1728209257125854s , time-ms = 1796022015314
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 3: protocol = pbft , throughput = 9731.78req/s , episode time = 1.0275618s, overall time = 6.200382709503174s , time-ms = 1796022016342
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 4: protocol = pbft , throughput = 10492.85req/s , episode time = 0.9530297s, overall time = 7.153412401676178s , time-ms = 1796022017295
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 5: protocol = pbft , throughput = 10272.02req/s , episode time = 0.9735188s, overall time = 8.126931190490723s , time-ms = 1796022018269
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 6: protocol = pbft , throughput = 10127.29req/s , episode time = 0.9874312s, overall time = 9.11436241865158s , time-ms = 1796022019257
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 7: protocol = pbft , throughput = 10551.80req/s , episode time = 0.9477052s, overall time = 10.0620676279068s , time-ms = 1796022020204
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 8: protocol = pbft , throughput = 10661.82req/s , episode time = 0.9379263s, overall time = 10.999993920326233s , time-ms = 1796022021143
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 9: protocol = pbft , throughput = 10537.48req/s , episode time = 0.94899327s, overall time = 11.948987185955048s , time-ms = 1796022022092
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 10: protocol = pbft , throughput = 9844.29req/s , episode time = 1.0158178s, overall time = 12.964804947376251s , time-ms = 1796022023108
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 11: protocol = hotstuff , throughput = 10568.75req/s , episode time = 0.9461857s, overall time = 13.91099065542221s , time-ms = 1796022024054
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 12: protocol = hotstuff , throughput = 13023.82req/s , episode time = 0.7678239s, overall time = 14.67881453037262s , time-ms = 1796022024824
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 13: protocol = hotstuff , throughput = 13556.41req/s , episode time = 0.73765856s, overall time = 15.416473090648651s , time-ms = 1796022025562
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 14: protocol = hotstuff , throughput = 13801.08req/s , episode time = 0.7245812s, overall time = 16.141054272651672s , time-ms = 1796022026288
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 15: protocol = hotstuff , throughput = 14372.36req/s , episode time = 0.69578004s, overall time = 16.83683431148529s , time-ms = 1796022026984
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 16: protocol = hotstuff , throughput = 14451.69req/s , episode time = 0.6919605s, overall time = 17.528794825077057s , time-ms = 1796022027676
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 17: protocol = hotstuff , throughput = 13114.09req/s , episode time = 0.7625388s, overall time = 18.291333615779877s , time-ms = 1796022028439
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 18: protocol = hotstuff , throughput = 13455.84req/s , episode time = 0.7431715s, overall time = 19.034505128860474s , time-ms = 1796022029182
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 19: protocol = hotstuff , throughput = 13490.88req/s , episode time = 0.74124175s, overall time = 19.775746881961823s , time-ms = 1796022029923
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 20: protocol = hotstuff , throughput = 13340.62req/s , episode time = 0.7495905s, overall time = 20.525337398052216s , time-ms = 1796022030673
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 21: protocol = hotstuff , throughput = 13073.27req/s , episode time = 0.7649196s, overall time = 21.2902569770813s , time-ms = 1796022031438
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 22: protocol = hotstuff , throughput = 13419.00req/s , episode time = 0.7452122s, overall time = 22.03546917438507s , time-ms = 1796022032184
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 23: protocol = hotstuff , throughput = 13678.80req/s , episode time = 0.7310584s, overall time = 22.766527593135834s , time-ms = 1796022032915
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 24: protocol = hotstuff , throughput = 14056.23req/s , episode time = 0.7114283s, overall time = 23.477955877780914s , time-ms = 1796022033627
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 25: protocol = prime , throughput = 4868.25req/s , episode time = 2.0541244s, overall time = 25.532080233097076s , time-ms = 1796022035681
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 26: protocol = prime , throughput = 4842.54req/s , episode time = 2.065034s, overall time = 27.597114145755768s , time-ms = 1796022037746
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 27: protocol = prime , throughput = 4803.49req/s , episode time = 2.0818183s, overall time = 29.67893248796463s , time-ms = 1796022039828
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 28: protocol = prime , throughput = 4808.66req/s , episode time = 2.0795796s, overall time = 31.75851207971573s , time-ms = 1796022041908
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 29: protocol = prime , throughput = 4796.80req/s , episode time = 2.0847223s, overall time = 33.84323436021805s , time-ms = 1796022043993
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 30: protocol = prime , throughput = 4813.82req/s , episode time = 2.0773506s, overall time = 35.920584976673126s , time-ms = 1796022046071
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 31: protocol = prime , throughput = 4818.52req/s , episode time = 2.075325s, overall time = 37.99590998888016s , time-ms = 1796022048147
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 32: protocol = prime , throughput = 4834.82req/s , episode time = 2.0683284s, overall time = 40.064238369464874s , time-ms = 1796022050215
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 33: protocol = prime , throughput = 4799.30req/s , episode time = 2.0836368s, overall time = 42.147875130176544s , time-ms = 1796022052299
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 34: protocol = prime , throughput = 4789.99req/s , episode time = 2.087688s, overall time = 44.23556309938431s , time-ms = 1796022054387
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 35: protocol = prime , throughput = 4852.17req/s , episode time = 2.060932s, overall time = 46.29649502038956s , time-ms = 1796022056448
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 36: protocol = prime , throughput = 4817.69req/s , episode time = 2.0756838s, overall time = 48.372178852558136s , time-ms = 1796022058524
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 37: protocol = prime , throughput = 4809.70req/s , episode time = 2.0791302s, overall time = 50.45130902528763s , time-ms = 1796022060604
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 38: protocol = prime , throughput = 4792.23req/s , episode time = 2.08671s, overall time = 52.53801900148392s , time-ms = 1796022062691
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 39: protocol = prime , throughput = 4817.71req/s , episode time = 2.0756736s, overall time = 54.613692581653595s , time-ms = 1796022064767
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 40: protocol = prime , throughput = 4804.39req/s , episode time = 2.0814278s, overall time = 56.69512039422989s , time-ms = 1796022066848
+{0} nextProtocol = sbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 41: protocol = sbft , throughput = 15219.36req/s , episode time = 0.65705794s, overall time = 57.35217833518982s , time-ms = 1796022067505
+{0} nextProtocol = sbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 42: protocol = sbft , throughput = 15455.46req/s , episode time = 0.6470205s, overall time = 57.999198853969574s , time-ms = 1796022068153
+{0} nextProtocol = sbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 43: protocol = sbft , throughput = 15745.53req/s , episode time = 0.63510084s, overall time = 58.63429969549179s , time-ms = 1796022068788
+{0} nextProtocol = sbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 44: protocol = sbft , throughput = 15612.55req/s , episode time = 0.6405104s, overall time = 59.27481007575989s , time-ms = 1796022069429
+{0} nextProtocol = sbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 45: protocol = sbft , throughput = 15380.03req/s , episode time = 0.6501939s, overall time = 59.92500400543213s , time-ms = 1796022070079
+{0} nextProtocol = sbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 46: protocol = sbft , throughput = 15739.57req/s , episode time = 0.63534147s, overall time = 60.560345470905304s , time-ms = 1796022070715
+{0} nextProtocol = sbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 47: protocol = sbft , throughput = 15763.28req/s , episode time = 0.6343856s, overall time = 61.194731056690216s , time-ms = 1796022071349
+{0} nextProtocol = sbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 48: protocol = sbft , throughput = 15881.71req/s , episode time = 0.6296551s, overall time = 61.824386179447174s , time-ms = 1796022071979
+{0} nextProtocol = sbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 49: protocol = sbft , throughput = 15665.24req/s , episode time = 0.6383561s, overall time = 62.462742269039154s , time-ms = 1796022072618
+{0} nextProtocol = sbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 50: protocol = sbft , throughput = 15775.86req/s , episode time = 0.6338798s, overall time = 63.0966220498085s , time-ms = 1796022073252
+{0} nextProtocol = sbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 51: protocol = sbft , throughput = 15950.35req/s , episode time = 0.6269455s, overall time = 63.72356754541397s , time-ms = 1796022073879
+{0} nextProtocol = sbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 52: protocol = sbft , throughput = 15652.11req/s , episode time = 0.6388916s, overall time = 64.36245912313461s , time-ms = 1796022074518
+{0} nextProtocol = sbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 53: protocol = sbft , throughput = 15810.69req/s , episode time = 0.6324833s, overall time = 64.99494242668152s , time-ms = 1796022075151
+{0} nextProtocol = sbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 54: protocol = sbft , throughput = 15797.22req/s , episode time = 0.63302284s, overall time = 65.62796527147293s , time-ms = 1796022075784
+{0} nextProtocol = sbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 55: protocol = sbft , throughput = 15535.33req/s , episode time = 0.64369416s, overall time = 66.2716594338417s , time-ms = 1796022076428
+{0} nextProtocol = sbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 56: protocol = sbft , throughput = 15232.96req/s , episode time = 0.6564712s, overall time = 66.92813062667847s , time-ms = 1796022077084
+{0} nextProtocol = sbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 57: protocol = sbft , throughput = 15953.31req/s , episode time = 0.62682927s, overall time = 67.55495989322662s , time-ms = 1796022077711
+{0} nextProtocol = sbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 58: protocol = sbft , throughput = 14919.53req/s , episode time = 0.6702626s, overall time = 68.22522246837616s , time-ms = 1796022078382
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 59: protocol = zyzzyva , throughput = 19932.54req/s , episode time = 0.5016923s, overall time = 68.72691476345062s , time-ms = 1796022078884
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 60: protocol = zyzzyva , throughput = 19827.07req/s , episode time = 0.50436085s, overall time = 69.23127561807632s , time-ms = 1796022079388
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 61: protocol = zyzzyva , throughput = 20310.08req/s , episode time = 0.49236637s, overall time = 69.7236419916153s , time-ms = 1796022079881
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 62: protocol = zyzzyva , throughput = 20457.28req/s , episode time = 0.48882356s, overall time = 70.21246555447578s , time-ms = 1796022080370
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 63: protocol = zyzzyva , throughput = 20929.04req/s , episode time = 0.47780487s, overall time = 70.69027042388916s , time-ms = 1796022080848
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 64: protocol = zyzzyva , throughput = 21255.21req/s , episode time = 0.470473s, overall time = 71.16074341535568s , time-ms = 1796022081319
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 65: protocol = zyzzyva , throughput = 21023.83req/s , episode time = 0.47565064s, overall time = 71.63639405369759s , time-ms = 1796022081794
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 66: protocol = zyzzyva , throughput = 20327.11req/s , episode time = 0.49195388s, overall time = 72.12834793329239s , time-ms = 1796022082287
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 67: protocol = zyzzyva , throughput = 19057.88req/s , episode time = 0.52471733s, overall time = 72.653065264225s , time-ms = 1796022082811
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 68: protocol = zyzzyva , throughput = 18880.57req/s , episode time = 0.52964497s, overall time = 73.1827102303505s , time-ms = 1796022083341
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 69: protocol = zyzzyva , throughput = 20582.93req/s , episode time = 0.48583946s, overall time = 73.6685496866703s , time-ms = 1796022083827
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 70: protocol = zyzzyva , throughput = 20503.84req/s , episode time = 0.4877135s, overall time = 74.1562631726265s , time-ms = 1796022084315
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 71: protocol = zyzzyva , throughput = 19547.08req/s , episode time = 0.51158524s, overall time = 74.6678484082222s , time-ms = 1796022084827
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 72: protocol = zyzzyva , throughput = 20071.76req/s , episode time = 0.4982123s, overall time = 75.16606071591377s , time-ms = 1796022085325
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 73: protocol = zyzzyva , throughput = 20730.23req/s , episode time = 0.48238733s, overall time = 75.64844805002213s , time-ms = 1796022085808
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 74: protocol = zyzzyva , throughput = 20899.64req/s , episode time = 0.4784772s, overall time = 76.12692525982857s , time-ms = 1796022086287
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 75: protocol = zyzzyva , throughput = 21289.65req/s , episode time = 0.4697119s, overall time = 76.59663715958595s , time-ms = 1796022086756
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 76: protocol = zyzzyva , throughput = 20005.63req/s , episode time = 0.4998593s, overall time = 77.09649646282196s , time-ms = 1796022087257
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 77: protocol = zyzzyva , throughput = 20419.27req/s , episode time = 0.48973346s, overall time = 77.58622992038727s , time-ms = 1796022087746
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 78: protocol = prime , throughput = 4859.52req/s , episode time = 2.0578175s, overall time = 79.64404737949371s , time-ms = 1796022089804
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 79: protocol = prime , throughput = 4814.14req/s , episode time = 2.0772157s, overall time = 81.72126305103302s , time-ms = 1796022091882
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 80: protocol = prime , throughput = 4831.86req/s , episode time = 2.0695982s, overall time = 83.79086124897003s , time-ms = 1796022093952
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 81: protocol = prime , throughput = 4839.02req/s , episode time = 2.0665321s, overall time = 85.8573933839798s , time-ms = 1796022096018
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 82: protocol = prime , throughput = 4822.11req/s , episode time = 2.0737822s, overall time = 87.93117558956146s , time-ms = 1796022098092
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 83: protocol = prime , throughput = 4804.40req/s , episode time = 2.0814254s, overall time = 90.01260101795197s , time-ms = 1796022100174
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 84: protocol = prime , throughput = 4797.58req/s , episode time = 2.0843854s, overall time = 92.09698641300201s , time-ms = 1796022102259
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 85: protocol = prime , throughput = 4787.48req/s , episode time = 2.088781s, overall time = 94.18576753139496s , time-ms = 1796022104348
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 86: protocol = prime , throughput = 4811.95req/s , episode time = 2.078161s, overall time = 96.2639285326004s , time-ms = 1796022106426
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 87: protocol = zyzzyva , throughput = 20980.97req/s , episode time = 0.47662237s, overall time = 96.74055090546608s , time-ms = 1796022106903
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 88: protocol = zyzzyva , throughput = 21119.18req/s , episode time = 0.47350314s, overall time = 97.21405404806137s , time-ms = 1796022107377
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 89: protocol = zyzzyva , throughput = 21214.78req/s , episode time = 0.47136953s, overall time = 97.68542358279228s , time-ms = 1796022107848
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 90: protocol = zyzzyva , throughput = 21041.50req/s , episode time = 0.4752513s, overall time = 98.16067487001419s , time-ms = 1796022108323
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 91: protocol = zyzzyva , throughput = 21483.90req/s , episode time = 0.46546486s, overall time = 98.62613973021507s , time-ms = 1796022108789
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 92: protocol = zyzzyva , throughput = 21495.99req/s , episode time = 0.46520296s, overall time = 99.09134268760681s , time-ms = 1796022109255
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 93: protocol = zyzzyva , throughput = 20825.33req/s , episode time = 0.48018456s, overall time = 99.57152724266052s , time-ms = 1796022109735
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 94: protocol = zyzzyva , throughput = 18527.46req/s , episode time = 0.53973955s, overall time = 100.11126679182053s , time-ms = 1796022110275
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 95: protocol = zyzzyva , throughput = 20801.95req/s , episode time = 0.48072428s, overall time = 100.59199106693268s , time-ms = 1796022110756
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 96: protocol = zyzzyva , throughput = 21190.11req/s , episode time = 0.4719183s, overall time = 101.06390938162804s , time-ms = 1796022111228
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 97: protocol = zyzzyva , throughput = 20932.93req/s , episode time = 0.47771627s, overall time = 101.54162564873695s , time-ms = 1796022111706
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 98: protocol = zyzzyva , throughput = 21184.75req/s , episode time = 0.47203776s, overall time = 102.01366341114044s , time-ms = 1796022112178
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 99: protocol = zyzzyva , throughput = 21364.30req/s , episode time = 0.46807063s, overall time = 102.48173403739929s , time-ms = 1796022112646
+{0} nextProtocol = zyzzyva
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 100: protocol = zyzzyva , throughput = 20392.38req/s , episode time = 0.49037936s, overall time = 102.97211340069771s , time-ms = 1796022113137
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 101: protocol = cheapbft , throughput = 16451.59req/s , episode time = 0.607844s, overall time = 103.57995739579201s , time-ms = 1796022113745
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 102: protocol = cheapbft , throughput = 16595.01req/s , episode time = 0.60259086s, overall time = 104.18254825472832s , time-ms = 1796022114348
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 103: protocol = cheapbft , throughput = 16768.38req/s , episode time = 0.59636074s, overall time = 104.77890899777412s , time-ms = 1796022114944
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 104: protocol = cheapbft , throughput = 16936.41req/s , episode time = 0.5904439s, overall time = 105.36935290694237s , time-ms = 1796022115535
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 105: protocol = cheapbft , throughput = 16889.53req/s , episode time = 0.5920827s, overall time = 105.96143558621407s , time-ms = 1796022116127
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 106: protocol = cheapbft , throughput = 16887.57req/s , episode time = 0.59215146s, overall time = 106.55358704924583s , time-ms = 1796022116719
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 107: protocol = cheapbft , throughput = 16680.63req/s , episode time = 0.5994976s, overall time = 107.15308466553688s , time-ms = 1796022117319
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 108: protocol = cheapbft , throughput = 17101.59req/s , episode time = 0.5847408s, overall time = 107.73782548308372s , time-ms = 1796022117904
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 109: protocol = cheapbft , throughput = 16647.25req/s , episode time = 0.60069984s, overall time = 108.33852532505989s , time-ms = 1796022118505
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 110: protocol = cheapbft , throughput = 16884.59req/s , episode time = 0.59225607s, overall time = 108.93078139424324s , time-ms = 1796022119097
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 111: protocol = cheapbft , throughput = 16825.51req/s , episode time = 0.5943357s, overall time = 109.5251170694828s , time-ms = 1796022119692
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 112: protocol = cheapbft , throughput = 16424.99req/s , episode time = 0.60882837s, overall time = 110.13394543528557s , time-ms = 1796022120301
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 113: protocol = cheapbft , throughput = 16663.00req/s , episode time = 0.600132s, overall time = 110.73407742381096s , time-ms = 1796022120901
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 114: protocol = cheapbft , throughput = 16869.65req/s , episode time = 0.5927805s, overall time = 111.32685789465904s , time-ms = 1796022121494
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 115: protocol = cheapbft , throughput = 16800.68req/s , episode time = 0.5952139s, overall time = 111.92207178473473s , time-ms = 1796022122090
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 116: protocol = cheapbft , throughput = 16324.00req/s , episode time = 0.61259496s, overall time = 112.53466674685478s , time-ms = 1796022122702
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 117: protocol = cheapbft , throughput = 16622.75req/s , episode time = 0.60158515s, overall time = 113.1362518966198s , time-ms = 1796022123304
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 118: protocol = cheapbft , throughput = 16865.63req/s , episode time = 0.5929219s, overall time = 113.72917380928993s , time-ms = 1796022123897
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 119: protocol = cheapbft , throughput = 16585.98req/s , episode time = 0.60291886s, overall time = 114.33209267258644s , time-ms = 1796022124500
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 120: protocol = cheapbft , throughput = 16981.74req/s , episode time = 0.58886796s, overall time = 114.92096063494682s , time-ms = 1796022125089
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 121: protocol = cheapbft , throughput = 16699.07req/s , episode time = 0.5988359s, overall time = 115.51979652047157s , time-ms = 1796022125688
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 122: protocol = cheapbft , throughput = 16688.81req/s , episode time = 0.5992039s, overall time = 116.11900040507317s , time-ms = 1796022126288
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 123: protocol = cheapbft , throughput = 16697.53req/s , episode time = 0.59889096s, overall time = 116.71789136528969s , time-ms = 1796022126887
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 124: protocol = cheapbft , throughput = 16926.48req/s , episode time = 0.5907904s, overall time = 117.30868175625801s , time-ms = 1796022127478
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 125: protocol = cheapbft , throughput = 16636.09req/s , episode time = 0.6011029s, overall time = 117.90978464484215s , time-ms = 1796022128079
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 126: protocol = cheapbft , throughput = 16585.38req/s , episode time = 0.60294086s, overall time = 118.51272550225258s , time-ms = 1796022128682
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 127: protocol = cheapbft , throughput = 16705.78req/s , episode time = 0.5985954s, overall time = 119.11132088303566s , time-ms = 1796022129281
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 128: protocol = pbft , throughput = 10608.56req/s , episode time = 0.94263524s, overall time = 120.05395612120628s , time-ms = 1796022130224
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 129: protocol = pbft , throughput = 10763.69req/s , episode time = 0.92904973s, overall time = 120.98300585150719s , time-ms = 1796022131153
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 130: protocol = pbft , throughput = 10825.06req/s , episode time = 0.92378217s, overall time = 121.90678802132607s , time-ms = 1796022132077
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 131: protocol = pbft , throughput = 10721.56req/s , episode time = 0.9327003s, overall time = 122.83948829770088s , time-ms = 1796022133010
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 132: protocol = pbft , throughput = 10615.86req/s , episode time = 0.94198704s, overall time = 123.78147533535957s , time-ms = 1796022133952
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 133: protocol = pbft , throughput = 10860.11req/s , episode time = 0.92080116s, overall time = 124.7022764980793s , time-ms = 1796022134873
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 134: protocol = pbft , throughput = 10760.65req/s , episode time = 0.929312s, overall time = 125.63158848881721s , time-ms = 1796022135803
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 135: protocol = pbft , throughput = 10807.69req/s , episode time = 0.92526716s, overall time = 126.55685564875603s , time-ms = 1796022136728
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 136: protocol = pbft , throughput = 10827.88req/s , episode time = 0.9235421s, overall time = 127.48039773106575s , time-ms = 1796022137652
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 137: protocol = pbft , throughput = 10722.17req/s , episode time = 0.93264663s, overall time = 128.41304436326027s , time-ms = 1796022138585
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 138: protocol = pbft , throughput = 10797.08req/s , episode time = 0.92617595s, overall time = 129.33922031521797s , time-ms = 1796022139511
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 139: protocol = pbft , throughput = 10583.58req/s , episode time = 0.94486s, overall time = 130.28408029675484s , time-ms = 1796022140456
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 140: protocol = pbft , throughput = 10421.02req/s , episode time = 0.9595994s, overall time = 131.24367967247963s , time-ms = 1796022141416
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 141: protocol = pbft , throughput = 10839.05req/s , episode time = 0.92259026s, overall time = 132.16626992821693s , time-ms = 1796022142339
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 142: protocol = pbft , throughput = 10155.74req/s , episode time = 0.98466486s, overall time = 133.15093478560448s , time-ms = 1796022143324
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 143: protocol = pbft , throughput = 10722.94req/s , episode time = 0.9325798s, overall time = 134.0835146009922s , time-ms = 1796022144257
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 144: protocol = pbft , throughput = 10652.08req/s , episode time = 0.9387837s, overall time = 135.02229830622673s , time-ms = 1796022145196
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 145: protocol = pbft , throughput = 10900.38req/s , episode time = 0.9173993s, overall time = 135.93969759345055s , time-ms = 1796022146113
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 146: protocol = pbft , throughput = 10871.40req/s , episode time = 0.9198447s, overall time = 136.85954228043556s , time-ms = 1796022147033
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 147: protocol = pbft , throughput = 10785.56req/s , episode time = 0.9271654s, overall time = 137.78670766949654s , time-ms = 1796022147960
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 148: protocol = pbft , throughput = 10751.06req/s , episode time = 0.93014103s, overall time = 138.71684870123863s , time-ms = 1796022148891
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 149: protocol = pbft , throughput = 10847.91req/s , episode time = 0.9218364s, overall time = 139.63868507742882s , time-ms = 1796022149813
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 150: protocol = pbft , throughput = 10657.52req/s , episode time = 0.93830466s, overall time = 140.57698974013329s , time-ms = 1796022150751
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 151: protocol = pbft , throughput = 10709.77req/s , episode time = 0.93372715s, overall time = 141.5107168853283s , time-ms = 1796022151685
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 152: protocol = pbft , throughput = 10698.03req/s , episode time = 0.93475133s, overall time = 142.44546821713448s , time-ms = 1796022152620
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 153: protocol = pbft , throughput = 10494.81req/s , episode time = 0.9528516s, overall time = 143.3983198106289s , time-ms = 1796022153573
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 154: protocol = pbft , throughput = 10638.72req/s , episode time = 0.9399623s, overall time = 144.3382821381092s , time-ms = 1796022154513
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 155: protocol = pbft , throughput = 10550.56req/s , episode time = 0.94781655s, overall time = 145.28609868884087s , time-ms = 1796022155461
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 156: protocol = pbft , throughput = 10773.89req/s , episode time = 0.92816997s, overall time = 146.21426865458488s , time-ms = 1796022156390
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 157: protocol = pbft , throughput = 9938.22req/s , episode time = 1.0062164s, overall time = 147.2204850614071s , time-ms = 1796022157396
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 158: protocol = pbft , throughput = 10153.39req/s , episode time = 0.9848928s, overall time = 148.20537784695625s , time-ms = 1796022158381
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 159: protocol = pbft , throughput = 10589.21req/s , episode time = 0.9443579s, overall time = 149.14973571896553s , time-ms = 1796022159326
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 160: protocol = pbft , throughput = 10690.96req/s , episode time = 0.9353696s, overall time = 150.08510532975197s , time-ms = 1796022160261
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 161: protocol = pbft , throughput = 10768.85req/s , episode time = 0.92860407s, overall time = 151.0137093961239s , time-ms = 1796022161190
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 162: protocol = pbft , throughput = 10623.94req/s , episode time = 0.94127023s, overall time = 151.9549796283245s , time-ms = 1796022162132
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 163: protocol = pbft , throughput = 10484.86req/s , episode time = 0.953756s, overall time = 152.9087356030941s , time-ms = 1796022163085
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 164: protocol = pbft , throughput = 10948.41req/s , episode time = 0.91337454s, overall time = 153.8221101462841s , time-ms = 1796022163999
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 165: protocol = pbft , throughput = 10802.51req/s , episode time = 0.9257107s, overall time = 154.7478208243847s , time-ms = 1796022164925
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 166: protocol = pbft , throughput = 10760.26req/s , episode time = 0.9293456s, overall time = 155.67716643214226s , time-ms = 1796022165854
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 167: protocol = pbft , throughput = 10770.53req/s , episode time = 0.92845964s, overall time = 156.60562607645988s , time-ms = 1796022166783
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 168: protocol = pbft , throughput = 10752.28req/s , episode time = 0.9300352s, overall time = 157.53566125035286s , time-ms = 1796022167713
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 169: protocol = pbft , throughput = 10832.22req/s , episode time = 0.92317164s, overall time = 158.4588328897953s , time-ms = 1796022168637
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 170: protocol = cheapbft , throughput = 16738.91req/s , episode time = 0.59741056s, overall time = 159.05624344944954s , time-ms = 1796022169234
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 171: protocol = cheapbft , throughput = 16677.91req/s , episode time = 0.59959567s, overall time = 159.65583911538124s , time-ms = 1796022169834
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 172: protocol = cheapbft , throughput = 16459.27req/s , episode time = 0.60756046s, overall time = 160.26339957118034s , time-ms = 1796022170442
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 173: protocol = cheapbft , throughput = 16711.87req/s , episode time = 0.5983771s, overall time = 160.86177667975426s , time-ms = 1796022171040
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 174: protocol = cheapbft , throughput = 17006.85req/s , episode time = 0.58799833s, overall time = 161.44977501034737s , time-ms = 1796022171629
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 175: protocol = cheapbft , throughput = 16798.67req/s , episode time = 0.5952853s, overall time = 162.0450603067875s , time-ms = 1796022172224
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 176: protocol = cheapbft , throughput = 16871.17req/s , episode time = 0.5927271s, overall time = 162.6377874314785s , time-ms = 1796022172817
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 177: protocol = cheapbft , throughput = 16617.35req/s , episode time = 0.60178053s, overall time = 163.2395679652691s , time-ms = 1796022173419
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 178: protocol = cheapbft , throughput = 16963.55req/s , episode time = 0.58949906s, overall time = 163.82906702160835s , time-ms = 1796022174009
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 179: protocol = cheapbft , throughput = 16528.23req/s , episode time = 0.6050256s, overall time = 164.43409261107445s , time-ms = 1796022174614
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 180: protocol = cheapbft , throughput = 16671.47req/s , episode time = 0.59982705s, overall time = 165.03391966223717s , time-ms = 1796022175214
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 181: protocol = cheapbft , throughput = 16856.59req/s , episode time = 0.59323967s, overall time = 165.6271593272686s , time-ms = 1796022175808
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 182: protocol = cheapbft , throughput = 16773.95req/s , episode time = 0.59616256s, overall time = 166.22332188487053s , time-ms = 1796022176404
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 183: protocol = cheapbft , throughput = 16633.02req/s , episode time = 0.6012136s, overall time = 166.82453545928s , time-ms = 1796022177005
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 184: protocol = cheapbft , throughput = 16622.00req/s , episode time = 0.6016123s, overall time = 167.42614778876305s , time-ms = 1796022177607
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 185: protocol = cheapbft , throughput = 16333.37req/s , episode time = 0.6122434s, overall time = 168.03839120268822s , time-ms = 1796022178221
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 186: protocol = cheapbft , throughput = 16857.94req/s , episode time = 0.59319234s, overall time = 168.6315835416317s , time-ms = 1796022178815
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 187: protocol = cheapbft , throughput = 17026.63req/s , episode time = 0.58731526s, overall time = 169.21889880299568s , time-ms = 1796022179402
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 188: protocol = cheapbft , throughput = 16772.71req/s , episode time = 0.5962067s, overall time = 169.8151055276394s , time-ms = 1796022179999
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 189: protocol = cheapbft , throughput = 16247.43req/s , episode time = 0.61548185s, overall time = 170.4305873811245s , time-ms = 1796022180615
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 190: protocol = cheapbft , throughput = 16838.53req/s , episode time = 0.593876s, overall time = 171.02446338534355s , time-ms = 1796022181209
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 191: protocol = cheapbft , throughput = 16808.66req/s , episode time = 0.59493136s, overall time = 171.619394749403s , time-ms = 1796022181804
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 192: protocol = cheapbft , throughput = 16647.61req/s , episode time = 0.6006867s, overall time = 172.22008147835732s , time-ms = 1796022182405
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 193: protocol = cheapbft , throughput = 16003.83req/s , episode time = 0.6248506s, overall time = 172.84493204951286s , time-ms = 1796022183030
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 194: protocol = cheapbft , throughput = 16758.45req/s , episode time = 0.59671396s, overall time = 173.4416460096836s , time-ms = 1796022183627
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 195: protocol = cheapbft , throughput = 16871.96req/s , episode time = 0.5926995s, overall time = 174.0343455374241s , time-ms = 1796022184219
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 196: protocol = cheapbft , throughput = 16815.25req/s , episode time = 0.5946984s, overall time = 174.62904396653175s , time-ms = 1796022184814
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 197: protocol = cheapbft , throughput = 16682.69req/s , episode time = 0.5994236s, overall time = 175.228467553854s , time-ms = 1796022185414
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 198: protocol = cheapbft , throughput = 16970.74req/s , episode time = 0.5892495s, overall time = 175.81771704554558s , time-ms = 1796022186004
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 199: protocol = cheapbft , throughput = 16774.13req/s , episode time = 0.59615624s, overall time = 176.41387328505516s , time-ms = 1796022186600
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 200: protocol = cheapbft , throughput = 16969.26req/s , episode time = 0.58930105s, overall time = 177.00317433476448s , time-ms = 1796022187189
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 201: protocol = cheapbft , throughput = 16960.88req/s , episode time = 0.5895922s, overall time = 177.59276655316353s , time-ms = 1796022187779
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 202: protocol = cheapbft , throughput = 16761.66req/s , episode time = 0.5965997s, overall time = 178.18936625123024s , time-ms = 1796022188376
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 203: protocol = cheapbft , throughput = 16938.78req/s , episode time = 0.5903613s, overall time = 178.77972754836082s , time-ms = 1796022188966
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 204: protocol = cheapbft , throughput = 16771.91req/s , episode time = 0.59623516s, overall time = 179.3759627044201s , time-ms = 1796022189563
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [ATTACK STATE] time-ms=1796022190411 attacking=true timer-ms=20
+{0} [EPISODE REPORT] episode 205: protocol = cheapbft , throughput = 2160.58req/s , episode time = 4.6283784s, overall time = 184.00434109568596s , time-ms = 1796022194191
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 206: protocol = cheapbft , throughput = 840.70req/s , episode time = 11.894817s, overall time = 195.89915844798088s , time-ms = 1796022206086
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 207: protocol = cheapbft , throughput = 843.04req/s , episode time = 11.861846s, overall time = 207.7610044181347s , time-ms = 1796022217949
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 208: protocol = cheapbft , throughput = 848.03req/s , episode time = 11.792066s, overall time = 219.55307003855705s , time-ms = 1796022229741
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 209: protocol = cheapbft , throughput = 841.93req/s , episode time = 11.877538s, overall time = 231.430607765913s , time-ms = 1796022241619
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 210: protocol = cheapbft , throughput = 838.06req/s , episode time = 11.932296s, overall time = 243.36290356516838s , time-ms = 1796022253552
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 211: protocol = cheapbft , throughput = 844.24req/s , episode time = 11.844912s, overall time = 255.20781514048576s , time-ms = 1796022265397
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 212: protocol = cheapbft , throughput = 842.91req/s , episode time = 11.8637295s, overall time = 267.0715446174145s , time-ms = 1796022277262
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 213: protocol = cheapbft , throughput = 844.68req/s , episode time = 11.83879s, overall time = 278.91033455729485s , time-ms = 1796022289101
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 214: protocol = cheapbft , throughput = 843.00req/s , episode time = 11.862362s, overall time = 290.77269646525383s , time-ms = 1796022300964
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 215: protocol = cheapbft , throughput = 843.28req/s , episode time = 11.858405s, overall time = 302.63110157847404s , time-ms = 1796022312823
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 216: protocol = cheapbft , throughput = 842.57req/s , episode time = 11.868435s, overall time = 314.4995364844799s , time-ms = 1796022324692
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 217: protocol = cheapbft , throughput = 842.89req/s , episode time = 11.86397s, overall time = 326.36350628733635s , time-ms = 1796022336557
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 218: protocol = cheapbft , throughput = 844.44req/s , episode time = 11.842196s, overall time = 338.2057027518749s , time-ms = 1796022348399
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 219: protocol = cheapbft , throughput = 840.88req/s , episode time = 11.89228s, overall time = 350.0979823768139s , time-ms = 1796022360292
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 220: protocol = cheapbft , throughput = 1024.11req/s , episode time = 9.764605s, overall time = 359.86258694529533s , time-ms = 1796022370057
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [ATTACK STATE] time-ms=1796022370142 attacking=false timer-ms=20
+{0} [EPISODE REPORT] episode 221: protocol = cheapbft , throughput = 16408.56req/s , episode time = 0.6094378s, overall time = 360.4720247685909s , time-ms = 1796022370667
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 222: protocol = cheapbft , throughput = 16339.22req/s , episode time = 0.6120243s, overall time = 361.0840490758419s , time-ms = 1796022371279
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 223: protocol = cheapbft , throughput = 16197.33req/s , episode time = 0.6173858s, overall time = 361.70143488049507s , time-ms = 1796022371896
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 224: protocol = cheapbft , throughput = 16255.59req/s , episode time = 0.615173s, overall time = 362.31660786271095s , time-ms = 1796022372512
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 225: protocol = cheapbft , throughput = 16300.06req/s , episode time = 0.6134948s, overall time = 362.9301026761532s , time-ms = 1796022373125
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 226: protocol = cheapbft , throughput = 16465.12req/s , episode time = 0.60734445s, overall time = 363.5374471247196s , time-ms = 1796022373733
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 227: protocol = cheapbft , throughput = 16238.40req/s , episode time = 0.6158243s, overall time = 364.15327140688896s , time-ms = 1796022374349
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 228: protocol = cheapbft , throughput = 16150.87req/s , episode time = 0.6191616s, overall time = 364.7724330127239s , time-ms = 1796022374968
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 229: protocol = cheapbft , throughput = 16279.72req/s , episode time = 0.6142611s, overall time = 365.3866941034794s , time-ms = 1796022375582
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 230: protocol = cheapbft , throughput = 16274.33req/s , episode time = 0.6144648s, overall time = 366.0011589229107s , time-ms = 1796022376197
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 231: protocol = cheapbft , throughput = 16472.98req/s , episode time = 0.60705465s, overall time = 366.60821357369423s , time-ms = 1796022376804
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 232: protocol = cheapbft , throughput = 16376.56req/s , episode time = 0.6106287s, overall time = 367.21884229779243s , time-ms = 1796022377415
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 233: protocol = cheapbft , throughput = 16479.30req/s , episode time = 0.60682184s, overall time = 367.8256641328335s , time-ms = 1796022378022
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 234: protocol = cheapbft , throughput = 16091.88req/s , episode time = 0.6214316s, overall time = 368.44709572196007s , time-ms = 1796022378643
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 235: protocol = cheapbft , throughput = 16464.79req/s , episode time = 0.6073566s, overall time = 369.05445232987404s , time-ms = 1796022379251
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 236: protocol = cheapbft , throughput = 16446.67req/s , episode time = 0.60802567s, overall time = 369.6624779999256s , time-ms = 1796022379859
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 237: protocol = cheapbft , throughput = 16401.08req/s , episode time = 0.6097158s, overall time = 370.27219381928444s , time-ms = 1796022380469
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 238: protocol = cheapbft , throughput = 16091.12req/s , episode time = 0.6214608s, overall time = 370.89365461468697s , time-ms = 1796022381091
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 239: protocol = cheapbft , throughput = 16584.60req/s , episode time = 0.6029689s, overall time = 371.49662348628044s , time-ms = 1796022381694
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 240: protocol = cheapbft , throughput = 16582.00req/s , episode time = 0.6030634s, overall time = 372.09968689084053s , time-ms = 1796022382297
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 241: protocol = cheapbft , throughput = 15802.77req/s , episode time = 0.63280064s, overall time = 372.7324875295162s , time-ms = 1796022382930
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 242: protocol = cheapbft , throughput = 15946.82req/s , episode time = 0.62708414s, overall time = 373.35957166552544s , time-ms = 1796022383557
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 243: protocol = cheapbft , throughput = 16802.35req/s , episode time = 0.5951548s, overall time = 373.95472648739815s , time-ms = 1796022384153
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 244: protocol = cheapbft , throughput = 16386.57req/s , episode time = 0.6102559s, overall time = 374.5649823844433s , time-ms = 1796022384763
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 245: protocol = cheapbft , throughput = 16833.58req/s , episode time = 0.5940507s, overall time = 375.1590330898762s , time-ms = 1796022385357
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 246: protocol = cheapbft , throughput = 16876.41req/s , episode time = 0.5925431s, overall time = 375.75157621502876s , time-ms = 1796022385950
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 247: protocol = cheapbft , throughput = 16807.10req/s , episode time = 0.5949868s, overall time = 376.34656301140785s , time-ms = 1796022386545
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 248: protocol = cheapbft , throughput = 16746.99req/s , episode time = 0.59712213s, overall time = 376.943685144186s , time-ms = 1796022387143
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 249: protocol = cheapbft , throughput = 16704.51req/s , episode time = 0.59864074s, overall time = 377.5423258841038s , time-ms = 1796022387741
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 250: protocol = cheapbft , throughput = 16675.89req/s , episode time = 0.59966815s, overall time = 378.1419940292835s , time-ms = 1796022388341
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 251: protocol = cheapbft , throughput = 17029.71req/s , episode time = 0.587209s, overall time = 378.7292030155659s , time-ms = 1796022388929
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 252: protocol = prime , throughput = 4742.06req/s , episode time = 2.1087892s, overall time = 380.837992221117s , time-ms = 1796022391038
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 253: protocol = prime , throughput = 4796.78req/s , episode time = 2.0847316s, overall time = 382.9227237999439s , time-ms = 1796022393123
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 254: protocol = prime , throughput = 4800.36req/s , episode time = 2.0831778s, overall time = 385.0059016048908s , time-ms = 1796022395206
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 255: protocol = prime , throughput = 4799.64req/s , episode time = 2.083489s, overall time = 387.08939054608345s , time-ms = 1796022397290
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 256: protocol = prime , throughput = 4821.74req/s , episode time = 2.0739398s, overall time = 389.1633303463459s , time-ms = 1796022399364
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 257: protocol = prime , throughput = 4811.60req/s , episode time = 2.0783107s, overall time = 391.241641074419s , time-ms = 1796022401442
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 258: protocol = prime , throughput = 4781.91req/s , episode time = 2.091216s, overall time = 393.33285716176033s , time-ms = 1796022403534
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 259: protocol = prime , throughput = 4788.86req/s , episode time = 2.0881813s, overall time = 395.42103841900826s , time-ms = 1796022405622
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 260: protocol = prime , throughput = 4814.66req/s , episode time = 2.0769897s, overall time = 397.4980280697346s , time-ms = 1796022407699
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 261: protocol = prime , throughput = 4826.57req/s , episode time = 2.0718663s, overall time = 399.5698943436146s , time-ms = 1796022409771
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 262: protocol = prime , throughput = 4668.98req/s , episode time = 2.141796s, overall time = 401.7116904556751s , time-ms = 1796022411913
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 263: protocol = prime , throughput = 4701.05req/s , episode time = 2.1271846s, overall time = 403.83887508511543s , time-ms = 1796022414040
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 264: protocol = prime , throughput = 4695.03req/s , episode time = 2.1299136s, overall time = 405.96878865361214s , time-ms = 1796022416171
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 265: protocol = prime , throughput = 4612.76req/s , episode time = 2.167898s, overall time = 408.13668659329414s , time-ms = 1796022418339
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 266: protocol = prime , throughput = 4636.72req/s , episode time = 2.1566963s, overall time = 410.2933829128742s , time-ms = 1796022420495
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 267: protocol = prime , throughput = 4725.23req/s , episode time = 2.1162984s, overall time = 412.40968134999275s , time-ms = 1796022422612
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 268: protocol = prime , throughput = 4672.17req/s , episode time = 2.1403315s, overall time = 414.5500128567219s , time-ms = 1796022424752
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 269: protocol = prime , throughput = 4670.89req/s , episode time = 2.1409218s, overall time = 416.69093468785286s , time-ms = 1796022426893
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 270: protocol = prime , throughput = 4652.68req/s , episode time = 2.1493008s, overall time = 418.8402355015278s , time-ms = 1796022429043
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 271: protocol = prime , throughput = 4652.15req/s , episode time = 2.1495445s, overall time = 420.98977997899055s , time-ms = 1796022431193
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 272: protocol = prime , throughput = 4708.02req/s , episode time = 2.1240368s, overall time = 423.113816767931s , time-ms = 1796022433317
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 273: protocol = prime , throughput = 4662.96req/s , episode time = 2.1445596s, overall time = 425.2583763897419s , time-ms = 1796022435461
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 274: protocol = prime , throughput = 4625.74req/s , episode time = 2.1618161s, overall time = 427.4201925098896s , time-ms = 1796022437623
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 275: protocol = prime , throughput = 4694.93req/s , episode time = 2.1299567s, overall time = 429.5501492321491s , time-ms = 1796022439753
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 276: protocol = prime , throughput = 4641.92req/s , episode time = 2.1542807s, overall time = 431.70442989468575s , time-ms = 1796022441908
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 277: protocol = prime , throughput = 4683.85req/s , episode time = 2.134996s, overall time = 433.83942583203316s , time-ms = 1796022444043
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 278: protocol = prime , throughput = 4707.65req/s , episode time = 2.1242003s, overall time = 435.96362617611885s , time-ms = 1796022446168
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 279: protocol = prime , throughput = 4683.34req/s , episode time = 2.1352272s, overall time = 438.098853379488s , time-ms = 1796022448303
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 280: protocol = prime , throughput = 4640.88req/s , episode time = 2.1547616s, overall time = 440.25361493229866s , time-ms = 1796022450458
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 281: protocol = prime , throughput = 4720.13req/s , episode time = 2.1185844s, overall time = 442.3721993267536s , time-ms = 1796022452577
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 282: protocol = prime , throughput = 4663.11req/s , episode time = 2.1444929s, overall time = 444.5166921913624s , time-ms = 1796022454721
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 283: protocol = prime , throughput = 4675.86req/s , episode time = 2.1386442s, overall time = 446.6553364098072s , time-ms = 1796022456860
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 284: protocol = prime , throughput = 4678.17req/s , episode time = 2.137588s, overall time = 448.7929244339466s , time-ms = 1796022458998
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 285: protocol = prime , throughput = 4658.80req/s , episode time = 2.146477s, overall time = 450.93940141797066s , time-ms = 1796022461144
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 286: protocol = prime , throughput = 4701.06req/s , episode time = 2.1271794s, overall time = 453.0665808022022s , time-ms = 1796022463272
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 287: protocol = prime , throughput = 4745.95req/s , episode time = 2.1070602s, overall time = 455.1736409962177s , time-ms = 1796022465379
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 288: protocol = prime , throughput = 4655.40req/s , episode time = 2.1480446s, overall time = 457.32168558239937s , time-ms = 1796022467527
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 289: protocol = prime , throughput = 4685.83req/s , episode time = 2.1340933s, overall time = 459.4557788670063s , time-ms = 1796022469662
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 290: protocol = prime , throughput = 4646.29req/s , episode time = 2.152256s, overall time = 461.6080348789692s , time-ms = 1796022471814
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 291: protocol = prime , throughput = 4723.55req/s , episode time = 2.1170516s, overall time = 463.7250864803791s , time-ms = 1796022473931
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 292: protocol = prime , throughput = 4701.28req/s , episode time = 2.12708s, overall time = 465.8521664440632s , time-ms = 1796022476058
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 293: protocol = prime , throughput = 4674.10req/s , episode time = 2.1394494s, overall time = 467.99161580204964s , time-ms = 1796022478198
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 294: protocol = prime , throughput = 4709.44req/s , episode time = 2.123393s, overall time = 470.1150088608265s , time-ms = 1796022480321
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 295: protocol = prime , throughput = 4673.48req/s , episode time = 2.139731s, overall time = 472.25473979115486s , time-ms = 1796022482461
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 296: protocol = prime , throughput = 4631.86req/s , episode time = 2.158961s, overall time = 474.4137008488178s , time-ms = 1796022484620
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 297: protocol = prime , throughput = 4599.55req/s , episode time = 2.1741245s, overall time = 476.58782532811165s , time-ms = 1796022486795
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 298: protocol = prime , throughput = 4648.55req/s , episode time = 2.1512077s, overall time = 478.73903301358223s , time-ms = 1796022488946
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 299: protocol = prime , throughput = 4630.26req/s , episode time = 2.1597073s, overall time = 480.8987403213978s , time-ms = 1796022491106
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 300: protocol = prime , throughput = 4695.07req/s , episode time = 2.1298957s, overall time = 483.02863600850105s , time-ms = 1796022493236
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 301: protocol = prime , throughput = 4681.13req/s , episode time = 2.1362371s, overall time = 485.16487315297127s , time-ms = 1796022495372
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 302: protocol = prime , throughput = 4644.15req/s , episode time = 2.1532478s, overall time = 487.3181209862232s , time-ms = 1796022497526
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 303: protocol = prime , throughput = 4672.48req/s , episode time = 2.1401894s, overall time = 489.4583103954792s , time-ms = 1796022499666
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 304: protocol = prime , throughput = 4652.13req/s , episode time = 2.149552s, overall time = 491.6078625023365s , time-ms = 1796022501816
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 305: protocol = prime , throughput = 4664.05req/s , episode time = 2.1440587s, overall time = 493.7519212067127s , time-ms = 1796022503960
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 306: protocol = prime , throughput = 4628.91req/s , episode time = 2.1603339s, overall time = 495.91225507855415s , time-ms = 1796022506121
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 307: protocol = prime , throughput = 4660.73req/s , episode time = 2.1455867s, overall time = 498.05784180760384s , time-ms = 1796022508266
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 308: protocol = prime , throughput = 4630.57req/s , episode time = 2.1595614s, overall time = 500.217403203249s , time-ms = 1796022510426
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 309: protocol = prime , throughput = 4673.48req/s , episode time = 2.1397347s, overall time = 502.3571379482746s , time-ms = 1796022512566
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 310: protocol = prime , throughput = 4683.75req/s , episode time = 2.135039s, overall time = 504.49217703938484s , time-ms = 1796022514701
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 311: protocol = prime , throughput = 4641.83req/s , episode time = 2.154323s, overall time = 506.64650014042854s , time-ms = 1796022516856
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 312: protocol = prime , throughput = 4681.42req/s , episode time = 2.1361063s, overall time = 508.78260639309883s , time-ms = 1796022518992
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 313: protocol = prime , throughput = 4680.18req/s , episode time = 2.1366694s, overall time = 510.91927579045296s , time-ms = 1796022521129
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 314: protocol = prime , throughput = 4431.08req/s , episode time = 2.2567859s, overall time = 513.1760616600513s , time-ms = 1796022523385
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 315: protocol = prime , throughput = 4705.41req/s , episode time = 2.1252124s, overall time = 515.3012740910053s , time-ms = 1796022525511
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 316: protocol = prime , throughput = 4720.84req/s , episode time = 2.1182663s, overall time = 517.4195404350758s , time-ms = 1796022527629
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 317: protocol = prime , throughput = 4639.58req/s , episode time = 2.155369s, overall time = 519.574909478426s , time-ms = 1796022529785
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 318: protocol = prime , throughput = 4684.67req/s , episode time = 2.1346223s, overall time = 521.7095318138599s , time-ms = 1796022531920
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 319: protocol = prime , throughput = 4690.25req/s , episode time = 2.1320832s, overall time = 523.8416149914265s , time-ms = 1796022534052
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 320: protocol = prime , throughput = 4681.93req/s , episode time = 2.1358724s, overall time = 525.9774873554707s , time-ms = 1796022536188
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 321: protocol = prime , throughput = 4665.25req/s , episode time = 2.14351s, overall time = 528.1209974586964s , time-ms = 1796022538332
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 322: protocol = prime , throughput = 4661.05req/s , episode time = 2.1454391s, overall time = 530.2664366066456s , time-ms = 1796022540477
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 323: protocol = prime , throughput = 4674.12req/s , episode time = 2.1394408s, overall time = 532.4058773815632s , time-ms = 1796022542617
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 324: protocol = prime , throughput = 4660.87req/s , episode time = 2.1455214s, overall time = 534.5513987839222s , time-ms = 1796022544762
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 325: protocol = prime , throughput = 4648.55req/s , episode time = 2.1512072s, overall time = 536.7026059925556s , time-ms = 1796022546914
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 326: protocol = prime , throughput = 4639.60req/s , episode time = 2.1553571s, overall time = 538.8579631149769s , time-ms = 1796022549069
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [ATTACK STATE] time-ms=1796022550272 attacking=true timer-ms=20
+{0} [EPISODE REPORT] episode 327: protocol = prime , throughput = 4693.40req/s , episode time = 2.1306503s, overall time = 540.988613396883s , time-ms = 1796022551200
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 328: protocol = prime , throughput = 4709.24req/s , episode time = 2.123485s, overall time = 543.1120984852314s , time-ms = 1796022553324
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 329: protocol = prime , throughput = 4645.70req/s , episode time = 2.1525266s, overall time = 545.2646251022816s , time-ms = 1796022555476
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 330: protocol = prime , throughput = 4617.30req/s , episode time = 2.1657665s, overall time = 547.4303915798664s , time-ms = 1796022557642
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 331: protocol = prime , throughput = 4699.63req/s , episode time = 2.127826s, overall time = 549.5582175552845s , time-ms = 1796022559770
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 332: protocol = prime , throughput = 4616.75req/s , episode time = 2.1660256s, overall time = 551.7242431938648s , time-ms = 1796022561936
+{0} nextProtocol = prime
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 333: protocol = prime , throughput = 4719.56req/s , episode time = 2.118842s, overall time = 553.8430850803852s , time-ms = 1796022564055
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 334: protocol = cheapbft , throughput = 752.67req/s , episode time = 13.286078s, overall time = 567.1291635334492s , time-ms = 1796022577342
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 335: protocol = cheapbft , throughput = 755.43req/s , episode time = 13.237536s, overall time = 580.3666999638081s , time-ms = 1796022590580
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 336: protocol = cheapbft , throughput = 756.52req/s , episode time = 13.218456s, overall time = 593.5851562321186s , time-ms = 1796022603799
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 337: protocol = cheapbft , throughput = 755.03req/s , episode time = 13.244443s, overall time = 606.8295991718769s , time-ms = 1796022617044
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 338: protocol = cheapbft , throughput = 748.05req/s , episode time = 13.368178s, overall time = 620.1977775394917s , time-ms = 1796022630412
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 339: protocol = cheapbft , throughput = 751.31req/s , episode time = 13.310126s, overall time = 633.5079038441181s , time-ms = 1796022643723
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 340: protocol = cheapbft , throughput = 755.07req/s , episode time = 13.2437935s, overall time = 646.751697331667s , time-ms = 1796022656967
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 341: protocol = cheapbft , throughput = 752.13req/s , episode time = 13.295605s, overall time = 660.0473020374775s , time-ms = 1796022670263
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 342: protocol = cheapbft , throughput = 754.39req/s , episode time = 13.255792s, overall time = 673.303093701601s , time-ms = 1796022683519
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 343: protocol = cheapbft , throughput = 753.93req/s , episode time = 13.263817s, overall time = 686.5669105350971s , time-ms = 1796022696784
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 344: protocol = cheapbft , throughput = 761.41req/s , episode time = 13.133556s, overall time = 699.7004669010639s , time-ms = 1796022709918
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 345: protocol = cheapbft , throughput = 755.47req/s , episode time = 13.236865s, overall time = 712.937331944704s , time-ms = 1796022723155
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [ATTACK STATE] time-ms=1796022730062 attacking=false timer-ms=20
+{0} [EPISODE REPORT] episode 346: protocol = cheapbft , throughput = 1405.22req/s , episode time = 7.1163077s, overall time = 720.0536396801472s , time-ms = 1796022730271
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 347: protocol = cheapbft , throughput = 15493.23req/s , episode time = 0.645443s, overall time = 720.6990827023983s , time-ms = 1796022730917
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 348: protocol = cheapbft , throughput = 15359.82req/s , episode time = 0.65104914s, overall time = 721.3501318395138s , time-ms = 1796022731568
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 349: protocol = cheapbft , throughput = 15011.34req/s , episode time = 0.66616297s, overall time = 722.0162948071957s , time-ms = 1796022732235
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 350: protocol = cheapbft , throughput = 14617.83req/s , episode time = 0.68409616s, overall time = 722.7003909647465s , time-ms = 1796022732919
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 351: protocol = cheapbft , throughput = 15452.91req/s , episode time = 0.6471275s, overall time = 723.3475184738636s , time-ms = 1796022733566
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 352: protocol = cheapbft , throughput = 14995.10req/s , episode time = 0.66688436s, overall time = 724.0144028365612s , time-ms = 1796022734233
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 353: protocol = cheapbft , throughput = 15153.14req/s , episode time = 0.65992934s, overall time = 724.6743321716785s , time-ms = 1796022734893
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 354: protocol = cheapbft , throughput = 15368.11req/s , episode time = 0.65069824s, overall time = 725.3250304162502s , time-ms = 1796022735544
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 355: protocol = cheapbft , throughput = 15187.77req/s , episode time = 0.6584246s, overall time = 725.9834550321102s , time-ms = 1796022736203
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 356: protocol = cheapbft , throughput = 15084.49req/s , episode time = 0.66293275s, overall time = 726.6463877856731s , time-ms = 1796022736866
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 357: protocol = cheapbft , throughput = 15003.52req/s , episode time = 0.6665103s, overall time = 727.3128980696201s , time-ms = 1796022737532
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 358: protocol = cheapbft , throughput = 14947.48req/s , episode time = 0.66900903s, overall time = 727.9819070994854s , time-ms = 1796022738202
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 359: protocol = cheapbft , throughput = 15705.20req/s , episode time = 0.6367316s, overall time = 728.6186387240887s , time-ms = 1796022738839
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 360: protocol = cheapbft , throughput = 15315.74req/s , episode time = 0.6529229s, overall time = 729.271561652422s , time-ms = 1796022739492
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 361: protocol = cheapbft , throughput = 15507.94req/s , episode time = 0.64483106s, overall time = 729.9163927137852s , time-ms = 1796022740137
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 362: protocol = cheapbft , throughput = 14385.28req/s , episode time = 0.695155s, overall time = 730.6115477383137s , time-ms = 1796022740832
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 363: protocol = cheapbft , throughput = 15666.38req/s , episode time = 0.63830966s, overall time = 731.2498573958874s , time-ms = 1796022741470
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 364: protocol = cheapbft , throughput = 15166.46req/s , episode time = 0.65934986s, overall time = 731.9092072546482s , time-ms = 1796022742130
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 365: protocol = cheapbft , throughput = 13945.51req/s , episode time = 0.7170764s, overall time = 732.6262836754322s , time-ms = 1796022742847
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 366: protocol = cheapbft , throughput = 14607.34req/s , episode time = 0.6845871s, overall time = 733.310870796442s , time-ms = 1796022743532
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 367: protocol = cheapbft , throughput = 15162.05req/s , episode time = 0.65954155s, overall time = 733.9704123437405s , time-ms = 1796022744192
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 368: protocol = cheapbft , throughput = 15523.91req/s , episode time = 0.64416754s, overall time = 734.614579886198s , time-ms = 1796022744836
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 369: protocol = cheapbft , throughput = 15236.29req/s , episode time = 0.65632796s, overall time = 735.2709078490734s , time-ms = 1796022745492
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 370: protocol = cheapbft , throughput = 14541.68req/s , episode time = 0.68767864s, overall time = 735.9585864841938s , time-ms = 1796022746180
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 371: protocol = cheapbft , throughput = 14427.23req/s , episode time = 0.69313365s, overall time = 736.651720136404s , time-ms = 1796022746874
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 372: protocol = cheapbft , throughput = 15052.60req/s , episode time = 0.66433704s, overall time = 737.3160571753979s , time-ms = 1796022747538
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 373: protocol = cheapbft , throughput = 15185.61req/s , episode time = 0.6585184s, overall time = 737.9745755493641s , time-ms = 1796022748197
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 374: protocol = cheapbft , throughput = 14845.95req/s , episode time = 0.67358434s, overall time = 738.648159891367s , time-ms = 1796022748870
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 375: protocol = cheapbft , throughput = 15149.93req/s , episode time = 0.6600689s, overall time = 739.3082288205624s , time-ms = 1796022749531
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 376: protocol = cheapbft , throughput = 15268.71req/s , episode time = 0.6549341s, overall time = 739.9631629288197s , time-ms = 1796022750186
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 377: protocol = cheapbft , throughput = 15329.88req/s , episode time = 0.652321s, overall time = 740.6154839098454s , time-ms = 1796022750838
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 378: protocol = cheapbft , throughput = 14438.07req/s , episode time = 0.69261324s, overall time = 741.308097153902s , time-ms = 1796022751531
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 379: protocol = cheapbft , throughput = 15213.91req/s , episode time = 0.6572934s, overall time = 741.9653905332088s , time-ms = 1796022752188
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 380: protocol = cheapbft , throughput = 15073.08req/s , episode time = 0.6634346s, overall time = 742.6288251578808s , time-ms = 1796022752852
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 381: protocol = cheapbft , throughput = 14750.09req/s , episode time = 0.6779621s, overall time = 743.3067872822285s , time-ms = 1796022753530
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 382: protocol = cheapbft , throughput = 15420.00req/s , episode time = 0.6485085s, overall time = 743.9552957713604s , time-ms = 1796022754179
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 383: protocol = cheapbft , throughput = 15319.16req/s , episode time = 0.6527772s, overall time = 744.6080729663372s , time-ms = 1796022754831
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 384: protocol = cheapbft , throughput = 15385.72req/s , episode time = 0.6499535s, overall time = 745.2580264508724s , time-ms = 1796022755482
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 385: protocol = cheapbft , throughput = 15104.87req/s , episode time = 0.66203815s, overall time = 745.9200645983219s , time-ms = 1796022756144
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 386: protocol = cheapbft , throughput = 14145.15req/s , episode time = 0.7069559s, overall time = 746.6270205080509s , time-ms = 1796022756851
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 387: protocol = cheapbft , throughput = 14424.44req/s , episode time = 0.69326794s, overall time = 747.3202884495258s , time-ms = 1796022757545
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 388: protocol = cheapbft , throughput = 14661.70req/s , episode time = 0.68204916s, overall time = 748.0023376047611s , time-ms = 1796022758227
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 389: protocol = cheapbft , throughput = 15469.91req/s , episode time = 0.64641607s, overall time = 748.6487536728382s , time-ms = 1796022758873
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 390: protocol = cheapbft , throughput = 15543.99req/s , episode time = 0.64333546s, overall time = 749.2920891344547s , time-ms = 1796022759517
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 391: protocol = cheapbft , throughput = 15196.11req/s , episode time = 0.65806305s, overall time = 749.9501521885395s , time-ms = 1796022760175
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 392: protocol = cheapbft , throughput = 14690.61req/s , episode time = 0.6807068s, overall time = 750.6308589875698s , time-ms = 1796022760856
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 393: protocol = cheapbft , throughput = 15169.15req/s , episode time = 0.6592329s, overall time = 751.2900919020176s , time-ms = 1796022761515
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 394: protocol = cheapbft , throughput = 14823.39req/s , episode time = 0.67460936s, overall time = 751.9647012650967s , time-ms = 1796022762190
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 395: protocol = cheapbft , throughput = 15110.95req/s , episode time = 0.66177166s, overall time = 752.6264729201794s , time-ms = 1796022762852
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 396: protocol = cheapbft , throughput = 14753.50req/s , episode time = 0.6778052s, overall time = 753.3042781054974s , time-ms = 1796022763530
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 397: protocol = cheapbft , throughput = 14989.22req/s , episode time = 0.6671461s, overall time = 753.9714241921902s , time-ms = 1796022764197
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 398: protocol = cheapbft , throughput = 15160.28req/s , episode time = 0.6596183s, overall time = 754.6310425102711s , time-ms = 1796022764857
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 399: protocol = cheapbft , throughput = 14638.09req/s , episode time = 0.6831494s, overall time = 755.3141919076443s , time-ms = 1796022765540
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 400: protocol = cheapbft , throughput = 14733.18req/s , episode time = 0.67874014s, overall time = 755.9929320514202s , time-ms = 1796022766219
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 401: protocol = cheapbft , throughput = 15125.29req/s , episode time = 0.6611443s, overall time = 756.6540763676167s , time-ms = 1796022766880
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 402: protocol = cheapbft , throughput = 13929.08req/s , episode time = 0.71792257s, overall time = 757.3719989359379s , time-ms = 1796022767598
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 403: protocol = cheapbft , throughput = 14801.78req/s , episode time = 0.67559457s, overall time = 758.0475935041904s , time-ms = 1796022768274
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 404: protocol = cheapbft , throughput = 14504.43req/s , episode time = 0.6894447s, overall time = 758.7370382249355s , time-ms = 1796022768964
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 405: protocol = cheapbft , throughput = 14148.56req/s , episode time = 0.7067858s, overall time = 759.4438240230083s , time-ms = 1796022769671
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 406: protocol = cheapbft , throughput = 13816.34req/s , episode time = 0.7237809s, overall time = 760.167604893446s , time-ms = 1796022770395
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 407: protocol = cheapbft , throughput = 14866.82req/s , episode time = 0.6726387s, overall time = 760.8402436077595s , time-ms = 1796022771067
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 408: protocol = cheapbft , throughput = 14242.63req/s , episode time = 0.70211756s, overall time = 761.5423611700535s , time-ms = 1796022771770
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 409: protocol = cheapbft , throughput = 14713.64req/s , episode time = 0.6796415s, overall time = 762.2220026552677s , time-ms = 1796022772449
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 410: protocol = cheapbft , throughput = 14114.12req/s , episode time = 0.7085103s, overall time = 762.9305129349232s , time-ms = 1796022773158
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 411: protocol = cheapbft , throughput = 13369.04req/s , episode time = 0.7479966s, overall time = 763.6785095632076s , time-ms = 1796022773906
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 412: protocol = cheapbft , throughput = 14537.53req/s , episode time = 0.6878748s, overall time = 764.366384357214s , time-ms = 1796022774594
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 413: protocol = cheapbft , throughput = 13507.82req/s , episode time = 0.74031204s, overall time = 765.1066963970661s , time-ms = 1796022775335
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 414: protocol = cheapbft , throughput = 14730.47req/s , episode time = 0.67886513s, overall time = 765.7855615317822s , time-ms = 1796022776014
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 415: protocol = cheapbft , throughput = 14304.46req/s , episode time = 0.6990826s, overall time = 766.4846441447735s , time-ms = 1796022776713
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 416: protocol = cheapbft , throughput = 14962.76req/s , episode time = 0.668326s, overall time = 767.1529701650143s , time-ms = 1796022777381
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 417: protocol = cheapbft , throughput = 14989.40req/s , episode time = 0.6671383s, overall time = 767.8201084434986s , time-ms = 1796022778049
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 418: protocol = cheapbft , throughput = 14858.08req/s , episode time = 0.67303425s, overall time = 768.4931426942348s , time-ms = 1796022778722
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 419: protocol = cheapbft , throughput = 14158.81req/s , episode time = 0.706274s, overall time = 769.199416667223s , time-ms = 1796022779428
+{0} nextProtocol = cheapbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 420: protocol = cheapbft , throughput = 14162.37req/s , episode time = 0.70609665s, overall time = 769.9055133163929s , time-ms = 1796022780134
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 421: protocol = hotstuff , throughput = 11861.89req/s , episode time = 0.8430357s, overall time = 770.7485490143299s , time-ms = 1796022780978
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 422: protocol = hotstuff , throughput = 12957.68req/s , episode time = 0.77174324s, overall time = 771.5202922523022s , time-ms = 1796022781750
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 423: protocol = hotstuff , throughput = 13203.00req/s , episode time = 0.7574033s, overall time = 772.2776955664158s , time-ms = 1796022782507
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 424: protocol = hotstuff , throughput = 12888.03req/s , episode time = 0.7759139s, overall time = 773.0536094605923s , time-ms = 1796022783283
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 425: protocol = hotstuff , throughput = 13253.02req/s , episode time = 0.7545453s, overall time = 773.8081547319889s , time-ms = 1796022784038
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 426: protocol = hotstuff , throughput = 12923.35req/s , episode time = 0.7737933s, overall time = 774.5819480121136s , time-ms = 1796022784812
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 427: protocol = hotstuff , throughput = 12999.61req/s , episode time = 0.769254s, overall time = 775.3512020409107s , time-ms = 1796022785581
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 428: protocol = hotstuff , throughput = 12999.86req/s , episode time = 0.7692388s, overall time = 776.1204408705235s , time-ms = 1796022786350
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 429: protocol = hotstuff , throughput = 13086.83req/s , episode time = 0.764127s, overall time = 776.884567886591s , time-ms = 1796022787115
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 430: protocol = hotstuff , throughput = 13331.13req/s , episode time = 0.75012404s, overall time = 777.6346919238567s , time-ms = 1796022787865
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 431: protocol = hotstuff , throughput = 11157.33req/s , episode time = 0.89627194s, overall time = 778.5309638679028s , time-ms = 1796022788761
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 432: protocol = hotstuff , throughput = 13188.86req/s , episode time = 0.7582158s, overall time = 779.2891796529293s , time-ms = 1796022789520
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 433: protocol = hotstuff , throughput = 12202.90req/s , episode time = 0.81947756s, overall time = 780.1086572110653s , time-ms = 1796022790339
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 434: protocol = hotstuff , throughput = 13143.04req/s , episode time = 0.76085883s, overall time = 780.8695160448551s , time-ms = 1796022791100
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 435: protocol = hotstuff , throughput = 12661.77req/s , episode time = 0.7897791s, overall time = 781.6592951714993s , time-ms = 1796022791890
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 436: protocol = hotstuff , throughput = 12354.52req/s , episode time = 0.8094201s, overall time = 782.4687152802944s , time-ms = 1796022792700
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 437: protocol = hotstuff , throughput = 13298.34req/s , episode time = 0.7519737s, overall time = 783.2206889688969s , time-ms = 1796022793452
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 438: protocol = hotstuff , throughput = 12872.00req/s , episode time = 0.7768801s, overall time = 783.9975690543652s , time-ms = 1796022794229
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 439: protocol = hotstuff , throughput = 13322.00req/s , episode time = 0.7506378s, overall time = 784.7482068836689s , time-ms = 1796022794980
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 440: protocol = hotstuff , throughput = 13178.37req/s , episode time = 0.758819s, overall time = 785.5070258677006s , time-ms = 1796022795738
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 441: protocol = hotstuff , throughput = 13105.62req/s , episode time = 0.7630316s, overall time = 786.2700574696064s , time-ms = 1796022796502
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 442: protocol = hotstuff , throughput = 13016.34req/s , episode time = 0.7682651s, overall time = 787.0383225977421s , time-ms = 1796022797270
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 443: protocol = hotstuff , throughput = 12860.77req/s , episode time = 0.77755815s, overall time = 787.8158807456493s , time-ms = 1796022798048
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 444: protocol = hotstuff , throughput = 13108.31req/s , episode time = 0.76287484s, overall time = 788.5787555873394s , time-ms = 1796022798811
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 445: protocol = hotstuff , throughput = 13463.98req/s , episode time = 0.7427222s, overall time = 789.3214778006077s , time-ms = 1796022799554
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 446: protocol = hotstuff , throughput = 12760.25req/s , episode time = 0.7836839s, overall time = 790.1051616966724s , time-ms = 1796022800337
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 447: protocol = hotstuff , throughput = 12828.83req/s , episode time = 0.7794946s, overall time = 790.8846562802792s , time-ms = 1796022801117
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 448: protocol = hotstuff , throughput = 12650.60req/s , episode time = 0.7904762s, overall time = 791.6751324832439s , time-ms = 1796022801908
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 449: protocol = hotstuff , throughput = 12285.50req/s , episode time = 0.81396747s, overall time = 792.4890999495983s , time-ms = 1796022802722
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 450: protocol = hotstuff , throughput = 12299.01req/s , episode time = 0.81307334s, overall time = 793.3021732866764s , time-ms = 1796022803535
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 451: protocol = hotstuff , throughput = 13052.87req/s , episode time = 0.7661151s, overall time = 794.0682884156704s , time-ms = 1796022804301
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 452: protocol = hotstuff , throughput = 12788.11req/s , episode time = 0.78197634s, overall time = 794.8502647578716s , time-ms = 1796022805083
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 453: protocol = hotstuff , throughput = 13436.74req/s , episode time = 0.74422795s, overall time = 795.5944927036762s , time-ms = 1796022805827
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 454: protocol = hotstuff , throughput = 12525.91req/s , episode time = 0.79834515s, overall time = 796.3928378522396s , time-ms = 1796022806626
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 455: protocol = hotstuff , throughput = 13392.79req/s , episode time = 0.74667054s, overall time = 797.1395083963871s , time-ms = 1796022807373
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 456: protocol = hotstuff , throughput = 13026.07req/s , episode time = 0.7676913s, overall time = 797.9071997106075s , time-ms = 1796022808141
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 457: protocol = hotstuff , throughput = 13032.05req/s , episode time = 0.76733905s, overall time = 798.6745387613773s , time-ms = 1796022808908
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 458: protocol = hotstuff , throughput = 12690.38req/s , episode time = 0.7879987s, overall time = 799.4625374376774s , time-ms = 1796022809696
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 459: protocol = hotstuff , throughput = 13154.91req/s , episode time = 0.76017225s, overall time = 800.222709685564s , time-ms = 1796022810456
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 460: protocol = hotstuff , throughput = 13032.74req/s , episode time = 0.7672986s, overall time = 800.99000826478s , time-ms = 1796022811224
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 461: protocol = hotstuff , throughput = 13300.51req/s , episode time = 0.7518511s, overall time = 801.7418593466282s , time-ms = 1796022811976
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 462: protocol = hotstuff , throughput = 12917.69req/s , episode time = 0.7741324s, overall time = 802.515991717577s , time-ms = 1796022812750
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 463: protocol = hotstuff , throughput = 12697.87req/s , episode time = 0.7875335s, overall time = 803.3035252392292s , time-ms = 1796022813538
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 464: protocol = hotstuff , throughput = 13156.46req/s , episode time = 0.76008266s, overall time = 804.0636079013348s , time-ms = 1796022814298
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 465: protocol = hotstuff , throughput = 13122.60req/s , episode time = 0.7620441s, overall time = 804.825651973486s , time-ms = 1796022815060
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 466: protocol = hotstuff , throughput = 13220.52req/s , episode time = 0.75640017s, overall time = 805.582052141428s , time-ms = 1796022815817
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 467: protocol = hotstuff , throughput = 12755.95req/s , episode time = 0.7839481s, overall time = 806.366000264883s , time-ms = 1796022816601
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 468: protocol = hotstuff , throughput = 12252.79req/s , episode time = 0.8161404s, overall time = 807.1821406781673s , time-ms = 1796022817417
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 469: protocol = hotstuff , throughput = 12411.30req/s , episode time = 0.80571747s, overall time = 807.9878581464291s , time-ms = 1796022818223
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 470: protocol = hotstuff , throughput = 12733.67req/s , episode time = 0.78531957s, overall time = 808.7731777131557s , time-ms = 1796022819008
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 471: protocol = hotstuff , throughput = 12919.93req/s , episode time = 0.7739981s, overall time = 809.5471757948399s , time-ms = 1796022819782
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 472: protocol = hotstuff , throughput = 12891.34req/s , episode time = 0.77571476s, overall time = 810.3228905498981s , time-ms = 1796022820558
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 473: protocol = hotstuff , throughput = 13319.64req/s , episode time = 0.75077116s, overall time = 811.0736617147923s , time-ms = 1796022821309
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 474: protocol = hotstuff , throughput = 13229.63req/s , episode time = 0.7558792s, overall time = 811.829540938139s , time-ms = 1796022822065
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 475: protocol = hotstuff , throughput = 13081.31req/s , episode time = 0.76444924s, overall time = 812.5939901769161s , time-ms = 1796022822830
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 476: protocol = hotstuff , throughput = 12775.40req/s , episode time = 0.78275424s, overall time = 813.3767444193363s , time-ms = 1796022823612
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 477: protocol = hotstuff , throughput = 12809.92req/s , episode time = 0.7806452s, overall time = 814.1573896110058s , time-ms = 1796022824393
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 478: protocol = hotstuff , throughput = 12981.20req/s , episode time = 0.7703446s, overall time = 814.9277342259884s , time-ms = 1796022825164
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 479: protocol = hotstuff , throughput = 12825.40req/s , episode time = 0.77970284s, overall time = 815.707437068224s , time-ms = 1796022825944
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 480: protocol = hotstuff , throughput = 12754.55req/s , episode time = 0.7840342s, overall time = 816.491471260786s , time-ms = 1796022826728
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 481: protocol = hotstuff , throughput = 13044.25req/s , episode time = 0.7666214s, overall time = 817.2580926716328s , time-ms = 1796022827494
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 482: protocol = hotstuff , throughput = 13172.06req/s , episode time = 0.75918263s, overall time = 818.0172753036022s , time-ms = 1796022828254
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 483: protocol = hotstuff , throughput = 13262.68req/s , episode time = 0.7539954s, overall time = 818.7712707221508s , time-ms = 1796022829008
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 484: protocol = hotstuff , throughput = 13228.39req/s , episode time = 0.75595015s, overall time = 819.5272208750248s , time-ms = 1796022829764
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 485: protocol = hotstuff , throughput = 12856.57req/s , episode time = 0.77781266s, overall time = 820.3050335347652s , time-ms = 1796022830542
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 486: protocol = hotstuff , throughput = 13196.36req/s , episode time = 0.7577848s, overall time = 821.0628183186054s , time-ms = 1796022831300
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 487: protocol = hotstuff , throughput = 13360.70req/s , episode time = 0.74846405s, overall time = 821.8112823665142s , time-ms = 1796022832048
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 488: protocol = hotstuff , throughput = 12231.28req/s , episode time = 0.8175757s, overall time = 822.6288580596447s , time-ms = 1796022832866
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 489: protocol = hotstuff , throughput = 13065.66req/s , episode time = 0.76536536s, overall time = 823.3942234218121s , time-ms = 1796022833632
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 490: protocol = hotstuff , throughput = 13059.60req/s , episode time = 0.7657204s, overall time = 824.1599438488483s , time-ms = 1796022834397
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 491: protocol = hotstuff , throughput = 12902.71req/s , episode time = 0.775031s, overall time = 824.9349748194218s , time-ms = 1796022835173
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 492: protocol = hotstuff , throughput = 13257.00req/s , episode time = 0.7543185s, overall time = 825.689293295145s , time-ms = 1796022835927
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 493: protocol = hotstuff , throughput = 12955.17req/s , episode time = 0.77189255s, overall time = 826.4611858427525s , time-ms = 1796022836699
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 494: protocol = hotstuff , throughput = 13100.36req/s , episode time = 0.7633381s, overall time = 827.2245239317417s , time-ms = 1796022837463
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 495: protocol = hotstuff , throughput = 12911.52req/s , episode time = 0.7745024s, overall time = 827.9990263283253s , time-ms = 1796022838237
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 496: protocol = hotstuff , throughput = 12875.61req/s , episode time = 0.7766623s, overall time = 828.7756886184216s , time-ms = 1796022839014
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 497: protocol = hotstuff , throughput = 13068.19req/s , episode time = 0.76521695s, overall time = 829.5409055650234s , time-ms = 1796022839779
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 498: protocol = hotstuff , throughput = 13090.86req/s , episode time = 0.7638919s, overall time = 830.3047974407673s , time-ms = 1796022840543
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 499: protocol = hotstuff , throughput = 13066.62req/s , episode time = 0.76530886s, overall time = 831.0701062977314s , time-ms = 1796022841309
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 500: protocol = hotstuff , throughput = 13237.09req/s , episode time = 0.75545317s, overall time = 831.8255594670773s , time-ms = 1796022842064
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 501: protocol = hotstuff , throughput = 13186.55req/s , episode time = 0.75834835s, overall time = 832.5839078128338s , time-ms = 1796022842823
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 502: protocol = hotstuff , throughput = 12672.38req/s , episode time = 0.78911763s, overall time = 833.3730254471302s , time-ms = 1796022843612
+{0} nextProtocol = hotstuff
+{0} leader mode set to be rotate for the next episode
+{0} [EPISODE REPORT] episode 503: protocol = hotstuff , throughput = 12985.82req/s , episode time = 0.7700707s, overall time = 834.1430961191654s , time-ms = 1796022844382
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 504: protocol = pbft , throughput = 9043.19req/s , episode time = 1.1058048s, overall time = 835.2489009201527s , time-ms = 1796022845488
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 505: protocol = pbft , throughput = 10088.87req/s , episode time = 0.9911914s, overall time = 836.2400923073292s , time-ms = 1796022846479
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 506: protocol = pbft , throughput = 10158.48req/s , episode time = 0.98439956s, overall time = 837.2244918644428s , time-ms = 1796022847464
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 507: protocol = pbft , throughput = 10080.38req/s , episode time = 0.9920263s, overall time = 838.2165181934834s , time-ms = 1796022848456
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 508: protocol = pbft , throughput = 9997.27req/s , episode time = 1.0002733s, overall time = 839.2167915403843s , time-ms = 1796022849456
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 509: protocol = pbft , throughput = 9932.58req/s , episode time = 1.0067883s, overall time = 840.2235797941685s , time-ms = 1796022850463
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 510: protocol = pbft , throughput = 10022.78req/s , episode time = 0.997727s, overall time = 841.22130677104s , time-ms = 1796022851461
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 511: protocol = pbft , throughput = 10065.29req/s , episode time = 0.9935134s, overall time = 842.214820176363s , time-ms = 1796022852455
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 512: protocol = pbft , throughput = 10024.38req/s , episode time = 0.9975674s, overall time = 843.2123875916004s , time-ms = 1796022853453
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 513: protocol = pbft , throughput = 9819.01req/s , episode time = 1.0184324s, overall time = 844.2308199703693s , time-ms = 1796022854471
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 514: protocol = pbft , throughput = 10067.18req/s , episode time = 0.9933264s, overall time = 845.2241463959217s , time-ms = 1796022855465
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 515: protocol = pbft , throughput = 10040.10req/s , episode time = 0.9960059s, overall time = 846.2201522886753s , time-ms = 1796022856461
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 516: protocol = pbft , throughput = 10119.81req/s , episode time = 0.98816055s, overall time = 847.2083128392696s , time-ms = 1796022857449
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 517: protocol = pbft , throughput = 9857.59req/s , episode time = 1.0144469s, overall time = 848.222759693861s , time-ms = 1796022858464
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 518: protocol = pbft , throughput = 10057.91req/s , episode time = 0.9942427s, overall time = 849.2170024216175s , time-ms = 1796022859458
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 519: protocol = pbft , throughput = 9573.80req/s , episode time = 1.0445173s, overall time = 850.2615197002888s , time-ms = 1796022860503
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 520: protocol = pbft , throughput = 9821.70req/s , episode time = 1.0181539s, overall time = 851.2796736061573s , time-ms = 1796022861521
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 521: protocol = pbft , throughput = 8682.60req/s , episode time = 1.1517287s, overall time = 852.4314023554325s , time-ms = 1796022862673
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 522: protocol = pbft , throughput = 9427.44req/s , episode time = 1.0607328s, overall time = 853.4921351969242s , time-ms = 1796022863734
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 523: protocol = pbft , throughput = 9923.02req/s , episode time = 1.0077579s, overall time = 854.4998930990696s , time-ms = 1796022864742
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 524: protocol = pbft , throughput = 9957.10req/s , episode time = 1.0043086s, overall time = 855.5042016804218s , time-ms = 1796022865746
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 525: protocol = pbft , throughput = 9264.47req/s , episode time = 1.0793928s, overall time = 856.5835944712162s , time-ms = 1796022866826
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 526: protocol = pbft , throughput = 10021.05req/s , episode time = 0.99789983s, overall time = 857.5814943015575s , time-ms = 1796022867824
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 527: protocol = pbft , throughput = 10119.43req/s , episode time = 0.9881978s, overall time = 858.5696921050549s , time-ms = 1796022868812
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 528: protocol = pbft , throughput = 10067.35req/s , episode time = 0.9933096s, overall time = 859.5630017220974s , time-ms = 1796022869806
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 529: protocol = pbft , throughput = 10025.88req/s , episode time = 0.9974182s, overall time = 860.560419946909s , time-ms = 1796022870803
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 530: protocol = pbft , throughput = 10109.71req/s , episode time = 0.9891484s, overall time = 861.5495683252811s , time-ms = 1796022871792
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 531: protocol = pbft , throughput = 10185.95req/s , episode time = 0.98174477s, overall time = 862.5313130915165s , time-ms = 1796022872774
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 532: protocol = pbft , throughput = 10104.85req/s , episode time = 0.9896236s, overall time = 863.5209366977215s , time-ms = 1796022873764
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 533: protocol = pbft , throughput = 10065.39req/s , episode time = 0.99350345s, overall time = 864.5144401490688s , time-ms = 1796022874758
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 534: protocol = pbft , throughput = 10144.66req/s , episode time = 0.9857401s, overall time = 865.5001802742481s , time-ms = 1796022875743
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 535: protocol = pbft , throughput = 9988.34req/s , episode time = 1.0011669s, overall time = 866.5013472139835s , time-ms = 1796022876745
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 536: protocol = pbft , throughput = 9995.64req/s , episode time = 1.000436s, overall time = 867.5017831623554s , time-ms = 1796022877745
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 537: protocol = pbft , throughput = 10165.29req/s , episode time = 0.98374015s, overall time = 868.4855233132839s , time-ms = 1796022878729
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 538: protocol = pbft , throughput = 9591.52req/s , episode time = 1.0425879s, overall time = 869.5281111896038s , time-ms = 1796022879772
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 539: protocol = pbft , throughput = 9704.68req/s , episode time = 1.0304307s, overall time = 870.5585418641567s , time-ms = 1796022880802
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 540: protocol = pbft , throughput = 10014.18req/s , episode time = 0.99858385s, overall time = 871.5571257174015s , time-ms = 1796022881801
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 541: protocol = pbft , throughput = 10247.96req/s , episode time = 0.9758044s, overall time = 872.5329301059246s , time-ms = 1796022882777
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 542: protocol = pbft , throughput = 10070.78req/s , episode time = 0.99297214s, overall time = 873.5259022414684s , time-ms = 1796022883770
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 543: protocol = pbft , throughput = 10094.65req/s , episode time = 0.9906241s, overall time = 874.5165263712406s , time-ms = 1796022884761
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 544: protocol = pbft , throughput = 10400.70req/s , episode time = 0.96147406s, overall time = 875.4780004322529s , time-ms = 1796022885722
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 545: protocol = pbft , throughput = 10161.64req/s , episode time = 0.98409325s, overall time = 876.462093681097s , time-ms = 1796022886706
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 546: protocol = pbft , throughput = 9373.39req/s , episode time = 1.06685s, overall time = 877.5289436280727s , time-ms = 1796022887773
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 547: protocol = pbft , throughput = 9933.77req/s , episode time = 1.0066668s, overall time = 878.5356104075909s , time-ms = 1796022888780
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 548: protocol = pbft , throughput = 10174.53req/s , episode time = 0.9828467s, overall time = 879.5184570848942s , time-ms = 1796022889763
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 549: protocol = pbft , throughput = 9884.33req/s , episode time = 1.011702s, overall time = 880.5301590263844s , time-ms = 1796022890775
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 550: protocol = pbft , throughput = 10090.41req/s , episode time = 0.99104035s, overall time = 881.521199375391s , time-ms = 1796022891766
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 551: protocol = pbft , throughput = 10320.20req/s , episode time = 0.96897376s, overall time = 882.4901731312275s , time-ms = 1796022892735
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 552: protocol = pbft , throughput = 9989.72req/s , episode time = 1.0010287s, overall time = 883.491201788187s , time-ms = 1796022893736
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 553: protocol = pbft , throughput = 9753.09req/s , episode time = 1.0253156s, overall time = 884.5165174305439s , time-ms = 1796022894762
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 554: protocol = pbft , throughput = 10137.73req/s , episode time = 0.986414s, overall time = 885.502931445837s , time-ms = 1796022895748
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 555: protocol = pbft , throughput = 9674.50req/s , episode time = 1.0336452s, overall time = 886.5365765988827s , time-ms = 1796022896782
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 556: protocol = pbft , throughput = 10054.93req/s , episode time = 0.99453735s, overall time = 887.5311139523983s , time-ms = 1796022897777
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 557: protocol = pbft , throughput = 10037.31req/s , episode time = 0.9962826s, overall time = 888.527396529913s , time-ms = 1796022898773
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 558: protocol = pbft , throughput = 10123.50req/s , episode time = 0.9878009s, overall time = 889.5151974260807s , time-ms = 1796022899761
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 559: protocol = pbft , throughput = 9662.17req/s , episode time = 1.0349643s, overall time = 890.5501617491245s , time-ms = 1796022900796
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 560: protocol = pbft , throughput = 10033.09req/s , episode time = 0.9967019s, overall time = 891.5468636453152s , time-ms = 1796022901793
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 561: protocol = pbft , throughput = 10025.40req/s , episode time = 0.99746644s, overall time = 892.5443300902843s , time-ms = 1796022902791
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 562: protocol = pbft , throughput = 9897.64req/s , episode time = 1.0103421s, overall time = 893.5546722114086s , time-ms = 1796022903801
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 563: protocol = pbft , throughput = 9587.13req/s , episode time = 1.0430652s, overall time = 894.5977374017239s , time-ms = 1796022904844
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 564: protocol = pbft , throughput = 10148.55req/s , episode time = 0.9853621s, overall time = 895.583099514246s , time-ms = 1796022905830
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 565: protocol = pbft , throughput = 9989.46req/s , episode time = 1.0010551s, overall time = 896.5841546356678s , time-ms = 1796022906831
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 566: protocol = pbft , throughput = 10224.16req/s , episode time = 0.9780758s, overall time = 897.562230437994s , time-ms = 1796022907809
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
+{0} [EPISODE REPORT] episode 567: protocol = pbft , throughput = 10205.86req/s , episode time = 0.97982943s, overall time = 898.5420598685741s , time-ms = 1796022908789
+{0} nextProtocol = pbft
+{0} leader mode set to be stable for the next episode
