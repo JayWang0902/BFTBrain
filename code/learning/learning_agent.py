@@ -26,6 +26,13 @@ parser.add_argument('--num-models', '-n', type=str, default="quadratic", help="N
 parser.add_argument('--discard', '-d', type=int, default=5, help="Number of warm up episodes to discard, in order to avoid polluting experience buffer [Optional]")
 parser.add_argument('--replay-buffer', '-r', type=int, default=-1, help="Limit of size of replay buffer, less than 1 will mean no limit. [Optional]: -1 as no limit")
 parser.add_argument('--multi-onehot', '-o', type=bool, default=False, help="Whether to use one-hot encoding for multi model [Optional]")
+# Randomized probing with back-off (our defense). Off by default: original BFTBrain behavior.
+parser.add_argument('--probe', type=int, default=0, help="1 = enable randomized probing with back-off [Optional]")
+parser.add_argument('--probe-min-stay', type=int, default=10, help="Epochs on the same protocol before the selector counts as settled [Optional]")
+parser.add_argument('--probe-low-ratio', type=float, default=0.5, help="Settled protocol counts as degraded if its throughput < ratio x best seen [Optional]")
+parser.add_argument('--probe-ok-ratio', type=float, default=0.7, help="A probe succeeds if its throughput >= ratio x best seen for that protocol [Optional]")
+parser.add_argument('--probe-base', type=int, default=10, help="Initial mean probe interval, in epochs [Optional]")
+parser.add_argument('--probe-cap', type=int, default=320, help="Maximum mean probe interval, in epochs [Optional]")
 args = parser.parse_args()
 
 request_queue = queue.Queue()
@@ -482,6 +489,84 @@ class Heuristic:
             return "prime", 0, 0
         return "zyzzyva", 0, 0
 
+class Prober:
+    """Randomized probing with back-off.
+
+    Problem it addresses: once the selector settles on a protocol chosen under attack
+    (e.g. Prime, which hides the slow-proposal attack), its state no longer shows whether
+    the attack is still going on, so it never leaves even after the attack stops.
+
+    Rule: when the selector has stayed on one protocol for a while and that protocol runs far
+    below the best throughput ever seen, it occasionally overrides the model and runs ONE
+    epoch on the best-known protocol. If that epoch is fast, the probe succeeded (the model
+    takes over again from the new protocol). If not, the mean probe interval doubles.
+    Probe times are drawn at random so an attacker cannot predict them.
+
+    Determinism: every agent must make the same decision. All inputs here (agreed rewards,
+    agreed current protocol, episode count) are identical across agents, and the random
+    generator has a fixed seed, so all agents probe at the same epochs.
+    """
+
+    def __init__(self):
+        self.rng = random.Random(20261129)
+        self.best_seen = {}        # protocol -> best epoch throughput observed
+        self.stay = 0              # consecutive epochs on current_protocol
+        self.last_protocol = None
+        self.interval = args.probe_base
+        self.next_probe = None     # episode index at which the next probe may fire
+        self.pending = {}          # episode at which a probe's reward arrives -> probed protocol
+        self.recent = []           # recent rewards of the current protocol
+
+    def observe(self, episode, current_protocol, reward_protocol, reward):
+        """Called every episode, before deciding. reward is the throughput of the last
+        completed epoch, which ran reward_protocol (None during warm-up)."""
+        if reward_protocol is not None and reward > 0:
+            self.best_seen[reward_protocol] = max(self.best_seen.get(reward_protocol, 0.0), reward)
+
+        if current_protocol == self.last_protocol:
+            self.stay += 1
+        else:
+            self.stay = 0
+            self.recent = []
+        self.last_protocol = current_protocol
+        if reward_protocol == current_protocol and reward > 0:
+            self.recent = (self.recent + [reward])[-5:]
+
+        # result of an earlier probe
+        if episode in self.pending:
+            probed = self.pending.pop(episode)
+            ok = reward >= args.probe_ok_ratio * self.best_seen.get(probed, float('inf'))
+            if ok:
+                self.interval = args.probe_base
+            else:
+                self.interval = min(self.interval * 2, args.probe_cap)
+            self.next_probe = None
+            logging.info('[PROBE] episode=%d result protocol=%s reward=%.0f best=%.0f ok=%s next-mean-interval=%d',
+                         episode, probed, reward, self.best_seen.get(probed, 0.0), ok, self.interval)
+
+    def maybe_probe(self, episode, current_protocol, decision):
+        """Return the protocol to run next: the model's decision, or a probe."""
+        if not self.best_seen or self.pending:
+            return decision
+        target = max(self.best_seen, key=self.best_seen.get)
+        settled = self.stay >= args.probe_min_stay and decision == current_protocol
+        degraded = (len(self.recent) >= 3 and
+                    sum(self.recent) / len(self.recent) < args.probe_low_ratio * self.best_seen[target])
+        if not (settled and degraded and target != current_protocol):
+            self.next_probe = None
+            return decision
+        if self.next_probe is None:
+            # random wait with mean = interval (uniform on [0.5, 1.5] x interval)
+            self.next_probe = episode + max(1, int(self.interval * (0.5 + self.rng.random())))
+        if episode < self.next_probe:
+            return decision
+        # the probe runs in the next epoch; its reward arrives two episodes later
+        self.pending[episode + 2] = target
+        logging.info('[PROBE] episode=%d start from=%s to=%s mean-interval=%d',
+                     episode, current_protocol, target, self.interval)
+        return target
+
+
 def run_agent(agent_stub):
     # init 
     actions = []
@@ -519,6 +604,9 @@ def run_agent(agent_stub):
          'training_overhead(s)', 'inference_overhead(s)'])
     logging.info('learning agent has been initialized.')
 
+    prober = Prober() if args.probe else None
+    prev_current_protocol = None  # protocol of the epoch whose throughput arrives as the reward
+
     for episode in range(args.episodes):
         # wait for the notification from entity
         request = request_queue.get()
@@ -538,6 +626,10 @@ def run_agent(agent_stub):
                 prev_row = prev_row + [prev_action, action] + [data[REWARD]] + time_record
                 csv_writer.writerow(prev_row)
 
+        if prober is not None:
+            prober.observe(episode, current_protocol, prev_current_protocol, data[REWARD])
+        prev_current_protocol = current_protocol
+
         # discard warm up episodes
         if episode < args.discard - 1:
             # notify the entity to repeat current default protocol
@@ -546,6 +638,8 @@ def run_agent(agent_stub):
 
         # retrain and inference
         best_protocol, training_overhead, inference_overhead = model.retrain_and_predict(state, current_protocol)
+        if prober is not None:
+            best_protocol = prober.maybe_probe(episode, current_protocol, best_protocol)
 
         # record the state and action for the next episode
         actions.append((current_protocol, best_protocol))

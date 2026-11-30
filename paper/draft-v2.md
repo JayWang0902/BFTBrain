@@ -180,6 +180,23 @@ The core problem is that under the immune protocol the attack cannot be observed
 
 **Evaluation plan.** Systems: original BFTBrain; + forgetting; + BFTide dwell; + probing; + probing and time-capped epochs. Scenarios: (1) the trap test of 6.2 (key metric: time to return to Zyzzyva after the attack ends); (2) the on/off attack of 6.1; (3) no attack (probe overhead); (4) a probe-aware attacker that resumes the attack as soon as the selector leaves Prime.
 
+### 7.1 First result: probing on the trap test
+
+Same trap test as Section 6.2 (attack 180–1,080 s, then off; `results/phase3-trap-probe`; agents run with `--probe 1`, defaults: settled after 10 epochs on one protocol, degraded below 0.5x the best throughput seen, probe succeeds above 0.7x, mean interval 10 epochs doubling to at most 320, uniform jitter 0.5–1.5x). Attack start and end are taken from the attacker's own log (`[ATTACK STATE]` lines), not inferred.
+
+| Time | Event |
+| --- | --- |
+| 180 s | Attack on (attacker log) |
+| 803 s | Settled on Prime |
+| 846, 930, 1,023 s | Probes to Zyzzyva while attacked: 848, 754, 756 req/s → fail, interval doubles |
+| 1,080 s | Attack off (attacker log) |
+| 1,289 s | Probe to Zyzzyva: 17,848 req/s → success; stays on Zyzzyva to the end (2,000 s) |
+
+- **Recovery:** back on Zyzzyva 209 s after the attack ended, versus never within 15 minutes without probing (Section 6.2).
+- **Cost under attack:** three failed probes, each one attacked epoch (~10 s); throughput while settled on Prime fell from ~4,800 to ~3,800 req/s in the minutes with a probe. Back-off makes probes sparser the longer the attack lasts.
+- **Trade-off:** by the end of the attack the mean interval had grown to 160 epochs, which bounds how quickly the selector notices the end of a long attack. [TODO: tune base/cap; time-capped epochs would make each failed probe cheaper and allow a lower cap.]
+- **Observation (not caused by probing):** Zyzzyva throughput drifted from ~19,000 to ~13,000 req/s over the last ~12 minutes, while the agents' per-epoch training time grew from 27 to 57 ms as the replay buffer grew; four agents and six JVMs share one CPU. [TODO: check against a long no-attack run of the original.]
+
 ## 8 Related work
 
 - **BFTBrain** [1]: contextual bandit over six protocols; evaluates fixed, scheduled and randomized faults and data pollution (slight: only SBFT's reward inflated; severe: all values random). None of its adversaries reacts to the selected protocol.

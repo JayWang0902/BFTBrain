@@ -75,7 +75,7 @@ done
 for (( i=0; i<$agent_count; i++ ))
 do
   echo "Protocol $protocol : [3/6] Starting Learning Agent for Coordination Unit $i"
-  tmux send-keys -t cloudlab-learning:"$i" "cd ~/BFTBrain/code/learning/ && { [ -f ../../scripts/local_env.sh ] && source ../../scripts/local_env.sh; } ; python3 learning_agent.py -u $i -p $((9021+$i)) -n ${LEARNING_MODEL:-quadratic}" C-m
+  tmux send-keys -t cloudlab-learning:"$i" "cd ~/BFTBrain/code/learning/ && { [ -f ../../scripts/local_env.sh ] && source ../../scripts/local_env.sh; } ; python3 learning_agent.py -u $i -p $((9021+$i)) -n ${LEARNING_MODEL:-quadratic} ${LEARNING_ARGS:-}" C-m
 done
 sleep 5
 

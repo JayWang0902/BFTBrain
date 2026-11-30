@@ -197,6 +197,7 @@ public abstract class Entity {
         indarkFault = new InDarkFault();
         timeoutFault = new TimeoutFault();
         slowProposalFault = new SlowProposalFault();
+        slowProposalFault.startAttackLog(id, prefix);
         pollutionFault = new PollutionFault();
 
         checkpointManager.getCheckpoint(0).setProtocol(coordinator.defaultProtocol);
@@ -682,7 +683,8 @@ public abstract class Entity {
                     .count(BenchmarkManager.REQUEST_EXECUTE) / episodeDuration;
 
             var episodeReport = "[EPISODE REPORT] episode " + currentEpisodeNum.get() + ": protocol = " + checkpoint.getProtocol()
-                    + " , throughput = " + String.format("%.2freq/s", throughput) + " , episode time = " + episodeDuration + "s, overall time = " + cumulativeDuration + "s";
+                    + " , throughput = " + String.format("%.2freq/s", throughput) + " , episode time = " + episodeDuration + "s, overall time = " + cumulativeDuration + "s"
+                    + " , time-ms = " + System.currentTimeMillis();
             System.out.println(episodeReport);
             Printer.print(Verbosity.V, prefix, episodeReport);
             Printer.flush();

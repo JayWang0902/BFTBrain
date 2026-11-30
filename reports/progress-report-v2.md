@@ -41,6 +41,8 @@ Phase 1 is complete and Phase 2 is a short, three-run experiment for the Nov 7 u
 
 Next, we will build randomized probing with back-off, then time-capped epochs, and compare them with simple forgetting and BFTide's dwell period.
 
+**First result.** In the trap test, randomized probing brings BFTBrain back to Zyzzyva 209 s after the attack ends (the original never returns within 15 minutes), at the cost of three failed probes during the attack (`results/phase3-trap-probe`).
+
 | Approach | Idea | Role |
 | --- | --- | --- |
 | Randomized probing with back-off | After settling on a protocol chosen under attack, occasionally try the best attack-free protocol for one epoch at a random time; stay if fast, otherwise return and double the interval | Ours (core) |
