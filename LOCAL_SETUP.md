@@ -6,8 +6,8 @@ Everything for our project lives on the `attack-pilot` branch. The original READ
 
 | Path | What |
 | --- | --- |
-| `paper/draft.md` | Paper draft, written as we go |
-| `reports/` | Progress reports (snapshots) |
+| `paper/draft-v2.md` | Paper draft, current working version (`draft-v1.md` = snapshot at the intermediate report) |
+| `reports/` | Progress reports: `progress-report-2026-11.*` = submitted intermediate report, `progress-report-v2.md` = working version |
 | `exp/pilot/` | Configs for our experiments |
 | `results/<run>/` | Outputs of each run: config, logs, benchmarks, learning-agent CSVs |
 | `scripts/pilot_run.sh` | Runs one unattended experiment and collects outputs |

@@ -1,0 +1,1863 @@
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:45:05.365  Sending benchmark results to server.
+21:45:05.366  -- Client 4
+current-episode 	value: 587
+current-protocol	value: cheapbft
+last-executed-sequence	num: 587141
+request-execute 	avg: 573.62ms, max: 770.96ms, count: 2350
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	783.33req/s
+
+
+21:45:08.366  Sending benchmark results to server.
+21:45:08.367  -- Client 4
+current-episode 	value: 587
+current-protocol	value: cheapbft
+last-executed-sequence	num: 587395
+request-execute 	avg: 600.98ms, max: 724.32ms, count: 2520
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	840.00req/s
+
+
+21:45:11.370  Sending benchmark results to server.
+21:45:11.371  -- Client 4
+current-episode 	value: 587
+current-protocol	value: cheapbft
+last-executed-sequence	num: 587647
+request-execute 	avg: 590.37ms, max: 603.95ms, count: 2530
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	843.33req/s
+
+
+21:45:14.375  Sending benchmark results to server.
+21:45:14.376  -- Client 4
+current-episode 	value: 587
+current-protocol	value: cheapbft
+last-executed-sequence	num: 587902
+request-execute 	avg: 595.01ms, max: 609.91ms, count: 2530
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	843.33req/s
+
+
+[EPISODE REPORT] episode 587: protocol = cheapbft , throughput = 834.93req/s , e
+pisode time = 11.976991s, overall time = 677.0610703825951s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:45:17.384  Sending benchmark results to server.
+21:45:17.384  -- Client 4
+current-episode 	value: 588
+current-protocol	value: cheapbft
+last-executed-sequence	num: 588155
+request-execute 	avg: 538.38ms, max: 609.94ms, count: 2540
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	846.67req/s
+
+
+21:45:20.383  Sending benchmark results to server.
+21:45:20.384  -- Client 4
+current-episode 	value: 588
+current-protocol	value: cheapbft
+last-executed-sequence	num: 588406
+request-execute 	avg: 596.70ms, max: 608.82ms, count: 2510
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	836.67req/s
+
+
+21:45:23.388  Sending benchmark results to server.
+21:45:23.388  -- Client 4
+current-episode 	value: 588
+current-protocol	value: cheapbft
+last-executed-sequence	num: 588657
+request-execute 	avg: 596.75ms, max: 612.78ms, count: 2510
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	836.67req/s
+
+
+21:45:26.392  Sending benchmark results to server.
+21:45:26.393  -- Client 4
+current-episode 	value: 588
+current-protocol	value: cheapbft
+last-executed-sequence	num: 588910
+request-execute 	avg: 596.67ms, max: 611.82ms, count: 2520
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	840.00req/s
+
+
+[EPISODE REPORT] episode 588: protocol = cheapbft , throughput = 838.73req/s , e
+pisode time = 11.922736s, overall time = 688.9838065505028s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:45:29.393  Sending benchmark results to server.
+21:45:29.394  -- Client 4
+current-episode 	value: 589
+current-protocol	value: cheapbft
+last-executed-sequence	num: 589163
+request-execute 	avg: 539.27ms, max: 603.19ms, count: 2530
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	843.33req/s
+
+
+21:45:32.398  Sending benchmark results to server.
+21:45:32.399  -- Client 4
+current-episode 	value: 589
+current-protocol	value: cheapbft
+last-executed-sequence	num: 589418
+request-execute 	avg: 590.92ms, max: 601.81ms, count: 2540
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	846.67req/s
+
+
+21:45:35.402  Sending benchmark results to server.
+21:45:35.404  -- Client 4
+current-episode 	value: 589
+current-protocol	value: cheapbft
+last-executed-sequence	num: 589669
+request-execute 	avg: 596.07ms, max: 619.33ms, count: 2510
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	836.67req/s
+
+
+21:45:38.405  Sending benchmark results to server.
+21:45:38.406  -- Client 4
+current-episode 	value: 589
+current-protocol	value: cheapbft
+last-executed-sequence	num: 589922
+request-execute 	avg: 593.43ms, max: 610.76ms, count: 2530
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	843.33req/s
+
+
+[EPISODE REPORT] episode 589: protocol = cheapbft , throughput = 843.52req/s , e
+pisode time = 11.855141s, overall time = 700.8389472365379s
+{4} nextProtocol = sbft
+leader mode set to be stable for the next episode
+21:45:41.413  Sending benchmark results to server.
+21:45:41.414  -- Client 4
+current-episode 	value: 590
+current-protocol	value: sbft
+last-executed-sequence	num: 590176
+request-execute 	avg: 540.53ms, max: 604.52ms, count: 2530
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	843.33req/s
+
+
+21:45:44.412  Sending benchmark results to server.
+21:45:44.412  -- Client 4
+current-episode 	value: 590
+current-protocol	value: sbft
+last-executed-sequence	num: 590432
+request-execute 	avg: 590.61ms, max: 603.18ms, count: 2540
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	846.67req/s
+
+
+21:45:47.422  Sending benchmark results to server.
+21:45:47.423  -- Client 4
+current-episode 	value: 590
+current-protocol	value: sbft
+last-executed-sequence	num: 590687
+request-execute 	avg: 585.17ms, max: 598.33ms, count: 2570
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	856.67req/s
+
+
+21:45:50.422  Sending benchmark results to server.
+21:45:50.423  -- Client 4
+current-episode 	value: 590
+current-protocol	value: sbft
+last-executed-sequence	num: 590942
+request-execute 	avg: 588.77ms, max: 603.90ms, count: 2540
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	846.67req/s
+
+
+[EPISODE REPORT] episode 590: protocol = sbft , throughput = 848.93req/s , episo
+de time = 11.779519s, overall time = 712.6184663176537s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:45:53.425  Sending benchmark results to server.
+21:45:53.426  -- Client 4
+current-episode 	value: 591
+current-protocol	value: cheapbft
+last-executed-sequence	num: 591197
+request-execute 	avg: 538.33ms, max: 604.64ms, count: 2550
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	850.00req/s
+
+
+21:45:56.435  Sending benchmark results to server.
+21:45:56.436  -- Client 4
+current-episode 	value: 591
+current-protocol	value: cheapbft
+last-executed-sequence	num: 591451
+request-execute 	avg: 589.10ms, max: 602.51ms, count: 2540
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	846.67req/s
+
+
+[EPISODE REPORT] episode 591: protocol = cheapbft , throughput = 1352.97req/s ,
+episode time = 7.391139s, overall time = 720.0096053481102s
+{4} nextProtocol = sbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 592: protocol = sbft , throughput = 13335.37req/s , epi
+sode time = 0.7498855s, overall time = 720.7594908475876s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:45:59.433  Sending benchmark results to server.
+21:45:59.434  -- Client 4
+current-episode 	value: 593
+current-protocol	value: cheapbft
+last-executed-sequence	num: 593284
+request-execute 	avg: 218.73ms, max: 618.52ms, count: 7460
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	2486.67req/s
+
+
+[EPISODE REPORT] episode 593: protocol = cheapbft , throughput = 14975.21req/s ,
+ episode time = 0.66777027s, overall time = 721.4272611141205s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 594: protocol = cheapbft , throughput = 14781.41req/s ,
+ episode time = 0.6765254s, overall time = 722.1037865281105s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 595: protocol = cheapbft , throughput = 15010.97req/s ,
+ episode time = 0.66617966s, overall time = 722.7699661850929s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 596: protocol = cheapbft , throughput = 15611.43req/s ,
+ episode time = 0.64055645s, overall time = 723.4105226397514s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:46:02.439  Sending benchmark results to server.
+21:46:02.439  -- Client 4
+current-episode 	value: 597
+current-protocol	value: cheapbft
+last-executed-sequence	num: 597806
+request-execute 	avg: 33.41ms, max: 59.60ms, count: 43660
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14553.33req/s
+
+
+[EPISODE REPORT] episode 597: protocol = cheapbft , throughput = 14661.42req/s ,
+ episode time = 0.68206227s, overall time = 724.0925849080086s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 598: protocol = cheapbft , throughput = 14655.56req/s ,
+ episode time = 0.68233484s, overall time = 724.7749197483063s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 599: protocol = cheapbft , throughput = 16084.29req/s ,
+ episode time = 0.6217246s, overall time = 725.3966443538666s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 600: protocol = cheapbft , throughput = 15212.76req/s ,
+ episode time = 0.657343s, overall time = 726.0539873242378s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 601: protocol = cheapbft , throughput = 15299.35req/s ,
+ episode time = 0.6536226s, overall time = 726.7076099514961s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:46:05.444  Sending benchmark results to server.
+21:46:05.445  -- Client 4
+current-episode 	value: 602
+current-protocol	value: cheapbft
+last-executed-sequence	num: 602366
+request-execute 	avg: 32.02ms, max: 57.63ms, count: 45670
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	15223.33req/s
+
+
+[EPISODE REPORT] episode 602: protocol = cheapbft , throughput = 12528.70req/s ,
+ episode time = 0.7981676s, overall time = 727.5057775378227s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 603: protocol = cheapbft , throughput = 13465.64req/s ,
+ episode time = 0.742631s, overall time = 728.2484085559845s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 604: protocol = cheapbft , throughput = 11837.60req/s ,
+ episode time = 0.8447661s, overall time = 729.093174636364s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 605: protocol = cheapbft , throughput = 11444.32req/s ,
+ episode time = 0.873796s, overall time = 729.9669706225395s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:46:08.447  Sending benchmark results to server.
+21:46:08.447  -- Client 4
+current-episode 	value: 606
+current-protocol	value: cheapbft
+last-executed-sequence	num: 606021
+request-execute 	avg: 37.30ms, max: 81.60ms, count: 39350
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	13116.67req/s
+
+
+[EPISODE REPORT] episode 606: protocol = cheapbft , throughput = 11790.70req/s ,
+ episode time = 0.8481262s, overall time = 730.8150967955589s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 607: protocol = cheapbft , throughput = 12347.29req/s ,
+ episode time = 0.8098943s, overall time = 731.6249911189079s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 608: protocol = cheapbft , throughput = 12435.98req/s ,
+ episode time = 0.8041182s, overall time = 732.4291093349457s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:46:11.450  Sending benchmark results to server.
+21:46:11.450  -- Client 4
+current-episode 	value: 609
+current-protocol	value: cheapbft
+last-executed-sequence	num: 609714
+request-execute 	avg: 40.52ms, max: 88.63ms, count: 36010
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	12003.33req/s
+
+
+[EPISODE REPORT] episode 609: protocol = cheapbft , throughput = 12674.20req/s ,
+ episode time = 0.78900474s, overall time = 733.2181140780449s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 610: protocol = cheapbft , throughput = 12821.05req/s ,
+ episode time = 0.77996707s, overall time = 733.9980811476707s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 611: protocol = cheapbft , throughput = 13076.27req/s ,
+ episode time = 0.7647443s, overall time = 734.7628254294395s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 612: protocol = cheapbft , throughput = 12503.87req/s ,
+ episode time = 0.7997526s, overall time = 735.56257802248s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:46:14.450  Sending benchmark results to server.
+21:46:14.451  -- Client 4
+current-episode 	value: 613
+current-protocol	value: cheapbft
+last-executed-sequence	num: 613521
+request-execute 	avg: 38.57ms, max: 82.50ms, count: 37940
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	12646.67req/s
+
+
+[EPISODE REPORT] episode 613: protocol = cheapbft , throughput = 11883.66req/s ,
+ episode time = 0.84149176s, overall time = 736.4040697813034s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 614: protocol = cheapbft , throughput = 12571.88req/s ,
+ episode time = 0.7954258s, overall time = 737.1994955539703s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 615: protocol = cheapbft , throughput = 12695.89req/s ,
+ episode time = 0.7876564s, overall time = 737.9871519804001s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 616: protocol = cheapbft , throughput = 12431.03req/s ,
+ episode time = 0.80443853s, overall time = 738.7915905117989s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:46:17.457  Sending benchmark results to server.
+21:46:17.458  -- Client 4
+current-episode 	value: 617
+current-protocol	value: cheapbft
+last-executed-sequence	num: 617256
+request-execute 	avg: 38.86ms, max: 94.66ms, count: 37510
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	12503.33req/s
+
+
+[EPISODE REPORT] episode 617: protocol = cheapbft , throughput = 13292.96req/s ,
+ episode time = 0.75227815s, overall time = 739.5438686609268s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 618: protocol = cheapbft , throughput = 12258.37req/s ,
+ episode time = 0.815769s, overall time = 740.3596376776695s
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 619: protocol = zyzzyva , throughput = 16724.08req/s ,
+episode time = 0.5979402s, overall time = 740.9575778841972s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 620: protocol = cheapbft , throughput = 12465.77req/s ,
+ episode time = 0.8021966s, overall time = 741.7597745060921s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:46:20.458  Sending benchmark results to server.
+21:46:20.459  -- Client 4
+current-episode 	value: 621
+current-protocol	value: cheapbft
+last-executed-sequence	num: 621229
+request-execute 	avg: 36.18ms, max: 66.98ms, count: 40350
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	13450.00req/s
+
+
+[EPISODE REPORT] episode 621: protocol = cheapbft , throughput = 11235.01req/s ,
+ episode time = 0.8900751s, overall time = 742.6498495936394s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 622: protocol = cheapbft , throughput = 12422.30req/s ,
+ episode time = 0.8050039s, overall time = 743.4548534750938s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 623: protocol = cheapbft , throughput = 10309.07req/s ,
+ episode time = 0.9700199s, overall time = 744.4248733520508s
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+21:46:23.463  Sending benchmark results to server.
+Config value not found: demo.enabled
+21:46:23.466  -- Client 4
+current-episode 	value: 624
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 624738
+request-execute 	avg: 42.08ms, max: 107.76ms, count: 34470
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	11490.00req/s
+
+
+[EPISODE REPORT] episode 624: protocol = zyzzyva , throughput = 13289.63req/s ,
+episode time = 0.7524662s, overall time = 745.177339553833s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 625: protocol = cheapbft , throughput = 11354.86req/s ,
+ episode time = 0.8806802s, overall time = 746.0580197572708s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 626: protocol = cheapbft , throughput = 12937.71req/s ,
+ episode time = 0.7729346s, overall time = 746.8309543728828s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 627: protocol = cheapbft , throughput = 12513.15req/s ,
+ episode time = 0.799159s, overall time = 747.630113363266s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:46:26.466  Sending benchmark results to server.
+21:46:26.467  -- Client 4
+current-episode 	value: 628
+current-protocol	value: cheapbft
+last-executed-sequence	num: 628436
+request-execute 	avg: 39.77ms, max: 147.03ms, count: 36950
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	12316.67req/s
+
+
+[EPISODE REPORT] episode 628: protocol = cheapbft , throughput = 12180.30req/s ,
+ episode time = 0.82099795s, overall time = 748.4511113166809s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 629: protocol = cheapbft , throughput = 8246.01req/s ,
+episode time = 1.2127076s, overall time = 749.6638189554214s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 630: protocol = cheapbft , throughput = 10208.08req/s ,
+ episode time = 0.9796164s, overall time = 750.6434353590012s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:46:29.467  Sending benchmark results to server.
+21:46:29.468  -- Client 4
+current-episode 	value: 631
+current-protocol	value: cheapbft
+last-executed-sequence	num: 631371
+request-execute 	avg: 46.57ms, max: 356.83ms, count: 30950
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	10316.67req/s
+
+
+[EPISODE REPORT] episode 631: protocol = cheapbft , throughput = 10907.50req/s ,
+ episode time = 0.91680014s, overall time = 751.5602355003357s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 632: protocol = cheapbft , throughput = 11550.20req/s ,
+ episode time = 0.8657859s, overall time = 752.4260213971138s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 633: protocol = cheapbft , throughput = 12116.10req/s ,
+ episode time = 0.8253484s, overall time = 753.2513697743416s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:46:32.472  Sending benchmark results to server.
+21:46:32.472  -- Client 4
+current-episode 	value: 634
+current-protocol	value: cheapbft
+last-executed-sequence	num: 634847
+request-execute 	avg: 43.13ms, max: 88.30ms, count: 33900
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	11300.00req/s
+
+
+[EPISODE REPORT] episode 634: protocol = cheapbft , throughput = 11810.33req/s ,
+ episode time = 0.84671646s, overall time = 754.0980862379074s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 635: protocol = cheapbft , throughput = 12327.31req/s ,
+ episode time = 0.81120723s, overall time = 754.9092934727669s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 636: protocol = cheapbft , throughput = 12006.00req/s ,
+ episode time = 0.8329166s, overall time = 755.7422100901604s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 637: protocol = cheapbft , throughput = 11627.43req/s ,
+ episode time = 0.860035s, overall time = 756.602245092392s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:46:35.472  Sending benchmark results to server.
+21:46:35.473  -- Client 4
+current-episode 	value: 638
+current-protocol	value: cheapbft
+last-executed-sequence	num: 638540
+request-execute 	avg: 39.97ms, max: 81.60ms, count: 36650
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	12216.67req/s
+
+
+[EPISODE REPORT] episode 638: protocol = cheapbft , throughput = 13765.22req/s ,
+ episode time = 0.7264686s, overall time = 757.3287137150764s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 639: protocol = cheapbft , throughput = 13341.47req/s ,
+ episode time = 0.7495427s, overall time = 758.0782564282417s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 640: protocol = cheapbft , throughput = 13736.25req/s ,
+ episode time = 0.72800076s, overall time = 758.8062571883202s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 641: protocol = cheapbft , throughput = 14268.37req/s ,
+ episode time = 0.700851s, overall time = 759.5071082115173s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:46:38.477  Sending benchmark results to server.
+21:46:38.478  -- Client 4
+current-episode 	value: 642
+current-protocol	value: cheapbft
+last-executed-sequence	num: 642741
+request-execute 	avg: 36.75ms, max: 82.48ms, count: 39760
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	13253.33req/s
+
+
+[EPISODE REPORT] episode 642: protocol = cheapbft , throughput = 14841.32req/s ,
+ episode time = 0.67379457s, overall time = 760.1809027791023s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 643: protocol = cheapbft , throughput = 14582.12req/s ,
+ episode time = 0.6857712s, overall time = 760.8666740059853s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 644: protocol = cheapbft , throughput = 12793.00req/s ,
+ episode time = 0.78167754s, overall time = 761.6483515501022s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 645: protocol = cheapbft , throughput = 13687.63req/s ,
+ episode time = 0.73058677s, overall time = 762.3789383172989s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:46:41.483  Sending benchmark results to server.
+21:46:41.483  -- Client 4
+current-episode 	value: 646
+current-protocol	value: cheapbft
+last-executed-sequence	num: 646747
+request-execute 	avg: 35.16ms, max: 82.88ms, count: 41590
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	13863.33req/s
+
+
+[EPISODE REPORT] episode 646: protocol = cheapbft , throughput = 12210.80req/s ,
+ episode time = 0.8189471s, overall time = 763.1978853940964s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 647: protocol = cheapbft , throughput = 13369.56req/s ,
+ episode time = 0.74796766s, overall time = 763.9458530545235s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 648: protocol = cheapbft , throughput = 14817.82req/s ,
+ episode time = 0.6748631s, overall time = 764.6207161545753s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 649: protocol = cheapbft , throughput = 14037.67req/s ,
+ episode time = 0.7123688s, overall time = 765.3330849409103s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:46:44.489  Sending benchmark results to server.
+21:46:44.490  -- Client 4
+current-episode 	value: 650
+current-protocol	value: cheapbft
+last-executed-sequence	num: 650947
+request-execute 	avg: 35.78ms, max: 66.81ms, count: 40570
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	13523.33req/s
+
+
+[EPISODE REPORT] episode 650: protocol = cheapbft , throughput = 13581.58req/s ,
+ episode time = 0.7362916s, overall time = 766.0693765282631s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 651: protocol = cheapbft , throughput = 14232.40req/s ,
+ episode time = 0.702622s, overall time = 766.7719985246658s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 652: protocol = cheapbft , throughput = 15000.31req/s ,
+ episode time = 0.66665304s, overall time = 767.4386515617371s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 653: protocol = cheapbft , throughput = 15531.65req/s ,
+ episode time = 0.64384663s, overall time = 768.0824981927872s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 654: protocol = cheapbft , throughput = 15280.47req/s ,
+ episode time = 0.65443015s, overall time = 768.7369283437729s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:46:47.496  Sending benchmark results to server.
+21:46:47.496  -- Client 4
+current-episode 	value: 655
+current-protocol	value: cheapbft
+last-executed-sequence	num: 655417
+request-execute 	avg: 33.76ms, max: 95.98ms, count: 43360
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14453.33req/s
+
+
+[EPISODE REPORT] episode 655: protocol = cheapbft , throughput = 14979.44req/s ,
+ episode time = 0.6675819s, overall time = 769.4045102596283s
+{4} nextProtocol = sbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 656: protocol = sbft , throughput = 13837.64req/s , epi
+sode time = 0.7226667s, overall time = 770.1271769404411s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 657: protocol = cheapbft , throughput = 15439.37req/s ,
+ episode time = 0.6476948s, overall time = 770.7748717665672s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 658: protocol = cheapbft , throughput = 16097.49req/s ,
+ episode time = 0.62121487s, overall time = 771.3960866332054s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:46:50.497  Sending benchmark results to server.
+21:46:50.499  -- Client 4
+current-episode 	value: 659
+current-protocol	value: cheapbft
+last-executed-sequence	num: 659893
+request-execute 	avg: 32.51ms, max: 62.65ms, count: 44630
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14876.67req/s
+
+
+[EPISODE REPORT] episode 659: protocol = cheapbft , throughput = 14446.77req/s ,
+ episode time = 0.6921964s, overall time = 772.0882830619812s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 660: protocol = cheapbft , throughput = 15040.45req/s ,
+ episode time = 0.66487384s, overall time = 772.7531569004059s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 661: protocol = cheapbft , throughput = 14955.01req/s ,
+ episode time = 0.66867244s, overall time = 773.4218293428421s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 662: protocol = cheapbft , throughput = 15085.94req/s ,
+ episode time = 0.66286886s, overall time = 774.0846982002258s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 663: protocol = cheapbft , throughput = 14948.45req/s ,
+ episode time = 0.6689659s, overall time = 774.7536640763283s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:46:53.503  Sending benchmark results to server.
+21:46:53.504  -- Client 4
+current-episode 	value: 664
+current-protocol	value: cheapbft
+last-executed-sequence	num: 664430
+request-execute 	avg: 32.38ms, max: 73.32ms, count: 45280
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	15093.33req/s
+
+
+[EPISODE REPORT] episode 664: protocol = cheapbft , throughput = 14747.53req/s ,
+ episode time = 0.6780798s, overall time = 775.4317438602448s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 665: protocol = cheapbft , throughput = 15385.78req/s ,
+ episode time = 0.6499508s, overall time = 776.081694662571s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 666: protocol = cheapbft , throughput = 15262.06req/s ,
+ episode time = 0.6552194s, overall time = 776.7369140386581s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 667: protocol = cheapbft , throughput = 14936.79req/s ,
+ episode time = 0.66948766s, overall time = 777.406401693821s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:46:56.507  Sending benchmark results to server.
+21:46:56.507  -- Client 4
+current-episode 	value: 668
+current-protocol	value: cheapbft
+last-executed-sequence	num: 668959
+request-execute 	avg: 32.19ms, max: 57.31ms, count: 45240
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	15080.00req/s
+
+
+[EPISODE REPORT] episode 668: protocol = cheapbft , throughput = 15296.40req/s ,
+ episode time = 0.65374845s, overall time = 778.0601501464844s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 669: protocol = cheapbft , throughput = 14590.97req/s ,
+ episode time = 0.68535554s, overall time = 778.7455056905746s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 670: protocol = cheapbft , throughput = 14509.54req/s ,
+ episode time = 0.6892016s, overall time = 779.4347072839737s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 671: protocol = cheapbft , throughput = 15260.01req/s ,
+ episode time = 0.65530765s, overall time = 780.0900149345398s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 672: protocol = cheapbft , throughput = 15306.16req/s ,
+ episode time = 0.6533319s, overall time = 780.7433468103409s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:46:59.512  Sending benchmark results to server.
+21:46:59.513  -- Client 4
+current-episode 	value: 673
+current-protocol	value: cheapbft
+last-executed-sequence	num: 673464
+request-execute 	avg: 32.82ms, max: 60.70ms, count: 44620
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14873.33req/s
+
+
+[EPISODE REPORT] episode 673: protocol = cheapbft , throughput = 14338.44req/s ,
+ episode time = 0.69742614s, overall time = 781.4407729506493s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 674: protocol = cheapbft , throughput = 13420.76req/s ,
+ episode time = 0.7451143s, overall time = 782.1858872771263s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 675: protocol = cheapbft , throughput = 15954.66req/s ,
+ episode time = 0.6267762s, overall time = 782.8126634955406s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 676: protocol = cheapbft , throughput = 15332.17req/s ,
+ episode time = 0.6522236s, overall time = 783.4648870825768s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:47:02.517  Sending benchmark results to server.
+21:47:02.518  -- Client 4
+current-episode 	value: 677
+current-protocol	value: cheapbft
+last-executed-sequence	num: 677901
+request-execute 	avg: 32.81ms, max: 76.58ms, count: 44350
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14783.33req/s
+
+
+[EPISODE REPORT] episode 677: protocol = cheapbft , throughput = 15756.31req/s ,
+ episode time = 0.63466644s, overall time = 784.0995535254478s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 678: protocol = cheapbft , throughput = 15650.91req/s ,
+ episode time = 0.6389406s, overall time = 784.7384940981865s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 679: protocol = cheapbft , throughput = 15615.94req/s ,
+ episode time = 0.6403715s, overall time = 785.3788655996323s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 680: protocol = cheapbft , throughput = 16004.48req/s ,
+ episode time = 0.62482494s, overall time = 786.0036905407906s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 681: protocol = cheapbft , throughput = 15237.49req/s ,
+ episode time = 0.6562759s, overall time = 786.659966468811s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:47:05.523  Sending benchmark results to server.
+21:47:05.523  -- Client 4
+current-episode 	value: 682
+current-protocol	value: cheapbft
+last-executed-sequence	num: 682594
+request-execute 	avg: 31.12ms, max: 54.87ms, count: 46850
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	15616.67req/s
+
+
+[EPISODE REPORT] episode 682: protocol = cheapbft , throughput = 15408.71req/s ,
+ episode time = 0.64898354s, overall time = 787.3089500069618s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 683: protocol = cheapbft , throughput = 14933.81req/s ,
+ episode time = 0.66962135s, overall time = 787.9785713553429s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 684: protocol = cheapbft , throughput = 15244.32req/s ,
+ episode time = 0.6559819s, overall time = 788.6345532536507s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 685: protocol = cheapbft , throughput = 15242.00req/s ,
+ episode time = 0.65608174s, overall time = 789.2906349897385s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 686: protocol = cheapbft , throughput = 14675.12req/s ,
+ episode time = 0.68142533s, overall time = 789.9720603227615s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:47:08.528  Sending benchmark results to server.
+21:47:08.529  -- Client 4
+current-episode 	value: 687
+current-protocol	value: cheapbft
+last-executed-sequence	num: 687122
+request-execute 	avg: 31.95ms, max: 67.99ms, count: 45810
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	15270.00req/s
+
+
+[EPISODE REPORT] episode 687: protocol = cheapbft , throughput = 14513.58req/s ,
+ episode time = 0.6890098s, overall time = 790.6610701084137s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 688: protocol = cheapbft , throughput = 15674.59req/s ,
+ episode time = 0.6379752s, overall time = 791.2990453243256s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 689: protocol = cheapbft , throughput = 14854.51req/s ,
+ episode time = 0.6731962s, overall time = 791.9722415208817s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 690: protocol = cheapbft , throughput = 14489.11req/s ,
+ episode time = 0.6901735s, overall time = 792.6624150276184s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:47:11.531  Sending benchmark results to server.
+21:47:11.532  -- Client 4
+current-episode 	value: 691
+current-protocol	value: cheapbft
+last-executed-sequence	num: 691574
+request-execute 	avg: 32.53ms, max: 54.65ms, count: 44710
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14903.33req/s
+
+
+[EPISODE REPORT] episode 691: protocol = cheapbft , throughput = 14031.16req/s ,
+ episode time = 0.71269923s, overall time = 793.375114262104s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 692: protocol = cheapbft , throughput = 15035.23req/s ,
+ episode time = 0.6651045s, overall time = 794.040218770504s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 693: protocol = cheapbft , throughput = 15052.21req/s ,
+ episode time = 0.6643541s, overall time = 794.7045728564262s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 694: protocol = cheapbft , throughput = 14738.75req/s ,
+ episode time = 0.6784838s, overall time = 795.383056640625s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:47:14.531  Sending benchmark results to server.
+21:47:14.532  -- Client 4
+current-episode 	value: 695
+current-protocol	value: cheapbft
+last-executed-sequence	num: 695991
+request-execute 	avg: 33.61ms, max: 59.78ms, count: 43420
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14473.33req/s
+
+
+[EPISODE REPORT] episode 695: protocol = cheapbft , throughput = 14768.67req/s ,
+ episode time = 0.6771091s, overall time = 796.0601657629013s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 696: protocol = cheapbft , throughput = 14331.19req/s ,
+ episode time = 0.6977787s, overall time = 796.7579444646835s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 697: protocol = cheapbft , throughput = 12649.55req/s ,
+ episode time = 0.79054177s, overall time = 797.5484862327576s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 698: protocol = cheapbft , throughput = 13957.30req/s ,
+ episode time = 0.71647096s, overall time = 798.2649571895599s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 699: protocol = cheapbft , throughput = 14614.75req/s ,
+ episode time = 0.68424016s, overall time = 798.9491973519325s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:47:17.536  Sending benchmark results to server.
+21:47:17.537  -- Client 4
+current-episode 	value: 700
+current-protocol	value: cheapbft
+last-executed-sequence	num: 700183
+request-execute 	avg: 35.09ms, max: 86.05ms, count: 41750
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	13916.67req/s
+
+
+[EPISODE REPORT] episode 700: protocol = cheapbft , throughput = 13706.38req/s ,
+ episode time = 0.7295875s, overall time = 799.6787848472595s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 701: protocol = cheapbft , throughput = 12948.25req/s ,
+ episode time = 0.77230513s, overall time = 800.4510899782181s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 702: protocol = cheapbft , throughput = 15023.12req/s ,
+ episode time = 0.66564053s, overall time = 801.1167305111885s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 703: protocol = cheapbft , throughput = 14148.25req/s ,
+ episode time = 0.70680124s, overall time = 801.8235317468643s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:47:20.538  Sending benchmark results to server.
+21:47:20.539  -- Client 4
+current-episode 	value: 704
+current-protocol	value: cheapbft
+last-executed-sequence	num: 704363
+request-execute 	avg: 34.40ms, max: 90.65ms, count: 42700
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14233.33req/s
+
+
+[EPISODE REPORT] episode 704: protocol = cheapbft , throughput = 15643.36req/s ,
+ episode time = 0.63924885s, overall time = 802.4627805948257s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 705: protocol = cheapbft , throughput = 14650.41req/s ,
+ episode time = 0.68257475s, overall time = 803.1453553438187s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 706: protocol = cheapbft , throughput = 15041.05req/s ,
+ episode time = 0.6648473s, overall time = 803.8102026581764s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 707: protocol = cheapbft , throughput = 13724.74req/s ,
+ episode time = 0.72861105s, overall time = 804.5388137102127s
+{4} nextProtocol = sbft
+leader mode set to be stable for the next episode
+21:47:23.539  Sending benchmark results to server.
+21:47:23.540  -- Client 4
+current-episode 	value: 708
+current-protocol	value: sbft
+last-executed-sequence	num: 708759
+request-execute 	avg: 32.72ms, max: 55.02ms, count: 44400
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14800.00req/s
+
+
+[EPISODE REPORT] episode 708: protocol = sbft , throughput = 14378.80req/s , epi
+sode time = 0.69546837s, overall time = 805.2342820763588s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 709: protocol = cheapbft , throughput = 15003.03req/s ,
+ episode time = 0.666532s, overall time = 805.9008140563965s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 710: protocol = cheapbft , throughput = 15111.79req/s ,
+ episode time = 0.6617351s, overall time = 806.5625491738319s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 711: protocol = cheapbft , throughput = 13877.94req/s ,
+ episode time = 0.72056794s, overall time = 807.2831171154976s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 712: protocol = cheapbft , throughput = 14742.89req/s ,
+ episode time = 0.678293s, overall time = 807.9614101052284s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:47:26.544  Sending benchmark results to server.
+21:47:26.545  -- Client 4
+current-episode 	value: 713
+current-protocol	value: cheapbft
+last-executed-sequence	num: 713148
+request-execute 	avg: 33.77ms, max: 73.97ms, count: 43080
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14360.00req/s
+
+
+[EPISODE REPORT] episode 713: protocol = cheapbft , throughput = 14720.76req/s ,
+ episode time = 0.67931277s, overall time = 808.6407228708267s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 714: protocol = cheapbft , throughput = 14888.91req/s ,
+ episode time = 0.6716407s, overall time = 809.3123635649681s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 715: protocol = cheapbft , throughput = 14315.80req/s ,
+ episode time = 0.69852877s, overall time = 810.0108923316002s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 716: protocol = cheapbft , throughput = 15590.48req/s ,
+ episode time = 0.641417s, overall time = 810.65230935812s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:47:29.550  Sending benchmark results to server.
+21:47:29.550  -- Client 4
+current-episode 	value: 717
+current-protocol	value: cheapbft
+last-executed-sequence	num: 717590
+request-execute 	avg: 33.21ms, max: 70.38ms, count: 44010
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14670.00req/s
+
+
+[EPISODE REPORT] episode 717: protocol = cheapbft , throughput = 15119.77req/s ,
+ episode time = 0.6613856s, overall time = 811.3136949539185s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 718: protocol = cheapbft , throughput = 14643.74req/s ,
+ episode time = 0.68288547s, overall time = 811.9965804219246s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 719: protocol = cheapbft , throughput = 14872.20req/s ,
+ episode time = 0.6723955s, overall time = 812.6689759492874s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 720: protocol = cheapbft , throughput = 15456.88req/s ,
+ episode time = 0.646961s, overall time = 813.315936923027s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 721: protocol = cheapbft , throughput = 14935.71req/s ,
+ episode time = 0.6695364s, overall time = 813.9854733347893s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:47:32.551  Sending benchmark results to server.
+21:47:32.552  -- Client 4
+current-episode 	value: 722
+current-protocol	value: cheapbft
+last-executed-sequence	num: 722144
+request-execute 	avg: 32.35ms, max: 59.31ms, count: 45200
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	15066.67req/s
+
+
+[EPISODE REPORT] episode 722: protocol = cheapbft , throughput = 14739.80req/s ,
+ episode time = 0.6784351s, overall time = 814.6639084219933s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 723: protocol = cheapbft , throughput = 14822.76req/s ,
+ episode time = 0.6746384s, overall time = 815.3385468125343s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 724: protocol = cheapbft , throughput = 14521.97req/s ,
+ episode time = 0.688612s, overall time = 816.0271587967873s
+{4} nextProtocol = sbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 725: protocol = sbft , throughput = 13123.38req/s , epi
+sode time = 0.76199865s, overall time = 816.7891574501991s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:47:35.555  Sending benchmark results to server.
+21:47:35.556  -- Client 4
+current-episode 	value: 726
+current-protocol	value: cheapbft
+last-executed-sequence	num: 726283
+request-execute 	avg: 32.73ms, max: 67.49ms, count: 44550
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14850.00req/s
+
+
+[EPISODE REPORT] episode 726: protocol = cheapbft , throughput = 10075.37req/s ,
+ episode time = 0.9925193s, overall time = 817.7816767692566s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 727: protocol = cheapbft , throughput = 13513.58req/s ,
+ episode time = 0.7399961s, overall time = 818.5216728448868s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 728: protocol = cheapbft , throughput = 15725.32req/s ,
+ episode time = 0.63591707s, overall time = 819.1575899124146s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 729: protocol = cheapbft , throughput = 15269.88req/s ,
+ episode time = 0.65488416s, overall time = 819.8124740719795s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:47:38.560  Sending benchmark results to server.
+21:47:38.561  -- Client 4
+current-episode 	value: 730
+current-protocol	value: cheapbft
+last-executed-sequence	num: 730331
+request-execute 	avg: 38.12ms, max: 97.79ms, count: 38430
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	12810.00req/s
+
+
+[EPISODE REPORT] episode 730: protocol = cheapbft , throughput = 14495.23req/s ,
+ episode time = 0.6898821s, overall time = 820.502356171608s
+{4} nextProtocol = sbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 731: protocol = sbft , throughput = 14019.39req/s , epi
+sode time = 0.713298s, overall time = 821.215654194355s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 732: protocol = cheapbft , throughput = 14689.00req/s ,
+ episode time = 0.6807817s, overall time = 821.8964359164238s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 733: protocol = cheapbft , throughput = 15310.97req/s ,
+ episode time = 0.6531265s, overall time = 822.549562394619s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:47:41.566  Sending benchmark results to server.
+21:47:41.566  -- Client 4
+current-episode 	value: 734
+current-protocol	value: cheapbft
+last-executed-sequence	num: 734774
+request-execute 	avg: 33.03ms, max: 63.36ms, count: 43770
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14590.00req/s
+
+
+[EPISODE REPORT] episode 734: protocol = cheapbft , throughput = 15054.34req/s ,
+ episode time = 0.6642602s, overall time = 823.2138226032257s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 735: protocol = cheapbft , throughput = 13795.86req/s ,
+ episode time = 0.72485536s, overall time = 823.9386779665947s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 736: protocol = cheapbft , throughput = 14545.45req/s ,
+ episode time = 0.68750036s, overall time = 824.6261783242226s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 737: protocol = cheapbft , throughput = 15642.00req/s ,
+ episode time = 0.63930434s, overall time = 825.2654826641083s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 738: protocol = cheapbft , throughput = 14540.72req/s ,
+ episode time = 0.68772364s, overall time = 825.9532063007355s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:47:44.568  Sending benchmark results to server.
+21:47:44.568  -- Client 4
+current-episode 	value: 739
+current-protocol	value: cheapbft
+last-executed-sequence	num: 739191
+request-execute 	avg: 33.21ms, max: 87.15ms, count: 44010
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14670.00req/s
+
+
+[EPISODE REPORT] episode 739: protocol = cheapbft , throughput = 14745.85req/s ,
+ episode time = 0.6781571s, overall time = 826.6313633918762s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 740: protocol = cheapbft , throughput = 14190.46req/s ,
+ episode time = 0.7046987s, overall time = 827.3360620737076s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 741: protocol = cheapbft , throughput = 15046.95req/s ,
+ episode time = 0.6645865s, overall time = 828.0006485581398s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 742: protocol = cheapbft , throughput = 14661.96req/s ,
+ episode time = 0.68203723s, overall time = 828.6826857924461s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:47:47.570  Sending benchmark results to server.
+21:47:47.570  -- Client 4
+current-episode 	value: 743
+current-protocol	value: cheapbft
+last-executed-sequence	num: 743602
+request-execute 	avg: 32.89ms, max: 68.02ms, count: 44250
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14750.00req/s
+
+
+[EPISODE REPORT] episode 743: protocol = cheapbft , throughput = 13545.97req/s ,
+ episode time = 0.73822683s, overall time = 829.4209126234055s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 744: protocol = cheapbft , throughput = 11140.79req/s ,
+ episode time = 0.8976024s, overall time = 830.3185150027275s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 745: protocol = cheapbft , throughput = 12928.30req/s ,
+ episode time = 0.7734966s, overall time = 831.0920116305351s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 746: protocol = cheapbft , throughput = 12900.69req/s ,
+ episode time = 0.7751525s, overall time = 831.8671641349792s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:47:50.575  Sending benchmark results to server.
+21:47:50.575  -- Client 4
+current-episode 	value: 747
+current-protocol	value: cheapbft
+last-executed-sequence	num: 747264
+request-execute 	avg: 38.00ms, max: 126.25ms, count: 38500
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	12833.33req/s
+
+
+[EPISODE REPORT] episode 747: protocol = cheapbft , throughput = 13526.37req/s ,
+ episode time = 0.7392965s, overall time = 832.6064606308937s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 748: protocol = cheapbft , throughput = 13269.29req/s ,
+ episode time = 0.7536201s, overall time = 833.3600807189941s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 749: protocol = cheapbft , throughput = 14635.22req/s ,
+ episode time = 0.683283s, overall time = 834.0433636903763s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 750: protocol = cheapbft , throughput = 13749.76req/s ,
+ episode time = 0.72728544s, overall time = 834.7706491351128s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:47:53.580  Sending benchmark results to server.
+21:47:53.581  -- Client 4
+current-episode 	value: 751
+current-protocol	value: cheapbft
+last-executed-sequence	num: 751453
+request-execute 	avg: 35.82ms, max: 77.98ms, count: 40740
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	13580.00req/s
+
+
+[EPISODE REPORT] episode 751: protocol = cheapbft , throughput = 13557.42req/s ,
+ episode time = 0.73760355s, overall time = 835.5082526803017s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 752: protocol = cheapbft , throughput = 12959.29req/s ,
+ episode time = 0.7716469s, overall time = 836.279899597168s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 753: protocol = cheapbft , throughput = 10917.83req/s ,
+ episode time = 0.9159332s, overall time = 837.1958327889442s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 754: protocol = cheapbft , throughput = 11765.29req/s ,
+ episode time = 0.8499578s, overall time = 838.0457906126976s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:47:56.586  Sending benchmark results to server.
+21:47:56.586  -- Client 4
+current-episode 	value: 755
+current-protocol	value: cheapbft
+last-executed-sequence	num: 755075
+request-execute 	avg: 38.51ms, max: 82.50ms, count: 37890
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	12630.00req/s
+
+
+[EPISODE REPORT] episode 755: protocol = cheapbft , throughput = 12469.96req/s ,
+ episode time = 0.80192715s, overall time = 838.8477177619934s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 756: protocol = cheapbft , throughput = 14325.36req/s ,
+ episode time = 0.69806254s, overall time = 839.545780301094s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 757: protocol = cheapbft , throughput = 12831.50req/s ,
+ episode time = 0.7793319s, overall time = 840.3251122236252s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:47:59.589  Sending benchmark results to server.
+21:47:59.590  -- Client 4
+current-episode 	value: 758
+current-protocol	value: cheapbft
+last-executed-sequence	num: 758995
+request-execute 	avg: 37.96ms, max: 82.28ms, count: 38240
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	12746.67req/s
+
+
+[EPISODE REPORT] episode 758: protocol = cheapbft , throughput = 12819.09req/s ,
+ episode time = 0.78008664s, overall time = 841.1051988601685s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 759: protocol = cheapbft , throughput = 13409.86req/s ,
+ episode time = 0.74571985s, overall time = 841.8509187102318s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 760: protocol = cheapbft , throughput = 14790.28req/s ,
+ episode time = 0.6761198s, overall time = 842.5270385146141s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 761: protocol = cheapbft , throughput = 14550.78req/s ,
+ episode time = 0.68724847s, overall time = 843.2142869830132s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 762: protocol = cheapbft , throughput = 14720.54req/s ,
+ episode time = 0.67932314s, overall time = 843.8936101198196s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:48:02.595  Sending benchmark results to server.
+21:48:02.595  -- Client 4
+current-episode 	value: 763
+current-protocol	value: cheapbft
+last-executed-sequence	num: 763330
+request-execute 	avg: 35.31ms, max: 71.89ms, count: 41710
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	13903.33req/s
+
+
+[EPISODE REPORT] episode 763: protocol = cheapbft , throughput = 15178.29req/s ,
+ episode time = 0.65883577s, overall time = 844.5524458885193s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 764: protocol = cheapbft , throughput = 14811.62req/s ,
+ episode time = 0.6751456s, overall time = 845.2275915145874s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 765: protocol = cheapbft , throughput = 14679.47req/s ,
+ episode time = 0.68122333s, overall time = 845.9088148474693s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 766: protocol = cheapbft , throughput = 14997.74req/s ,
+ episode time = 0.66676694s, overall time = 846.5755817890167s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:48:05.599  Sending benchmark results to server.
+21:48:05.599  -- Client 4
+current-episode 	value: 767
+current-protocol	value: cheapbft
+last-executed-sequence	num: 767737
+request-execute 	avg: 32.88ms, max: 89.30ms, count: 43730
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14576.67req/s
+
+
+[EPISODE REPORT] episode 767: protocol = cheapbft , throughput = 14621.23req/s ,
+ episode time = 0.6839368s, overall time = 847.2595185637474s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 768: protocol = cheapbft , throughput = 14831.76req/s ,
+ episode time = 0.6742287s, overall time = 847.9337472915649s
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 769: protocol = zyzzyva , throughput = 17974.53req/s ,
+episode time = 0.55634266s, overall time = 848.4900899529457s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 770: protocol = cheapbft , throughput = 15892.77req/s ,
+ episode time = 0.62921685s, overall time = 849.1193068027496s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 771: protocol = cheapbft , throughput = 15125.77req/s ,
+ episode time = 0.6611235s, overall time = 849.780430316925s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:48:08.606  Sending benchmark results to server.
+21:48:08.607  -- Client 4
+current-episode 	value: 772
+current-protocol	value: cheapbft
+last-executed-sequence	num: 772544
+request-execute 	avg: 31.05ms, max: 59.58ms, count: 47270
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	15756.67req/s
+
+
+[EPISODE REPORT] episode 772: protocol = cheapbft , throughput = 15512.95req/s ,
+ episode time = 0.6446229s, overall time = 850.4250532388687s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 773: protocol = cheapbft , throughput = 15586.81req/s ,
+ episode time = 0.64156795s, overall time = 851.0666211843491s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 774: protocol = cheapbft , throughput = 14315.34req/s ,
+ episode time = 0.69855124s, overall time = 851.7651724219322s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 775: protocol = cheapbft , throughput = 14886.52req/s ,
+ episode time = 0.67174846s, overall time = 852.4369208812714s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 776: protocol = cheapbft , throughput = 15957.06req/s ,
+ episode time = 0.626682s, overall time = 853.0636028647423s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:48:11.605  Sending benchmark results to server.
+21:48:11.606  -- Client 4
+current-episode 	value: 777
+current-protocol	value: cheapbft
+last-executed-sequence	num: 777076
+request-execute 	avg: 32.06ms, max: 51.64ms, count: 45390
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	15130.00req/s
+
+
+[EPISODE REPORT] episode 777: protocol = cheapbft , throughput = 15134.62req/s ,
+ episode time = 0.6607369s, overall time = 853.7243397831917s
+{4} nextProtocol = sbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 778: protocol = sbft , throughput = 14163.00req/s , epi
+sode time = 0.70606524s, overall time = 854.4304050207138s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 779: protocol = cheapbft , throughput = 15183.21req/s ,
+ episode time = 0.65862215s, overall time = 855.0890271663666s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 780: protocol = cheapbft , throughput = 15127.21req/s ,
+ episode time = 0.6610602s, overall time = 855.7500873804092s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:48:14.609  Sending benchmark results to server.
+21:48:14.609  -- Client 4
+current-episode 	value: 781
+current-protocol	value: cheapbft
+last-executed-sequence	num: 781555
+request-execute 	avg: 32.27ms, max: 52.66ms, count: 45110
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	15036.67req/s
+
+
+[EPISODE REPORT] episode 781: protocol = cheapbft , throughput = 15059.66req/s ,
+ episode time = 0.6640257s, overall time = 856.4141131043434s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 782: protocol = cheapbft , throughput = 15283.12req/s ,
+ episode time = 0.6543165s, overall time = 857.0684295892715s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 783: protocol = cheapbft , throughput = 14989.33req/s ,
+ episode time = 0.6671413s, overall time = 857.7355709075928s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 784: protocol = cheapbft , throughput = 14603.00req/s ,
+ episode time = 0.6847908s, overall time = 858.4203616976738s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 785: protocol = cheapbft , throughput = 15043.07req/s ,
+ episode time = 0.66475815s, overall time = 859.085119843483s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:48:17.613  Sending benchmark results to server.
+21:48:17.614  -- Client 4
+current-episode 	value: 786
+current-protocol	value: cheapbft
+last-executed-sequence	num: 786056
+request-execute 	avg: 31.99ms, max: 57.03ms, count: 45290
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	15096.67req/s
+
+
+[EPISODE REPORT] episode 786: protocol = cheapbft , throughput = 15622.00req/s ,
+ episode time = 0.64012295s, overall time = 859.72524279356s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 787: protocol = cheapbft , throughput = 15236.70req/s ,
+ episode time = 0.65631026s, overall time = 860.3815530538559s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 788: protocol = cheapbft , throughput = 14619.28req/s ,
+ episode time = 0.6840284s, overall time = 861.0655814409256s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 789: protocol = cheapbft , throughput = 14685.21req/s ,
+ episode time = 0.6809571s, overall time = 861.7465385198593s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:48:20.618  Sending benchmark results to server.
+21:48:20.619  -- Client 4
+current-episode 	value: 790
+current-protocol	value: cheapbft
+last-executed-sequence	num: 790468
+request-execute 	avg: 32.60ms, max: 49.50ms, count: 44950
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14983.33req/s
+
+
+[EPISODE REPORT] episode 790: protocol = cheapbft , throughput = 14301.53req/s ,
+ episode time = 0.69922596s, overall time = 862.4457644820213s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 791: protocol = cheapbft , throughput = 14558.62req/s ,
+ episode time = 0.6868781s, overall time = 863.1326425671577s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 792: protocol = cheapbft , throughput = 14617.89req/s ,
+ episode time = 0.68409324s, overall time = 863.816735804081s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 793: protocol = cheapbft , throughput = 13963.36req/s ,
+ episode time = 0.7161598s, overall time = 864.5328956246376s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:48:23.621  Sending benchmark results to server.
+21:48:23.621  -- Client 4
+current-episode 	value: 794
+current-protocol	value: cheapbft
+last-executed-sequence	num: 794827
+request-execute 	avg: 33.56ms, max: 63.13ms, count: 43170
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14390.00req/s
+
+
+[EPISODE REPORT] episode 794: protocol = cheapbft , throughput = 14238.31req/s ,
+ episode time = 0.70233047s, overall time = 865.2352260947227s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 795: protocol = cheapbft , throughput = 14247.99req/s ,
+ episode time = 0.70185363s, overall time = 865.9370797276497s
+{4} nextProtocol = sbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 796: protocol = sbft , throughput = 14253.20req/s , epi
+sode time = 0.70159674s, overall time = 866.6386764645576s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 797: protocol = cheapbft , throughput = 14801.49req/s ,
+ episode time = 0.6756076s, overall time = 867.3142840862274s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 798: protocol = cheapbft , throughput = 13309.65req/s ,
+ episode time = 0.7513347s, overall time = 868.0656188130379s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:48:26.626  Sending benchmark results to server.
+21:48:26.627  -- Client 4
+current-episode 	value: 799
+current-protocol	value: cheapbft
+last-executed-sequence	num: 799114
+request-execute 	avg: 34.37ms, max: 54.62ms, count: 42700
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14233.33req/s
+
+
+[EPISODE REPORT] episode 799: protocol = cheapbft , throughput = 14741.03req/s ,
+ episode time = 0.6783785s, overall time = 868.743997335434s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 800: protocol = cheapbft , throughput = 12497.45req/s ,
+ episode time = 0.8001635s, overall time = 869.5441608428955s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 801: protocol = cheapbft , throughput = 13777.31req/s ,
+ episode time = 0.725831s, overall time = 870.2699918150902s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 802: protocol = cheapbft , throughput = 14860.61req/s ,
+ episode time = 0.67292005s, overall time = 870.942911863327s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:48:29.631  Sending benchmark results to server.
+21:48:29.631  -- Client 4
+current-episode 	value: 803
+current-protocol	value: cheapbft
+last-executed-sequence	num: 803235
+request-execute 	avg: 35.66ms, max: 123.36ms, count: 41080
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	13693.33req/s
+
+
+[EPISODE REPORT] episode 803: protocol = cheapbft , throughput = 14575.34req/s ,
+ episode time = 0.6860901s, overall time = 871.6290019750595s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 804: protocol = cheapbft , throughput = 15565.90req/s ,
+ episode time = 0.64243s, overall time = 872.2714319825172s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 805: protocol = cheapbft , throughput = 14538.04req/s ,
+ episode time = 0.6878507s, overall time = 872.9592826962471s
+{4} nextProtocol = sbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 806: protocol = sbft , throughput = 14951.66req/s , epi
+sode time = 0.66882217s, overall time = 873.628104865551s
+{4} nextProtocol = sbft
+leader mode set to be stable for the next episode
+21:48:32.631  Sending benchmark results to server.
+21:48:32.632  -- Client 4
+current-episode 	value: 807
+current-protocol	value: sbft
+last-executed-sequence	num: 807638
+request-execute 	avg: 32.57ms, max: 58.92ms, count: 44730
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14910.00req/s
+
+
+[EPISODE REPORT] episode 807: protocol = sbft , throughput = 13327.05req/s , epi
+sode time = 0.75035334s, overall time = 874.3784582018852s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 808: protocol = cheapbft , throughput = 14478.35req/s ,
+ episode time = 0.69068664s, overall time = 875.0691448450089s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 809: protocol = cheapbft , throughput = 15349.46req/s ,
+ episode time = 0.6514889s, overall time = 875.7206337451935s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 810: protocol = cheapbft , throughput = 14405.82req/s ,
+ episode time = 0.69416386s, overall time = 876.414797604084s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:48:35.635  Sending benchmark results to server.
+21:48:35.636  -- Client 4
+current-episode 	value: 811
+current-protocol	value: cheapbft
+last-executed-sequence	num: 811956
+request-execute 	avg: 34.11ms, max: 62.13ms, count: 42890
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14296.67req/s
+
+
+[EPISODE REPORT] episode 811: protocol = cheapbft , throughput = 13327.54req/s ,
+ episode time = 0.7503261s, overall time = 877.1651237010956s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 812: protocol = cheapbft , throughput = 14088.44req/s ,
+ episode time = 0.7098016s, overall time = 877.8749253153801s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 813: protocol = cheapbft , throughput = 13666.06req/s ,
+ episode time = 0.73173976s, overall time = 878.6066650748253s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 814: protocol = cheapbft , throughput = 13297.85req/s ,
+ episode time = 0.7520014s, overall time = 879.3586664795876s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:48:38.641  Sending benchmark results to server.
+21:48:38.641  -- Client 4
+current-episode 	value: 815
+current-protocol	value: cheapbft
+last-executed-sequence	num: 815897
+request-execute 	avg: 35.49ms, max: 87.88ms, count: 41310
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	13770.00req/s
+
+
+[EPISODE REPORT] episode 815: protocol = cheapbft , throughput = 11203.26req/s ,
+ episode time = 0.89259756s, overall time = 880.2512640357018s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 816: protocol = cheapbft , throughput = 11552.35req/s ,
+ episode time = 0.8656245s, overall time = 881.1168885231018s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 817: protocol = cheapbft , throughput = 11135.20req/s ,
+ episode time = 0.8980527s, overall time = 882.0149412155151s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 818: protocol = cheapbft , throughput = 11128.19req/s ,
+ episode time = 0.89861876s, overall time = 882.9135599732399s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:48:41.641  Sending benchmark results to server.
+21:48:41.642  -- Client 4
+current-episode 	value: 819
+current-protocol	value: cheapbft
+last-executed-sequence	num: 819325
+request-execute 	avg: 41.75ms, max: 87.81ms, count: 34820
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	11606.67req/s
+
+
+[EPISODE REPORT] episode 819: protocol = cheapbft , throughput = 12134.49req/s ,
+ episode time = 0.8240973s, overall time = 883.7376572489738s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 820: protocol = cheapbft , throughput = 13677.79req/s ,
+ episode time = 0.7311123s, overall time = 884.4687695503235s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 821: protocol = cheapbft , throughput = 13770.70req/s ,
+ episode time = 0.7261794s, overall time = 885.1949489712715s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 822: protocol = cheapbft , throughput = 13623.02req/s ,
+ episode time = 0.7340514s, overall time = 885.929000377655s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:48:44.646  Sending benchmark results to server.
+21:48:44.647  -- Client 4
+current-episode 	value: 823
+current-protocol	value: cheapbft
+last-executed-sequence	num: 823331
+request-execute 	avg: 39.11ms, max: 85.92ms, count: 37610
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	12536.67req/s
+
+
+[EPISODE REPORT] episode 823: protocol = cheapbft , throughput = 15600.31req/s ,
+ episode time = 0.64101285s, overall time = 886.5700132250786s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 824: protocol = cheapbft , throughput = 13828.16req/s ,
+ episode time = 0.7231619s, overall time = 887.2931751012802s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 825: protocol = cheapbft , throughput = 13735.81req/s ,
+ episode time = 0.7280242s, overall time = 888.021199285984s
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 826: protocol = zyzzyva , throughput = 17017.36req/s ,
+episode time = 0.5876353s, overall time = 888.6088345646858s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:48:47.647  Sending benchmark results to server.
+21:48:47.647  -- Client 4
+current-episode 	value: 827
+current-protocol	value: cheapbft
+last-executed-sequence	num: 827756
+request-execute 	avg: 34.33ms, max: 68.74ms, count: 42370
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14123.33req/s
+
+
+[EPISODE REPORT] episode 827: protocol = cheapbft , throughput = 14182.47req/s ,
+ episode time = 0.70509595s, overall time = 889.3139305114746s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 828: protocol = cheapbft , throughput = 12410.57req/s ,
+ episode time = 0.80576473s, overall time = 890.1196952462196s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 829: protocol = cheapbft , throughput = 13081.71req/s ,
+ episode time = 0.76442623s, overall time = 890.8841214776039s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 830: protocol = cheapbft , throughput = 11343.05req/s ,
+ episode time = 0.88159674s, overall time = 891.7657182216644s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:48:50.653  Sending benchmark results to server.
+21:48:50.654  -- Client 4
+current-episode 	value: 831
+current-protocol	value: cheapbft
+last-executed-sequence	num: 831421
+request-execute 	avg: 34.90ms, max: 93.57ms, count: 41630
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	13876.67req/s
+
+
+[EPISODE REPORT] episode 831: protocol = cheapbft , throughput = 10970.36req/s ,
+ episode time = 0.91154724s, overall time = 892.6772654652596s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 832: protocol = cheapbft , throughput = 14605.89req/s ,
+ episode time = 0.68465513s, overall time = 893.3619205951691s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 833: protocol = cheapbft , throughput = 12608.91req/s ,
+ episode time = 0.7930897s, overall time = 894.1550102829933s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 834: protocol = cheapbft , throughput = 13983.81req/s ,
+ episode time = 0.7151129s, overall time = 894.8701232075691s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:48:53.653  Sending benchmark results to server.
+21:48:53.654  -- Client 4
+current-episode 	value: 835
+current-protocol	value: cheapbft
+last-executed-sequence	num: 835215
+request-execute 	avg: 40.17ms, max: 90.77ms, count: 36540
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	12180.00req/s
+
+
+[EPISODE REPORT] episode 835: protocol = cheapbft , throughput = 10668.38req/s ,
+ episode time = 0.9373498s, overall time = 895.8074730038643s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 836: protocol = cheapbft , throughput = 9702.72req/s ,
+episode time = 1.0306385s, overall time = 896.8381114602089s
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+21:48:56.757  Sending benchmark results to server.
+21:48:56.762  -- Client 4
+current-episode 	value: 837
+current-protocol	value: cheapbft
+last-executed-sequence	num: 837025
+request-execute 	avg: 43.61ms, max: 142.35ms, count: 31470
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	10490.00req/s
+
+
+^C%
+jaywang@Mac code %

@@ -1,0 +1,1928 @@
+sending report for episode 701, reportSequence=701500
+notify learning agent for episode 701, exchangeSequence=701600
+epoch: 701, received next protocol: cheapbft
+[EPISODE REPORT] episode 701: protocol = cheapbft , throughput = 12953.90req/s ,
+ episode time = 0.7719682s, overall time = 800.4372082352638s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  701
+{0} processCheckpoints, checkpointNum:  701
+{0} Update last stable checkpoint to  701
+{0} processCheckpoints, checkpointNum:  701
+sending report for episode 702, reportSequence=702500
+notify learning agent for episode 702, exchangeSequence=702600
+epoch: 702, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  702
+{0} processCheckpoints, checkpointNum:  702
+{0} Update last stable checkpoint to  702
+[EPISODE REPORT] episode 702: protocol = cheapbft , throughput = 15015.04req/s ,
+ episode time = 0.6659989s, overall time = 801.1032071113586s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  702
+sending report for episode 703, reportSequence=703500
+notify learning agent for episode 703, exchangeSequence=703600
+epoch: 703, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  703
+[EPISODE REPORT] episode 703: protocol = cheapbft , throughput = 14148.34req/s ,
+ episode time = 0.7067966s, overall time = 801.8100036978722s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  703
+{0} Update last stable checkpoint to  703
+{0} processCheckpoints, checkpointNum:  703
+21:47:20.537  Sending benchmark results to server.
+21:47:20.539  -- Node 0
+block-execute   	avg: 908.15us, max: 44.03ms, count: 4269
+current-episode 	value: 704
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 704362
+message-process 	avg: 27.98ms, max: 89.76ms, count: 51231
+proposal (since-start)	count: 704844
+request-queue   	avg: 33.82ms, max: 89.84ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 704, reportSequence=704500
+notify learning agent for episode 704, exchangeSequence=704600
+epoch: 704, received next protocol: cheapbft
+[EPISODE REPORT] episode 704: protocol = cheapbft , throughput = 15643.68req/s ,
+ episode time = 0.6392357s, overall time = 802.4492393732071s
+{0} nextProtocol = cheapbft
+{0} processCheckpoints, checkpointNum:  704
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  704
+{0} Update last stable checkpoint to  704
+{0} processCheckpoints, checkpointNum:  704
+sending report for episode 705, reportSequence=705500
+notify learning agent for episode 705, exchangeSequence=705600
+epoch: 705, received next protocol: cheapbft
+[EPISODE REPORT] episode 705: protocol = cheapbft , throughput = 14654.22req/s ,
+ episode time = 0.68239707s, overall time = 803.1316364407539s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  705
+{0} processCheckpoints, checkpointNum:  705
+{0} Update last stable checkpoint to  705
+{0} processCheckpoints, checkpointNum:  705
+sending report for episode 706, reportSequence=706500
+notify learning agent for episode 706, exchangeSequence=706600
+epoch: 706, received next protocol: cheapbft
+[EPISODE REPORT] episode 706: protocol = cheapbft , throughput = 15034.88req/s ,
+ episode time = 0.6651202s, overall time = 803.7967566251755s
+{0} processCheckpoints, checkpointNum:  706
+{0} processCheckpoints, checkpointNum:  706
+{0} nextProtocol = cheapbft
+{0} Update last stable checkpoint to  706
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  706
+sending report for episode 707, reportSequence=707500
+notify learning agent for episode 707, exchangeSequence=707600
+epoch: 707, received next protocol: sbft
+{0} processCheckpoints, checkpointNum:  707
+{0} processCheckpoints, checkpointNum:  707
+{0} Update last stable checkpoint to  707
+[EPISODE REPORT] episode 707: protocol = cheapbft , throughput = 13722.07req/s ,
+ episode time = 0.7287532s, overall time = 804.5255098342896s
+{0} nextProtocol = sbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  707
+sending report for episode 708, reportSequence=708500
+notify learning agent for episode 708, exchangeSequence=708600
+epoch: 708, received next protocol: cheapbft
+21:47:23.538  Sending benchmark results to server.
+21:47:23.540  -- Node 0
+block-execute   	avg: 623.93us, max: 7.91ms, count: 4440
+current-episode 	value: 708
+current-protocol	value: sbft
+in-dark			value: false
+last-executed-sequence	num: 708759
+message-process 	avg: 26.57ms, max: 53.57ms, count: 53297
+proposal (since-start)	count: 709241
+request-queue   	avg: 32.19ms, max: 53.82ms
+slow-path       	ratio: 0.00
+
+
+[EPISODE REPORT] episode 708: protocol = sbft , throughput = 14394.37req/s , epi
+sode time = 0.6947159s, overall time = 805.2202257514s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  708
+{0} processCheckpoints, checkpointNum:  708
+{0} Update last stable checkpoint to  708
+{0} processCheckpoints, checkpointNum:  708
+sending report for episode 709, reportSequence=709500
+notify learning agent for episode 709, exchangeSequence=709600
+epoch: 709, received next protocol: cheapbft
+[EPISODE REPORT] episode 709: protocol = cheapbft , throughput = 14984.18req/s ,
+ episode time = 0.66737056s, overall time = 805.887596309185s
+{0} nextProtocol = cheapbft
+{0} processCheckpoints, checkpointNum:  709
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  709
+{0} Update last stable checkpoint to  709
+{0} processCheckpoints, checkpointNum:  709
+sending report for episode 710, reportSequence=710500
+notify learning agent for episode 710, exchangeSequence=710600
+epoch: 710, received next protocol: cheapbft
+[EPISODE REPORT] episode 710: protocol = cheapbft , throughput = 15110.68req/s ,
+ episode time = 0.66178364s, overall time = 806.5493799448013s
+{0} processCheckpoints, checkpointNum:  710
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  710
+{0} Update last stable checkpoint to  710
+{0} processCheckpoints, checkpointNum:  710
+sending report for episode 711, reportSequence=711500
+notify learning agent for episode 711, exchangeSequence=711600
+epoch: 711, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  711
+[EPISODE REPORT] episode 711: protocol = cheapbft , throughput = 13876.69req/s ,
+ episode time = 0.72063273s, overall time = 807.2700126767159s
+{0} processCheckpoints, checkpointNum:  711
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} Update last stable checkpoint to  711
+{0} processCheckpoints, checkpointNum:  711
+sending report for episode 712, reportSequence=712500
+notify learning agent for episode 712, exchangeSequence=712600
+epoch: 712, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  712
+{0} processCheckpoints, checkpointNum:  712
+{0} Update last stable checkpoint to  712
+[EPISODE REPORT] episode 712: protocol = cheapbft , throughput = 14734.32req/s ,
+ episode time = 0.67868763s, overall time = 807.9487003087997s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  712
+21:47:26.545  Sending benchmark results to server.
+21:47:26.545  -- Node 0
+block-execute   	avg: 657.96us, max: 18.00ms, count: 4307
+current-episode 	value: 713
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 713147
+message-process 	avg: 26.77ms, max: 72.28ms, count: 52690
+proposal (since-start)	count: 713630
+request-queue   	avg: 33.05ms, max: 72.42ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 713, reportSequence=713500
+notify learning agent for episode 713, exchangeSequence=713600
+epoch: 713, received next protocol: cheapbft
+[EPISODE REPORT] episode 713: protocol = cheapbft , throughput = 14728.93req/s ,
+ episode time = 0.6789358s, overall time = 808.6276361346245s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  713
+{0} processCheckpoints, checkpointNum:  713
+{0} Update last stable checkpoint to  713
+{0} processCheckpoints, checkpointNum:  713
+sending report for episode 714, reportSequence=714500
+notify learning agent for episode 714, exchangeSequence=714600
+epoch: 714, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  714
+{0} processCheckpoints, checkpointNum:  714
+{0} Update last stable checkpoint to  714
+[EPISODE REPORT] episode 714: protocol = cheapbft , throughput = 14880.56req/s ,
+ episode time = 0.67201793s, overall time = 809.2996540665627s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  714
+sending report for episode 715, reportSequence=715500
+notify learning agent for episode 715, exchangeSequence=715600
+epoch: 715, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  715
+{0} processCheckpoints, checkpointNum:  715
+{0} Update last stable checkpoint to  715
+[EPISODE REPORT] episode 715: protocol = cheapbft , throughput = 14313.67req/s ,
+ episode time = 0.6986331s, overall time = 809.9982871413231s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  715
+sending report for episode 716, reportSequence=716500
+notify learning agent for episode 716, exchangeSequence=716600
+epoch: 716, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  716
+[EPISODE REPORT] episode 716: protocol = cheapbft , throughput = 15598.66req/s ,
+ episode time = 0.64108086s, overall time = 810.6393679976463s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  716
+{0} Update last stable checkpoint to  716
+{0} processCheckpoints, checkpointNum:  716
+sending report for episode 717, reportSequence=717500
+21:47:29.549  Sending benchmark results to server.
+21:47:29.551  -- Node 0
+block-execute   	avg: 587.77us, max: 24.78ms, count: 4402
+current-episode 	value: 717
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 717589
+message-process 	avg: 26.97ms, max: 69.40ms, count: 52808
+proposal (since-start)	count: 718071
+request-queue   	avg: 32.69ms, max: 69.57ms
+slow-path       	ratio: 0.00
+
+
+notify learning agent for episode 717, exchangeSequence=717600
+epoch: 717, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  717
+[EPISODE REPORT] episode 717: protocol = cheapbft , throughput = 15110.47req/s ,
+ episode time = 0.66179264s, overall time = 811.301160633564s
+{0} nextProtocol = cheapbft
+{0} processCheckpoints, checkpointNum:  717
+{0} Update last stable checkpoint to  717
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  717
+sending report for episode 718, reportSequence=718500
+notify learning agent for episode 718, exchangeSequence=718600
+epoch: 718, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  718
+{0} processCheckpoints, checkpointNum:  718
+{0} Update last stable checkpoint to  718
+[EPISODE REPORT] episode 718: protocol = cheapbft , throughput = 14644.44req/s ,
+ episode time = 0.6828529s, overall time = 811.9840135574341s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  718
+sending report for episode 719, reportSequence=719500
+notify learning agent for episode 719, exchangeSequence=719600
+epoch: 719, received next protocol: cheapbft
+[EPISODE REPORT] episode 719: protocol = cheapbft , throughput = 14882.79req/s ,
+ episode time = 0.67191684s, overall time = 812.6559303998947s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  719
+{0} processCheckpoints, checkpointNum:  719
+{0} Update last stable checkpoint to  719
+{0} processCheckpoints, checkpointNum:  719
+sending report for episode 720, reportSequence=720500
+notify learning agent for episode 720, exchangeSequence=720600
+epoch: 720, received next protocol: cheapbft
+[EPISODE REPORT] episode 720: protocol = cheapbft , throughput = 15451.73req/s ,
+ episode time = 0.64717656s, overall time = 813.3031069636345s
+{0} processCheckpoints, checkpointNum:  720
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  720
+{0} Update last stable checkpoint to  720
+{0} processCheckpoints, checkpointNum:  720
+sending report for episode 721, reportSequence=721500
+notify learning agent for episode 721, exchangeSequence=721600
+epoch: 721, received next protocol: cheapbft
+[EPISODE REPORT] episode 721: protocol = cheapbft , throughput = 14926.97req/s ,
+ episode time = 0.6699285s, overall time = 813.9730354547501s
+{0} nextProtocol = cheapbft
+{0} processCheckpoints, checkpointNum:  721
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  721
+{0} Update last stable checkpoint to  721
+{0} processCheckpoints, checkpointNum:  721
+21:47:32.552  Sending benchmark results to server.
+21:47:32.552  -- Node 0
+block-execute   	avg: 690.82us, max: 21.23ms, count: 4520
+current-episode 	value: 722
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 722145
+message-process 	avg: 26.30ms, max: 58.01ms, count: 54242
+proposal (since-start)	count: 722626
+request-queue   	avg: 31.83ms, max: 58.82ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 722, reportSequence=722500
+notify learning agent for episode 722, exchangeSequence=722600
+epoch: 722, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  722
+{0} processCheckpoints, checkpointNum:  722
+{0} Update last stable checkpoint to  722
+[EPISODE REPORT] episode 722: protocol = cheapbft , throughput = 14734.19req/s ,
+ episode time = 0.6786937s, overall time = 814.6517291665077s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  722
+sending report for episode 723, reportSequence=723500
+notify learning agent for episode 723, exchangeSequence=723600
+epoch: 723, received next protocol: cheapbft
+[EPISODE REPORT] episode 723: protocol = cheapbft , throughput = 14834.63req/s ,
+ episode time = 0.6740983s, overall time = 815.3258274793625s
+{0} processCheckpoints, checkpointNum:  723
+{0} processCheckpoints, checkpointNum:  723
+{0} Update last stable checkpoint to  723
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  723
+sending report for episode 724, reportSequence=724500
+notify learning agent for episode 724, exchangeSequence=724600
+epoch: 724, received next protocol: sbft
+{0} processCheckpoints, checkpointNum:  724
+[EPISODE REPORT] episode 724: protocol = cheapbft , throughput = 14521.30req/s ,
+ episode time = 0.6886436s, overall time = 816.0144710540771s
+{0} nextProtocol = sbft
+{0} processCheckpoints, checkpointNum:  724
+leader mode set to be stable for the next episode
+{0} Update last stable checkpoint to  724
+{0} processCheckpoints, checkpointNum:  724
+sending report for episode 725, reportSequence=725500
+notify learning agent for episode 725, exchangeSequence=725600
+epoch: 725, received next protocol: cheapbft
+[EPISODE REPORT] episode 725: protocol = sbft , throughput = 13136.35req/s , epi
+sode time = 0.7612467s, overall time = 816.7757177352905s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  725
+{0} processCheckpoints, checkpointNum:  725
+{0} Update last stable checkpoint to  725
+{0} processCheckpoints, checkpointNum:  725
+21:47:35.557  Sending benchmark results to server.
+21:47:35.559  -- Node 0
+block-execute   	avg: 710.74us, max: 15.30ms, count: 4455
+current-episode 	value: 726
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 726282
+message-process 	avg: 26.57ms, max: 66.67ms, count: 53522
+proposal (since-start)	count: 726766
+request-queue   	avg: 32.20ms, max: 66.80ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 726, reportSequence=726500
+notify learning agent for episode 726, exchangeSequence=726600
+epoch: 726, received next protocol: cheapbft
+[EPISODE REPORT] episode 726: protocol = cheapbft , throughput = 10069.19req/s ,
+ episode time = 0.9931282s, overall time = 817.7688459157944s
+{0} nextProtocol = cheapbft
+{0} processCheckpoints, checkpointNum:  726
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  726
+{0} Update last stable checkpoint to  726
+{0} processCheckpoints, checkpointNum:  726
+sending report for episode 727, reportSequence=727500
+notify learning agent for episode 727, exchangeSequence=727600
+epoch: 727, received next protocol: cheapbft
+[EPISODE REPORT] episode 727: protocol = cheapbft , throughput = 13514.96req/s ,
+ episode time = 0.7399209s, overall time = 818.5087668299675s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  727
+{0} processCheckpoints, checkpointNum:  727
+{0} Update last stable checkpoint to  727
+{0} processCheckpoints, checkpointNum:  727
+sending report for episode 728, reportSequence=728500
+notify learning agent for episode 728, exchangeSequence=728600
+epoch: 728, received next protocol: cheapbft
+[EPISODE REPORT] episode 728: protocol = cheapbft , throughput = 15724.78req/s ,
+ episode time = 0.6359388s, overall time = 819.1447056531906s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  728
+{0} processCheckpoints, checkpointNum:  728
+{0} Update last stable checkpoint to  728
+{0} processCheckpoints, checkpointNum:  728
+sending report for episode 729, reportSequence=729500
+notify learning agent for episode 729, exchangeSequence=729600
+epoch: 729, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  729
+{0} processCheckpoints, checkpointNum:  729
+{0} Update last stable checkpoint to  729
+[EPISODE REPORT] episode 729: protocol = cheapbft , throughput = 15265.00req/s ,
+ episode time = 0.6550932s, overall time = 819.7997988462448s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  729
+21:47:38.560  Sending benchmark results to server.
+21:47:38.561  -- Node 0
+block-execute   	avg: 891.98us, max: 27.49ms, count: 3842
+current-episode 	value: 730
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 730331
+message-process 	avg: 30.20ms, max: 96.88ms, count: 47043
+proposal (since-start)	count: 730812
+request-queue   	avg: 37.28ms, max: 96.92ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 730, reportSequence=730500
+notify learning agent for episode 730, exchangeSequence=730600
+epoch: 730, received next protocol: sbft
+{0} processCheckpoints, checkpointNum:  730
+[EPISODE REPORT] episode 730: protocol = cheapbft , throughput = 14481.87req/s ,
+ episode time = 0.69051874s, overall time = 820.4903175830841s
+{0} processCheckpoints, checkpointNum:  730
+{0} Update last stable checkpoint to  730
+{0} nextProtocol = sbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  730
+sending report for episode 731, reportSequence=731500
+notify learning agent for episode 731, exchangeSequence=731600
+epoch: 731, received next protocol: cheapbft
+[EPISODE REPORT] episode 731: protocol = sbft , throughput = 14027.62req/s , epi
+sode time = 0.71287924s, overall time = 821.203196823597s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  731
+{0} processCheckpoints, checkpointNum:  731
+{0} Update last stable checkpoint to  731
+{0} processCheckpoints, checkpointNum:  731
+sending report for episode 732, reportSequence=732500
+notify learning agent for episode 732, exchangeSequence=732600
+epoch: 732, received next protocol: cheapbft
+[EPISODE REPORT] episode 732: protocol = cheapbft , throughput = 14680.65req/s ,
+ episode time = 0.6811688s, overall time = 821.8843656182289s
+{0} processCheckpoints, checkpointNum:  732
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  732
+{0} Update last stable checkpoint to  732
+{0} processCheckpoints, checkpointNum:  732
+sending report for episode 733, reportSequence=733500
+notify learning agent for episode 733, exchangeSequence=733600
+epoch: 733, received next protocol: cheapbft
+[EPISODE REPORT] episode 733: protocol = cheapbft , throughput = 15307.23req/s ,
+ episode time = 0.65328604s, overall time = 822.5376516580582s
+{0} processCheckpoints, checkpointNum:  733
+{0} processCheckpoints, checkpointNum:  733
+{0} nextProtocol = cheapbft
+{0} Update last stable checkpoint to  733
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  733
+sending report for episode 734, reportSequence=734500
+notify learning agent for episode 734, exchangeSequence=734600
+epoch: 734, received next protocol: cheapbft
+21:47:41.565  Sending benchmark results to server.
+21:47:41.566  -- Node 0
+block-execute   	avg: 693.91us, max: 9.03ms, count: 4377
+current-episode 	value: 734
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 734773
+message-process 	avg: 26.17ms, max: 57.36ms, count: 53537
+proposal (since-start)	count: 735255
+request-queue   	avg: 32.30ms, max: 63.03ms
+slow-path       	ratio: 0.00
+
+
+{0} processCheckpoints, checkpointNum:  734
+[EPISODE REPORT] episode 734: protocol = cheapbft , throughput = 15056.89req/s ,
+ episode time = 0.66414785s, overall time = 823.2017995119095s
+{0} processCheckpoints, checkpointNum:  734
+{0} nextProtocol = cheapbft
+{0} Update last stable checkpoint to  734
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  734
+sending report for episode 735, reportSequence=735500
+notify learning agent for episode 735, exchangeSequence=735600
+epoch: 735, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  735
+{0} processCheckpoints, checkpointNum:  735
+{0} Update last stable checkpoint to  735
+[EPISODE REPORT] episode 735: protocol = cheapbft , throughput = 13794.11req/s ,
+ episode time = 0.7249469s, overall time = 823.9267464280128s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  735
+sending report for episode 736, reportSequence=736500
+notify learning agent for episode 736, exchangeSequence=736600
+epoch: 736, received next protocol: cheapbft
+[EPISODE REPORT] episode 736: protocol = cheapbft , throughput = 14552.66req/s ,
+ episode time = 0.6871596s, overall time = 824.6139060258865s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  736
+{0} processCheckpoints, checkpointNum:  736
+{0} Update last stable checkpoint to  736
+{0} processCheckpoints, checkpointNum:  736
+sending report for episode 737, reportSequence=737500
+notify learning agent for episode 737, exchangeSequence=737600
+epoch: 737, received next protocol: cheapbft
+[EPISODE REPORT] episode 737: protocol = cheapbft , throughput = 15635.09req/s ,
+ episode time = 0.63958716s, overall time = 825.2534931898117s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  737
+{0} processCheckpoints, checkpointNum:  737
+{0} Update last stable checkpoint to  737
+{0} processCheckpoints, checkpointNum:  737
+sending report for episode 738, reportSequence=738500
+notify learning agent for episode 738, exchangeSequence=738600
+epoch: 738, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  738
+[EPISODE REPORT] episode 738: protocol = cheapbft , throughput = 14539.63req/s ,
+ episode time = 0.6877756s, overall time = 825.9412688016891s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  738
+{0} Update last stable checkpoint to  738
+{0} processCheckpoints, checkpointNum:  738
+21:47:44.567  Sending benchmark results to server.
+21:47:44.568  -- Node 0
+block-execute   	avg: 619.46us, max: 7.49ms, count: 4402
+current-episode 	value: 739
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 739190
+message-process 	avg: 26.99ms, max: 86.46ms, count: 52803
+proposal (since-start)	count: 739672
+request-queue   	avg: 32.69ms, max: 86.62ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 739, reportSequence=739500
+notify learning agent for episode 739, exchangeSequence=739600
+epoch: 739, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  739
+{0} processCheckpoints, checkpointNum:  739
+{0} Update last stable checkpoint to  739
+[EPISODE REPORT] episode 739: protocol = cheapbft , throughput = 14731.36req/s ,
+ episode time = 0.6788239s, overall time = 826.620092689991s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  739
+sending report for episode 740, reportSequence=740500
+notify learning agent for episode 740, exchangeSequence=740600
+epoch: 740, received next protocol: cheapbft
+[EPISODE REPORT] episode 740: protocol = cheapbft , throughput = 14204.49req/s ,
+ episode time = 0.7040026s, overall time = 827.3240953087807s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  740
+{0} processCheckpoints, checkpointNum:  740
+{0} Update last stable checkpoint to  740
+{0} processCheckpoints, checkpointNum:  740
+sending report for episode 741, reportSequence=741500
+notify learning agent for episode 741, exchangeSequence=741600
+epoch: 741, received next protocol: cheapbft
+[EPISODE REPORT] episode 741: protocol = cheapbft , throughput = 15043.62req/s ,
+ episode time = 0.6647337s, overall time = 827.9888290166855s
+{0} nextProtocol = cheapbft
+{0} processCheckpoints, checkpointNum:  741
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  741
+{0} Update last stable checkpoint to  741
+{0} processCheckpoints, checkpointNum:  741
+sending report for episode 742, reportSequence=742500
+notify learning agent for episode 742, exchangeSequence=742600
+epoch: 742, received next protocol: cheapbft
+[EPISODE REPORT] episode 742: protocol = cheapbft , throughput = 14661.08req/s ,
+ episode time = 0.6820778s, overall time = 828.6709068417549s
+{0} nextProtocol = cheapbft
+{0} processCheckpoints, checkpointNum:  742
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  742
+{0} Update last stable checkpoint to  742
+{0} processCheckpoints, checkpointNum:  742
+sending report for episode 743, reportSequence=743500
+notify learning agent for episode 743, exchangeSequence=743600
+21:47:47.569  Sending benchmark results to server.
+21:47:47.569  -- Node 0
+block-execute   	avg: 707.56us, max: 21.31ms, count: 4424
+current-episode 	value: 743
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 743602
+message-process 	avg: 26.71ms, max: 67.17ms, count: 53095
+proposal (since-start)	count: 744083
+request-queue   	avg: 32.34ms, max: 67.37ms
+slow-path       	ratio: 0.00
+
+
+epoch: 743, received next protocol: cheapbft
+[EPISODE REPORT] episode 743: protocol = cheapbft , throughput = 13549.46req/s ,
+ episode time = 0.73803675s, overall time = 829.408943593502s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  743
+{0} processCheckpoints, checkpointNum:  743
+{0} Update last stable checkpoint to  743
+{0} processCheckpoints, checkpointNum:  743
+sending report for episode 744, reportSequence=744500
+notify learning agent for episode 744, exchangeSequence=744600
+epoch: 744, received next protocol: cheapbft
+[EPISODE REPORT] episode 744: protocol = cheapbft , throughput = 11139.23req/s ,
+ episode time = 0.8977282s, overall time = 830.3066717982292s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  744
+{0} processCheckpoints, checkpointNum:  744
+{0} Update last stable checkpoint to  744
+{0} processCheckpoints, checkpointNum:  744
+sending report for episode 745, reportSequence=745500
+notify learning agent for episode 745, exchangeSequence=745600
+epoch: 745, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  745
+{0} processCheckpoints, checkpointNum:  745
+{0} Update last stable checkpoint to  745
+[EPISODE REPORT] episode 745: protocol = cheapbft , throughput = 12918.38req/s ,
+ episode time = 0.77409077s, overall time = 831.080762565136s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  745
+sending report for episode 746, reportSequence=746500
+notify learning agent for episode 746, exchangeSequence=746600
+epoch: 746, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  746
+[EPISODE REPORT] episode 746: protocol = cheapbft , throughput = 12900.57req/s ,
+ episode time = 0.77515936s, overall time = 831.8559219241142s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  746
+{0} Update last stable checkpoint to  746
+{0} processCheckpoints, checkpointNum:  746
+21:47:50.574  Sending benchmark results to server.
+21:47:50.574  -- Node 0
+block-execute   	avg: 765.71us, max: 17.03ms, count: 3850
+current-episode 	value: 747
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 747263
+message-process 	avg: 30.90ms, max: 125.02ms, count: 46206
+proposal (since-start)	count: 747745
+request-queue   	avg: 37.40ms, max: 124.91ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 747, reportSequence=747500
+notify learning agent for episode 747, exchangeSequence=747600
+epoch: 747, received next protocol: cheapbft
+[EPISODE REPORT] episode 747: protocol = cheapbft , throughput = 13523.03req/s ,
+ episode time = 0.7394795s, overall time = 832.5954014062881s
+{0} nextProtocol = cheapbft
+{0} processCheckpoints, checkpointNum:  747
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  747
+{0} Update last stable checkpoint to  747
+{0} processCheckpoints, checkpointNum:  747
+sending report for episode 748, reportSequence=748500
+notify learning agent for episode 748, exchangeSequence=748600
+epoch: 748, received next protocol: cheapbft
+[EPISODE REPORT] episode 748: protocol = cheapbft , throughput = 13269.17req/s ,
+ episode time = 0.75362635s, overall time = 833.3490277528763s
+{0} processCheckpoints, checkpointNum:  748
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  748
+{0} Update last stable checkpoint to  748
+{0} processCheckpoints, checkpointNum:  748
+sending report for episode 749, reportSequence=749500
+notify learning agent for episode 749, exchangeSequence=749600
+epoch: 749, received next protocol: cheapbft
+[EPISODE REPORT] episode 749: protocol = cheapbft , throughput = 14639.83req/s ,
+ episode time = 0.68306804s, overall time = 834.0320957899094s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  749
+{0} processCheckpoints, checkpointNum:  749
+{0} Update last stable checkpoint to  749
+{0} processCheckpoints, checkpointNum:  749
+sending report for episode 750, reportSequence=750500
+notify learning agent for episode 750, exchangeSequence=750600
+epoch: 750, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  750
+{0} processCheckpoints, checkpointNum:  750
+{0} Update last stable checkpoint to  750
+[EPISODE REPORT] episode 750: protocol = cheapbft , throughput = 13747.03req/s ,
+ episode time = 0.7274296s, overall time = 834.7595254182816s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  750
+21:47:53.580  Sending benchmark results to server.
+21:47:53.581  -- Node 0
+block-execute   	avg: 732.59us, max: 15.60ms, count: 4076
+current-episode 	value: 751
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 751452
+message-process 	avg: 29.10ms, max: 76.98ms, count: 48892
+proposal (since-start)	count: 751935
+request-queue   	avg: 35.24ms, max: 77.15ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 751, reportSequence=751500
+notify learning agent for episode 751, exchangeSequence=751600
+epoch: 751, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  751
+{0} processCheckpoints, checkpointNum:  751
+{0} Update last stable checkpoint to  751
+[EPISODE REPORT] episode 751: protocol = cheapbft , throughput = 13550.07req/s ,
+ episode time = 0.7380033s, overall time = 835.497528731823s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  751
+sending report for episode 752, reportSequence=752500
+notify learning agent for episode 752, exchangeSequence=752600
+epoch: 752, received next protocol: cheapbft
+[EPISODE REPORT] episode 752: protocol = cheapbft , throughput = 12964.99req/s ,
+ episode time = 0.7713079s, overall time = 836.2688366174698s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  752
+{0} processCheckpoints, checkpointNum:  752
+{0} Update last stable checkpoint to  752
+{0} processCheckpoints, checkpointNum:  752
+sending report for episode 753, reportSequence=753500
+notify learning agent for episode 753, exchangeSequence=753600
+epoch: 753, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  753
+{0} processCheckpoints, checkpointNum:  753
+{0} Update last stable checkpoint to  753
+[EPISODE REPORT] episode 753: protocol = cheapbft , throughput = 10911.81req/s ,
+ episode time = 0.91643834s, overall time = 837.1852749586105s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  753
+sending report for episode 754, reportSequence=754500
+notify learning agent for episode 754, exchangeSequence=754600
+epoch: 754, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  754
+[EPISODE REPORT] episode 754: protocol = cheapbft , throughput = 11769.11req/s ,
+ episode time = 0.84968174s, overall time = 838.0349566936493s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  754
+{0} Update last stable checkpoint to  754
+{0} processCheckpoints, checkpointNum:  754
+21:47:56.584  Sending benchmark results to server.
+21:47:56.586  -- Node 0
+block-execute   	avg: 749.51us, max: 11.00ms, count: 3789
+current-episode 	value: 755
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 755075
+message-process 	avg: 31.30ms, max: 81.78ms, count: 45476
+proposal (since-start)	count: 755556
+request-queue   	avg: 37.89ms, max: 81.87ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 755, reportSequence=755500
+notify learning agent for episode 755, exchangeSequence=755600
+epoch: 755, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  755
+[EPISODE REPORT] episode 755: protocol = cheapbft , throughput = 12467.14req/s ,
+ episode time = 0.80210847s, overall time = 838.8370651602745s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  755
+{0} Update last stable checkpoint to  755
+{0} processCheckpoints, checkpointNum:  755
+sending report for episode 756, reportSequence=756500
+notify learning agent for episode 756, exchangeSequence=756600
+epoch: 756, received next protocol: cheapbft
+[EPISODE REPORT] episode 756: protocol = cheapbft , throughput = 14323.90req/s ,
+ episode time = 0.69813406s, overall time = 839.5351992249489s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  756
+{0} processCheckpoints, checkpointNum:  756
+{0} Update last stable checkpoint to  756
+{0} processCheckpoints, checkpointNum:  756
+sending report for episode 757, reportSequence=757500
+notify learning agent for episode 757, exchangeSequence=757600
+epoch: 757, received next protocol: cheapbft
+[EPISODE REPORT] episode 757: protocol = cheapbft , throughput = 12832.15req/s ,
+ episode time = 0.77929276s, overall time = 840.3144919872284s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  757
+{0} processCheckpoints, checkpointNum:  757
+{0} Update last stable checkpoint to  757
+{0} processCheckpoints, checkpointNum:  757
+sending report for episode 758, reportSequence=758500
+notify learning agent for episode 758, exchangeSequence=758600
+epoch: 758, received next protocol: cheapbft
+21:47:59.589  Sending benchmark results to server.
+21:47:59.589  -- Node 0
+block-execute   	avg: 791.38us, max: 16.64ms, count: 3824
+current-episode 	value: 758
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 758995
+message-process 	avg: 30.84ms, max: 81.26ms, count: 45882
+proposal (since-start)	count: 759476
+request-queue   	avg: 37.34ms, max: 81.51ms
+slow-path       	ratio: 0.00
+
+
+{0} processCheckpoints, checkpointNum:  758
+{0} processCheckpoints, checkpointNum:  758
+{0} Update last stable checkpoint to  758
+[EPISODE REPORT] episode 758: protocol = cheapbft , throughput = 12813.51req/s ,
+ episode time = 0.780426s, overall time = 841.094918012619s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  758
+sending report for episode 759, reportSequence=759500
+notify learning agent for episode 759, exchangeSequence=759600
+epoch: 759, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  759
+[EPISODE REPORT] episode 759: protocol = cheapbft , throughput = 13416.14req/s ,
+ episode time = 0.7453708s, overall time = 841.8402888178825s
+{0} nextProtocol = cheapbft
+{0} processCheckpoints, checkpointNum:  759
+{0} Update last stable checkpoint to  759
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  759
+sending report for episode 760, reportSequence=760500
+notify learning agent for episode 760, exchangeSequence=760600
+epoch: 760, received next protocol: cheapbft
+[EPISODE REPORT] episode 760: protocol = cheapbft , throughput = 14796.19req/s ,
+ episode time = 0.67584974s, overall time = 842.5161385536194s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  760
+{0} processCheckpoints, checkpointNum:  760
+{0} Update last stable checkpoint to  760
+{0} processCheckpoints, checkpointNum:  760
+sending report for episode 761, reportSequence=761500
+notify learning agent for episode 761, exchangeSequence=761600
+epoch: 761, received next protocol: cheapbft
+[EPISODE REPORT] episode 761: protocol = cheapbft , throughput = 14542.23req/s ,
+ episode time = 0.68765235s, overall time = 843.2037909030914s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  761
+{0} processCheckpoints, checkpointNum:  761
+{0} Update last stable checkpoint to  761
+{0} processCheckpoints, checkpointNum:  761
+sending report for episode 762, reportSequence=762500
+notify learning agent for episode 762, exchangeSequence=762600
+epoch: 762, received next protocol: cheapbft
+[EPISODE REPORT] episode 762: protocol = cheapbft , throughput = 14733.14req/s ,
+ episode time = 0.678742s, overall time = 843.8825328946114s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  762
+{0} processCheckpoints, checkpointNum:  762
+{0} Update last stable checkpoint to  762
+{0} processCheckpoints, checkpointNum:  762
+21:48:02.594  Sending benchmark results to server.
+21:48:02.595  -- Node 0
+block-execute   	avg: 584.99us, max: 6.71ms, count: 4170
+current-episode 	value: 763
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 763329
+message-process 	avg: 28.72ms, max: 71.01ms, count: 50044
+proposal (since-start)	count: 763811
+request-queue   	avg: 34.78ms, max: 71.14ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 763, reportSequence=763500
+notify learning agent for episode 763, exchangeSequence=763600
+epoch: 763, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  763
+[EPISODE REPORT] episode 763: protocol = cheapbft , throughput = 15166.40req/s ,
+ episode time = 0.65935206s, overall time = 844.541884958744s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  763
+{0} Update last stable checkpoint to  763
+{0} processCheckpoints, checkpointNum:  763
+sending report for episode 764, reportSequence=764500
+notify learning agent for episode 764, exchangeSequence=764600
+epoch: 764, received next protocol: cheapbft
+[EPISODE REPORT] episode 764: protocol = cheapbft , throughput = 14803.06req/s ,
+ episode time = 0.67553586s, overall time = 845.2174208164215s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  764
+{0} processCheckpoints, checkpointNum:  764
+{0} Update last stable checkpoint to  764
+{0} processCheckpoints, checkpointNum:  764
+sending report for episode 765, reportSequence=765500
+notify learning agent for episode 765, exchangeSequence=765600
+epoch: 765, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  765
+{0} processCheckpoints, checkpointNum:  765
+{0} Update last stable checkpoint to  765
+[EPISODE REPORT] episode 765: protocol = cheapbft , throughput = 14673.58req/s ,
+ episode time = 0.681497s, overall time = 845.8989177942276s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  765
+sending report for episode 766, reportSequence=766500
+notify learning agent for episode 766, exchangeSequence=766600
+epoch: 766, received next protocol: cheapbft
+[EPISODE REPORT] episode 766: protocol = cheapbft , throughput = 15001.07req/s ,
+ episode time = 0.666619s, overall time = 846.5655367970467s
+{0} nextProtocol = cheapbft
+{0} processCheckpoints, checkpointNum:  766
+leader mode set to be stable for the next episode
+{0} Update last stable checkpoint to  766
+{0} processCheckpoints, checkpointNum:  766
+{0} processCheckpoints, checkpointNum:  766
+sending report for episode 767, reportSequence=767500
+notify learning agent for episode 767, exchangeSequence=767600
+epoch: 767, received next protocol: cheapbft
+21:48:05.598  Sending benchmark results to server.
+21:48:05.599  -- Node 0
+block-execute   	avg: 743.30us, max: 23.72ms, count: 4372
+current-episode 	value: 767
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 767736
+message-process 	avg: 26.70ms, max: 76.35ms, count: 52482
+proposal (since-start)	count: 768218
+request-queue   	avg: 32.36ms, max: 88.66ms
+slow-path       	ratio: 0.00
+
+
+[EPISODE REPORT] episode 767: protocol = cheapbft , throughput = 14620.38req/s ,
+ episode time = 0.68397695s, overall time = 847.2495137453079s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  767
+{0} Update last stable checkpoint to  767
+{0} processCheckpoints, checkpointNum:  767
+{0} processCheckpoints, checkpointNum:  767
+sending report for episode 768, reportSequence=768500
+notify learning agent for episode 768, exchangeSequence=768600
+epoch: 768, received next protocol: zyzzyva
+{0} processCheckpoints, checkpointNum:  768
+{0} processCheckpoints, checkpointNum:  768
+{0} Update last stable checkpoint to  768
+[EPISODE REPORT] episode 768: protocol = cheapbft , throughput = 14828.94req/s ,
+ episode time = 0.67435706s, overall time = 847.9238708019257s
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  768
+sending report for episode 769, reportSequence=769500
+notify learning agent for episode 769, exchangeSequence=769600
+epoch: 769, received next protocol: cheapbft
+[EPISODE REPORT] episode 769: protocol = zyzzyva , throughput = 17988.91req/s ,
+episode time = 0.555898s, overall time = 848.4797688126564s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  769
+{0} processCheckpoints, checkpointNum:  769
+{0} Update last stable checkpoint to  769
+{0} processCheckpoints, checkpointNum:  769
+sending report for episode 770, reportSequence=770500
+notify learning agent for episode 770, exchangeSequence=770600
+epoch: 770, received next protocol: cheapbft
+[EPISODE REPORT] episode 770: protocol = cheapbft , throughput = 15885.62req/s ,
+ episode time = 0.6295001s, overall time = 849.1092689037323s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  770
+{0} processCheckpoints, checkpointNum:  770
+{0} Update last stable checkpoint to  770
+{0} processCheckpoints, checkpointNum:  770
+sending report for episode 771, reportSequence=771500
+notify learning agent for episode 771, exchangeSequence=771600
+epoch: 771, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  771
+{0} processCheckpoints, checkpointNum:  771
+{0} Update last stable checkpoint to  771
+[EPISODE REPORT] episode 771: protocol = cheapbft , throughput = 15119.60req/s ,
+ episode time = 0.6613932s, overall time = 849.7706621289253s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  771
+sending report for episode 772, reportSequence=772500
+21:48:08.604  Sending benchmark results to server.
+21:48:08.608  -- Node 0
+block-execute   	avg: 467.06us, max: 13.58ms, count: 4728
+current-episode 	value: 772
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 772543
+message-process 	avg: 26.13ms, max: 58.72ms, count: 54716
+proposal (since-start)	count: 773123
+request-queue   	avg: 30.51ms, max: 58.94ms
+slow-path       	ratio: 0.00
+
+
+notify learning agent for episode 772, exchangeSequence=772600
+epoch: 772, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  772
+{0} processCheckpoints, checkpointNum:  772
+{0} Update last stable checkpoint to  772
+[EPISODE REPORT] episode 772: protocol = cheapbft , throughput = 15511.85req/s ,
+ episode time = 0.6446683s, overall time = 850.4153304100037s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  772
+sending report for episode 773, reportSequence=773500
+notify learning agent for episode 773, exchangeSequence=773600
+epoch: 773, received next protocol: cheapbft
+[EPISODE REPORT] episode 773: protocol = cheapbft , throughput = 15586.53req/s ,
+ episode time = 0.64157975s, overall time = 851.0569101572037s
+{0} nextProtocol = cheapbft
+{0} processCheckpoints, checkpointNum:  773
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  773
+{0} Update last stable checkpoint to  773
+{0} processCheckpoints, checkpointNum:  773
+sending report for episode 774, reportSequence=774500
+notify learning agent for episode 774, exchangeSequence=774600
+epoch: 774, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  774
+[EPISODE REPORT] episode 774: protocol = cheapbft , throughput = 14312.04req/s ,
+ episode time = 0.69871265s, overall time = 851.7556228041649s
+{0} processCheckpoints, checkpointNum:  774
+{0} Update last stable checkpoint to  774
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  774
+sending report for episode 775, reportSequence=775500
+notify learning agent for episode 775, exchangeSequence=775600
+epoch: 775, received next protocol: cheapbft
+[EPISODE REPORT] episode 775: protocol = cheapbft , throughput = 14889.54req/s ,
+ episode time = 0.67161256s, overall time = 852.4272353649139s
+{0} processCheckpoints, checkpointNum:  775
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  775
+{0} Update last stable checkpoint to  775
+{0} processCheckpoints, checkpointNum:  775
+sending report for episode 776, reportSequence=776500
+notify learning agent for episode 776, exchangeSequence=776600
+epoch: 776, received next protocol: cheapbft
+[EPISODE REPORT] episode 776: protocol = cheapbft , throughput = 15956.34req/s ,
+ episode time = 0.62670994s, overall time = 853.0539453029633s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  776
+{0} processCheckpoints, checkpointNum:  776
+{0} Update last stable checkpoint to  776
+{0} processCheckpoints, checkpointNum:  776
+21:48:11.604  Sending benchmark results to server.
+21:48:11.605  -- Node 0
+block-execute   	avg: 597.70us, max: 7.71ms, count: 4539
+current-episode 	value: 777
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 777075
+message-process 	avg: 26.04ms, max: 50.57ms, count: 54470
+proposal (since-start)	count: 777655
+request-queue   	avg: 31.56ms, max: 51.15ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 777, reportSequence=777500
+notify learning agent for episode 777, exchangeSequence=777600
+epoch: 777, received next protocol: sbft
+{0} processCheckpoints, checkpointNum:  777
+[EPISODE REPORT] episode 777: protocol = cheapbft , throughput = 15133.78req/s ,
+ episode time = 0.6607734s, overall time = 853.7147186994553s
+{0} nextProtocol = sbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  777
+{0} Update last stable checkpoint to  777
+{0} processCheckpoints, checkpointNum:  777
+sending report for episode 778, reportSequence=778500
+notify learning agent for episode 778, exchangeSequence=778600
+epoch: 778, received next protocol: cheapbft
+[EPISODE REPORT] episode 778: protocol = sbft , throughput = 14169.59req/s , epi
+sode time = 0.70573664s, overall time = 854.4204553365707s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  778
+{0} processCheckpoints, checkpointNum:  778
+{0} Update last stable checkpoint to  778
+{0} processCheckpoints, checkpointNum:  778
+sending report for episode 779, reportSequence=779500
+notify learning agent for episode 779, exchangeSequence=779600
+epoch: 779, received next protocol: cheapbft
+[EPISODE REPORT] episode 779: protocol = cheapbft , throughput = 15179.54req/s ,
+ episode time = 0.65878147s, overall time = 855.079236805439s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  779
+{0} processCheckpoints, checkpointNum:  779
+{0} Update last stable checkpoint to  779
+{0} processCheckpoints, checkpointNum:  779
+sending report for episode 780, reportSequence=780500
+notify learning agent for episode 780, exchangeSequence=780600
+epoch: 780, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  780
+{0} processCheckpoints, checkpointNum:  780
+{0} Update last stable checkpoint to  780
+[EPISODE REPORT] episode 780: protocol = cheapbft , throughput = 15119.90req/s ,
+ episode time = 0.6613801s, overall time = 855.7406169176102s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  780
+sending report for episode 781, reportSequence=781500
+21:48:14.607  Sending benchmark results to server.
+21:48:14.608  -- Node 0
+block-execute   	avg: 648.31us, max: 8.39ms, count: 4511
+current-episode 	value: 781
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 781555
+message-process 	avg: 25.62ms, max: 50.89ms, count: 55134
+proposal (since-start)	count: 782134
+request-queue   	avg: 31.60ms, max: 51.37ms
+slow-path       	ratio: 0.00
+
+
+notify learning agent for episode 781, exchangeSequence=781600
+epoch: 781, received next protocol: cheapbft
+[EPISODE REPORT] episode 781: protocol = cheapbft , throughput = 15060.45req/s ,
+ episode time = 0.663991s, overall time = 856.4046078920364s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  781
+{0} processCheckpoints, checkpointNum:  781
+{0} Update last stable checkpoint to  781
+{0} processCheckpoints, checkpointNum:  781
+sending report for episode 782, reportSequence=782500
+notify learning agent for episode 782, exchangeSequence=782600
+epoch: 782, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  782
+[EPISODE REPORT] episode 782: protocol = cheapbft , throughput = 15281.87req/s ,
+ episode time = 0.6543703s, overall time = 857.0589781999588s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  782
+{0} Update last stable checkpoint to  782
+{0} processCheckpoints, checkpointNum:  782
+sending report for episode 783, reportSequence=783500
+notify learning agent for episode 783, exchangeSequence=783600
+epoch: 783, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  783
+{0} processCheckpoints, checkpointNum:  783
+{0} Update last stable checkpoint to  783
+[EPISODE REPORT] episode 783: protocol = cheapbft , throughput = 14983.89req/s ,
+ episode time = 0.6673833s, overall time = 857.7263615131378s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  783
+sending report for episode 784, reportSequence=784500
+notify learning agent for episode 784, exchangeSequence=784600
+epoch: 784, received next protocol: cheapbft
+[EPISODE REPORT] episode 784: protocol = cheapbft , throughput = 14603.12req/s ,
+ episode time = 0.6847853s, overall time = 858.4111468195915s
+{0} processCheckpoints, checkpointNum:  784
+{0} nextProtocol = cheapbft
+{0} processCheckpoints, checkpointNum:  784
+{0} Update last stable checkpoint to  784
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  784
+sending report for episode 785, reportSequence=785500
+notify learning agent for episode 785, exchangeSequence=785600
+epoch: 785, received next protocol: cheapbft
+[EPISODE REPORT] episode 785: protocol = cheapbft , throughput = 15042.80req/s ,
+ episode time = 0.66477s, overall time = 859.075916826725s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  785
+{0} processCheckpoints, checkpointNum:  785
+{0} Update last stable checkpoint to  785
+{0} processCheckpoints, checkpointNum:  785
+21:48:17.612  Sending benchmark results to server.
+21:48:17.613  -- Node 0
+block-execute   	avg: 620.07us, max: 6.43ms, count: 4529
+current-episode 	value: 786
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 786055
+message-process 	avg: 25.96ms, max: 56.25ms, count: 54345
+proposal (since-start)	count: 786635
+request-queue   	avg: 31.47ms, max: 56.52ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 786, reportSequence=786500
+notify learning agent for episode 786, exchangeSequence=786600
+epoch: 786, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  786
+{0} processCheckpoints, checkpointNum:  786
+{0} Update last stable checkpoint to  786
+[EPISODE REPORT] episode 786: protocol = cheapbft , throughput = 15618.85req/s ,
+ episode time = 0.6402519s, overall time = 859.7161687016487s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  786
+sending report for episode 787, reportSequence=787500
+notify learning agent for episode 787, exchangeSequence=787600
+epoch: 787, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  787
+{0} processCheckpoints, checkpointNum:  787
+{0} Update last stable checkpoint to  787
+[EPISODE REPORT] episode 787: protocol = cheapbft , throughput = 15235.64req/s ,
+ episode time = 0.65635586s, overall time = 860.3725245594978s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  787
+sending report for episode 788, reportSequence=788500
+notify learning agent for episode 788, exchangeSequence=788600
+epoch: 788, received next protocol: cheapbft
+[EPISODE REPORT] episode 788: protocol = cheapbft , throughput = 14622.19req/s ,
+ episode time = 0.6838919s, overall time = 861.056416451931s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  788
+{0} processCheckpoints, checkpointNum:  788
+{0} Update last stable checkpoint to  788
+{0} processCheckpoints, checkpointNum:  788
+sending report for episode 789, reportSequence=789500
+notify learning agent for episode 789, exchangeSequence=789600
+epoch: 789, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  789
+{0} processCheckpoints, checkpointNum:  789
+{0} Update last stable checkpoint to  789
+[EPISODE REPORT] episode 789: protocol = cheapbft , throughput = 14681.28req/s ,
+ episode time = 0.6811394s, overall time = 861.7375558614731s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  789
+21:48:20.618  Sending benchmark results to server.
+21:48:20.618  -- Node 0
+block-execute   	avg: 623.83us, max: 7.62ms, count: 4495
+current-episode 	value: 790
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 790466
+message-process 	avg: 26.50ms, max: 48.94ms, count: 53939
+proposal (since-start)	count: 791047
+request-queue   	avg: 32.08ms, max: 49.06ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 790, reportSequence=790500
+notify learning agent for episode 790, exchangeSequence=790600
+epoch: 790, received next protocol: cheapbft
+[EPISODE REPORT] episode 790: protocol = cheapbft , throughput = 14305.65req/s ,
+ episode time = 0.69902444s, overall time = 862.4365803003311s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  790
+{0} processCheckpoints, checkpointNum:  790
+{0} Update last stable checkpoint to  790
+{0} processCheckpoints, checkpointNum:  790
+sending report for episode 791, reportSequence=791500
+notify learning agent for episode 791, exchangeSequence=791600
+epoch: 791, received next protocol: cheapbft
+[EPISODE REPORT] episode 791: protocol = cheapbft , throughput = 14556.71req/s ,
+ episode time = 0.6869683s, overall time = 863.1235486268997s
+{0} processCheckpoints, checkpointNum:  791
+{0} nextProtocol = cheapbft
+{0} processCheckpoints, checkpointNum:  791
+{0} Update last stable checkpoint to  791
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  791
+sending report for episode 792, reportSequence=792500
+notify learning agent for episode 792, exchangeSequence=792600
+epoch: 792, received next protocol: cheapbft
+[EPISODE REPORT] episode 792: protocol = cheapbft , throughput = 14672.12req/s ,
+ episode time = 0.6815649s, overall time = 863.8051135540009s
+{0} processCheckpoints, checkpointNum:  792
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  792
+{0} Update last stable checkpoint to  792
+{0} processCheckpoints, checkpointNum:  792
+sending report for episode 793, reportSequence=793500
+notify learning agent for episode 793, exchangeSequence=793600
+epoch: 793, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  793
+[EPISODE REPORT] episode 793: protocol = cheapbft , throughput = 13913.01req/s ,
+ episode time = 0.7187515s, overall time = 864.523865044117s
+{0} processCheckpoints, checkpointNum:  793
+{0} Update last stable checkpoint to  793
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  793
+sending report for episode 794, reportSequence=794500
+notify learning agent for episode 794, exchangeSequence=794600
+epoch: 794, received next protocol: cheapbft
+21:48:23.620  Sending benchmark results to server.
+21:48:23.621  -- Node 0
+block-execute   	avg: 623.15us, max: 14.04ms, count: 4317
+current-episode 	value: 794
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 794827
+message-process 	avg: 27.26ms, max: 62.06ms, count: 51807
+proposal (since-start)	count: 795406
+request-queue   	avg: 33.03ms, max: 62.48ms
+slow-path       	ratio: 0.00
+
+
+[EPISODE REPORT] episode 794: protocol = cheapbft , throughput = 14238.74req/s ,
+ episode time = 0.70230937s, overall time = 865.2261744141579s
+{0} processCheckpoints, checkpointNum:  794
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  794
+{0} Update last stable checkpoint to  794
+{0} processCheckpoints, checkpointNum:  794
+sending report for episode 795, reportSequence=795500
+notify learning agent for episode 795, exchangeSequence=795600
+epoch: 795, received next protocol: sbft
+[EPISODE REPORT] episode 795: protocol = cheapbft , throughput = 14264.34req/s ,
+ episode time = 0.70104885s, overall time = 865.927223265171s
+{0} nextProtocol = sbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  795
+{0} processCheckpoints, checkpointNum:  795
+{0} Update last stable checkpoint to  795
+{0} processCheckpoints, checkpointNum:  795
+sending report for episode 796, reportSequence=796500
+notify learning agent for episode 796, exchangeSequence=796600
+epoch: 796, received next protocol: cheapbft
+[EPISODE REPORT] episode 796: protocol = sbft , throughput = 14244.46req/s , epi
+sode time = 0.70202714s, overall time = 866.6292504072189s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  796
+{0} processCheckpoints, checkpointNum:  796
+{0} Update last stable checkpoint to  796
+{0} processCheckpoints, checkpointNum:  796
+sending report for episode 797, reportSequence=797500
+notify learning agent for episode 797, exchangeSequence=797600
+epoch: 797, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  797
+{0} processCheckpoints, checkpointNum:  797
+{0} Update last stable checkpoint to  797
+[EPISODE REPORT] episode 797: protocol = cheapbft , throughput = 14792.32req/s ,
+ episode time = 0.6760263s, overall time = 867.3052766919136s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  797
+sending report for episode 798, reportSequence=798500
+notify learning agent for episode 798, exchangeSequence=798600
+epoch: 798, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  798
+[EPISODE REPORT] episode 798: protocol = cheapbft , throughput = 13310.99req/s ,
+ episode time = 0.7512588s, overall time = 868.0565354824066s
+{0} processCheckpoints, checkpointNum:  798
+{0} Update last stable checkpoint to  798
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  798
+21:48:26.626  Sending benchmark results to server.
+21:48:26.627  -- Node 0
+block-execute   	avg: 678.71us, max: 10.71ms, count: 4269
+current-episode 	value: 799
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 799114
+message-process 	avg: 27.29ms, max: 53.22ms, count: 52239
+proposal (since-start)	count: 799693
+request-queue   	avg: 33.67ms, max: 53.37ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 799, reportSequence=799500
+notify learning agent for episode 799, exchangeSequence=799600
+epoch: 799, received next protocol: cheapbft
+[EPISODE REPORT] episode 799: protocol = cheapbft , throughput = 14744.76req/s ,
+ episode time = 0.6782071s, overall time = 868.7347425818443s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  799
+{0} processCheckpoints, checkpointNum:  799
+{0} Update last stable checkpoint to  799
+{0} processCheckpoints, checkpointNum:  799
+sending report for episode 800, reportSequence=800500
+notify learning agent for episode 800, exchangeSequence=800600
+epoch: 800, received next protocol: cheapbft
+[EPISODE REPORT] episode 800: protocol = cheapbft , throughput = 12496.07req/s ,
+ episode time = 0.80025136s, overall time = 869.5349939465523s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  800
+{0} processCheckpoints, checkpointNum:  800
+{0} Update last stable checkpoint to  800
+{0} processCheckpoints, checkpointNum:  800
+sending report for episode 801, reportSequence=801500
+notify learning agent for episode 801, exchangeSequence=801600
+epoch: 801, received next protocol: cheapbft
+[EPISODE REPORT] episode 801: protocol = cheapbft , throughput = 13782.62req/s ,
+ episode time = 0.7255513s, overall time = 870.2605452537537s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  801
+{0} processCheckpoints, checkpointNum:  801
+{0} Update last stable checkpoint to  801
+{0} processCheckpoints, checkpointNum:  801
+sending report for episode 802, reportSequence=802500
+notify learning agent for episode 802, exchangeSequence=802600
+epoch: 802, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  802
+{0} processCheckpoints, checkpointNum:  802
+{0} Update last stable checkpoint to  802
+[EPISODE REPORT] episode 802: protocol = cheapbft , throughput = 14850.80req/s ,
+ episode time = 0.6733644s, overall time = 870.9339096546173s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  802
+21:48:29.630  Sending benchmark results to server.
+21:48:29.630  -- Node 0
+block-execute   	avg: 1.25ms, max: 50.55ms, count: 4108
+current-episode 	value: 803
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 803234
+message-process 	avg: 29.09ms, max: 122.46ms, count: 49290
+proposal (since-start)	count: 803814
+request-queue   	avg: 35.09ms, max: 122.66ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 803, reportSequence=803500
+notify learning agent for episode 803, exchangeSequence=803600
+epoch: 803, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  803
+{0} processCheckpoints, checkpointNum:  803
+{0} Update last stable checkpoint to  803
+[EPISODE REPORT] episode 803: protocol = cheapbft , throughput = 14573.47req/s ,
+ episode time = 0.68617815s, overall time = 871.6200878024101s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  803
+sending report for episode 804, reportSequence=804500
+notify learning agent for episode 804, exchangeSequence=804600
+epoch: 804, received next protocol: cheapbft
+[EPISODE REPORT] episode 804: protocol = cheapbft , throughput = 15567.17req/s ,
+ episode time = 0.6423775s, overall time = 872.2624652981758s
+{0} nextProtocol = cheapbft
+{0} processCheckpoints, checkpointNum:  804
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  804
+{0} Update last stable checkpoint to  804
+{0} processCheckpoints, checkpointNum:  804
+sending report for episode 805, reportSequence=805500
+notify learning agent for episode 805, exchangeSequence=805600
+epoch: 805, received next protocol: sbft
+{0} processCheckpoints, checkpointNum:  805
+[EPISODE REPORT] episode 805: protocol = cheapbft , throughput = 14537.48req/s ,
+ episode time = 0.68787694s, overall time = 872.9503422379494s
+{0} nextProtocol = sbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  805
+{0} Update last stable checkpoint to  805
+{0} processCheckpoints, checkpointNum:  805
+sending report for episode 806, reportSequence=806500
+notify learning agent for episode 806, exchangeSequence=806600
+epoch: 806, received next protocol: sbft
+[EPISODE REPORT] episode 806: protocol = sbft , throughput = 14969.68req/s , epi
+sode time = 0.66801715s, overall time = 873.6183593869209s
+{0} nextProtocol = sbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  806
+{0} processCheckpoints, checkpointNum:  806
+{0} Update last stable checkpoint to  806
+{0} processCheckpoints, checkpointNum:  806
+sending report for episode 807, reportSequence=807500
+notify learning agent for episode 807, exchangeSequence=807600
+21:48:32.630  Sending benchmark results to server.
+21:48:32.631  -- Node 0
+block-execute   	avg: 2.46ms, max: 72.25ms, count: 4476
+current-episode 	value: 807
+current-protocol	value: sbft
+in-dark			value: false
+last-executed-sequence	num: 807637
+message-process 	avg: 26.04ms, max: 72.10ms, count: 53858
+proposal (since-start)	count: 808217
+request-queue   	avg: 31.40ms, max: 57.30ms
+slow-path       	ratio: 0.00
+
+
+epoch: 807, received next protocol: cheapbft
+[EPISODE REPORT] episode 807: protocol = sbft , throughput = 13321.71req/s , epi
+sode time = 0.75065416s, overall time = 874.3690135478973s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  807
+{0} Update last stable checkpoint to  807
+{0} processCheckpoints, checkpointNum:  807
+{0} processCheckpoints, checkpointNum:  807
+sending report for episode 808, reportSequence=808500
+notify learning agent for episode 808, exchangeSequence=808600
+epoch: 808, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  808
+[EPISODE REPORT] episode 808: protocol = cheapbft , throughput = 14468.90req/s ,
+ episode time = 0.69113773s, overall time = 875.0601512789726s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  808
+{0} Update last stable checkpoint to  808
+{0} processCheckpoints, checkpointNum:  808
+sending report for episode 809, reportSequence=809500
+notify learning agent for episode 809, exchangeSequence=809600
+epoch: 809, received next protocol: cheapbft
+[EPISODE REPORT] episode 809: protocol = cheapbft , throughput = 15350.34req/s ,
+ episode time = 0.65145147s, overall time = 875.7116027474403s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  809
+{0} processCheckpoints, checkpointNum:  809
+{0} Update last stable checkpoint to  809
+{0} processCheckpoints, checkpointNum:  809
+sending report for episode 810, reportSequence=810500
+notify learning agent for episode 810, exchangeSequence=810600
+epoch: 810, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  810
+{0} processCheckpoints, checkpointNum:  810
+{0} Update last stable checkpoint to  810
+[EPISODE REPORT] episode 810: protocol = cheapbft , throughput = 14401.51req/s ,
+ episode time = 0.69437164s, overall time = 876.4059743881226s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  810
+sending report for episode 811, reportSequence=811500
+notify learning agent for episode 811, exchangeSequence=811600
+epoch: 811, received next protocol: cheapbft
+21:48:35.635  Sending benchmark results to server.
+21:48:35.636  -- Node 0
+block-execute   	avg: 630.23us, max: 6.91ms, count: 4287
+current-episode 	value: 811
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 811955
+message-process 	avg: 26.55ms, max: 60.86ms, count: 53288
+proposal (since-start)	count: 812535
+request-queue   	avg: 33.30ms, max: 61.01ms
+slow-path       	ratio: 0.00
+
+
+[EPISODE REPORT] episode 811: protocol = cheapbft , throughput = 13329.44req/s ,
+ episode time = 0.7502193s, overall time = 877.1561936736107s
+{0} processCheckpoints, checkpointNum:  811
+{0} nextProtocol = cheapbft
+{0} processCheckpoints, checkpointNum:  811
+{0} Update last stable checkpoint to  811
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  811
+sending report for episode 812, reportSequence=812500
+notify learning agent for episode 812, exchangeSequence=812600
+epoch: 812, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  812
+{0} Update last stable checkpoint to  812
+{0} processCheckpoints, checkpointNum:  812
+[EPISODE REPORT] episode 812: protocol = cheapbft , throughput = 14087.07req/s ,
+ episode time = 0.7098707s, overall time = 877.8660643696785s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  812
+sending report for episode 813, reportSequence=813500
+notify learning agent for episode 813, exchangeSequence=813600
+epoch: 813, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  813
+[EPISODE REPORT] episode 813: protocol = cheapbft , throughput = 13665.97req/s ,
+ episode time = 0.7317445s, overall time = 878.5978088974953s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  813
+{0} Update last stable checkpoint to  813
+{0} processCheckpoints, checkpointNum:  813
+sending report for episode 814, reportSequence=814500
+notify learning agent for episode 814, exchangeSequence=814600
+epoch: 814, received next protocol: cheapbft
+[EPISODE REPORT] episode 814: protocol = cheapbft , throughput = 13300.50req/s ,
+ episode time = 0.75185114s, overall time = 879.3496600389481s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  814
+{0} processCheckpoints, checkpointNum:  814
+{0} Update last stable checkpoint to  814
+{0} processCheckpoints, checkpointNum:  814
+sending report for episode 815, reportSequence=815500
+notify learning agent for episode 815, exchangeSequence=815600
+epoch: 815, received next protocol: cheapbft
+21:48:38.651  Sending benchmark results to server.
+21:48:38.652  -- Node 0
+block-execute   	avg: 709.62us, max: 20.46ms, count: 4131
+current-episode 	value: 815
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 815900
+message-process 	avg: 28.88ms, max: 86.82ms, count: 49578
+proposal (since-start)	count: 816480
+request-queue   	avg: 34.94ms, max: 87.38ms
+slow-path       	ratio: 0.00
+
+
+{0} processCheckpoints, checkpointNum:  815
+{0} processCheckpoints, checkpointNum:  815
+{0} Update last stable checkpoint to  815
+[EPISODE REPORT] episode 815: protocol = cheapbft , throughput = 11200.77req/s ,
+ episode time = 0.8927956s, overall time = 880.2424556612968s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  815
+sending report for episode 816, reportSequence=816500
+notify learning agent for episode 816, exchangeSequence=816600
+epoch: 816, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  816
+[EPISODE REPORT] episode 816: protocol = cheapbft , throughput = 11553.39req/s ,
+ episode time = 0.86554694s, overall time = 881.108002603054s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  816
+{0} Update last stable checkpoint to  816
+{0} processCheckpoints, checkpointNum:  816
+sending report for episode 817, reportSequence=817500
+notify learning agent for episode 817, exchangeSequence=817600
+epoch: 817, received next protocol: cheapbft
+[EPISODE REPORT] episode 817: protocol = cheapbft , throughput = 11136.42req/s ,
+ episode time = 0.89795506s, overall time = 882.0059576630592s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  817
+{0} processCheckpoints, checkpointNum:  817
+{0} Update last stable checkpoint to  817
+{0} processCheckpoints, checkpointNum:  817
+sending report for episode 818, reportSequence=818500
+notify learning agent for episode 818, exchangeSequence=818600
+epoch: 818, received next protocol: cheapbft
+[EPISODE REPORT] episode 818: protocol = cheapbft , throughput = 11127.80req/s ,
+ episode time = 0.8986499s, overall time = 882.9046075344086s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  818
+{0} processCheckpoints, checkpointNum:  818
+{0} Update last stable checkpoint to  818
+{0} processCheckpoints, checkpointNum:  818
+21:48:41.648  Sending benchmark results to server.
+21:48:41.649  -- Node 0
+block-execute   	avg: 858.93us, max: 23.05ms, count: 3482
+current-episode 	value: 819
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 819323
+message-process 	avg: 33.93ms, max: 85.92ms, count: 41784
+proposal (since-start)	count: 819909
+request-queue   	avg: 41.09ms, max: 86.85ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 819, reportSequence=819500
+notify learning agent for episode 819, exchangeSequence=819600
+epoch: 819, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  819
+[EPISODE REPORT] episode 819: protocol = cheapbft , throughput = 12132.61req/s ,
+ episode time = 0.8242248s, overall time = 883.7288323640823s
+{0} nextProtocol = cheapbft
+{0} processCheckpoints, checkpointNum:  819
+leader mode set to be stable for the next episode
+{0} Update last stable checkpoint to  819
+{0} processCheckpoints, checkpointNum:  819
+sending report for episode 820, reportSequence=820500
+notify learning agent for episode 820, exchangeSequence=820600
+epoch: 820, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  820
+{0} processCheckpoints, checkpointNum:  820
+{0} Update last stable checkpoint to  820
+[EPISODE REPORT] episode 820: protocol = cheapbft , throughput = 13673.08req/s ,
+ episode time = 0.731364s, overall time = 884.4601963758469s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  820
+sending report for episode 821, reportSequence=821500
+notify learning agent for episode 821, exchangeSequence=821600
+epoch: 821, received next protocol: cheapbft
+[EPISODE REPORT] episode 821: protocol = cheapbft , throughput = 13779.82req/s ,
+ episode time = 0.72569895s, overall time = 885.1858953237534s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  821
+{0} processCheckpoints, checkpointNum:  821
+{0} Update last stable checkpoint to  821
+{0} processCheckpoints, checkpointNum:  821
+sending report for episode 822, reportSequence=822500
+notify learning agent for episode 822, exchangeSequence=822600
+epoch: 822, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  822
+[EPISODE REPORT] episode 822: protocol = cheapbft , throughput = 13619.82req/s ,
+ episode time = 0.734224s, overall time = 885.9201193451881s
+{0} nextProtocol = cheapbft
+{0} processCheckpoints, checkpointNum:  822
+{0} Update last stable checkpoint to  822
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  822
+21:48:44.648  Sending benchmark results to server.
+21:48:44.649  -- Node 0
+block-execute   	avg: 1.01ms, max: 21.43ms, count: 3761
+current-episode 	value: 823
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 823331
+message-process 	avg: 31.83ms, max: 84.52ms, count: 45133
+proposal (since-start)	count: 823915
+request-queue   	avg: 38.46ms, max: 85.01ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 823, reportSequence=823500
+notify learning agent for episode 823, exchangeSequence=823600
+epoch: 823, received next protocol: cheapbft
+[EPISODE REPORT] episode 823: protocol = cheapbft , throughput = 15599.41req/s ,
+ episode time = 0.6410498s, overall time = 886.5611691474915s
+{0} nextProtocol = cheapbft
+{0} processCheckpoints, checkpointNum:  823
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  823
+{0} Update last stable checkpoint to  823
+{0} processCheckpoints, checkpointNum:  823
+sending report for episode 824, reportSequence=824500
+notify learning agent for episode 824, exchangeSequence=824600
+epoch: 824, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  824
+[EPISODE REPORT] episode 824: protocol = cheapbft , throughput = 13825.20req/s ,
+ episode time = 0.723317s, overall time = 887.2844861745834s
+{0} processCheckpoints, checkpointNum:  824
+{0} Update last stable checkpoint to  824
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  824
+sending report for episode 825, reportSequence=825500
+notify learning agent for episode 825, exchangeSequence=825600
+epoch: 825, received next protocol: zyzzyva
+{0} processCheckpoints, checkpointNum:  825
+[EPISODE REPORT] episode 825: protocol = cheapbft , throughput = 13737.53req/s ,
+ episode time = 0.7279328s, overall time = 888.0124189853668s
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  825
+{0} Update last stable checkpoint to  825
+{0} processCheckpoints, checkpointNum:  825
+sending report for episode 826, reportSequence=826500
+notify learning agent for episode 826, exchangeSequence=826600
+epoch: 826, received next protocol: cheapbft
+[EPISODE REPORT] episode 826: protocol = zyzzyva , throughput = 17028.01req/s ,
+episode time = 0.58726764s, overall time = 888.5996866226196s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  826
+{0} processCheckpoints, checkpointNum:  826
+{0} Update last stable checkpoint to  826
+{0} processCheckpoints, checkpointNum:  826
+sending report for episode 827, reportSequence=827500
+notify learning agent for episode 827, exchangeSequence=827600
+epoch: 827, received next protocol: cheapbft
+21:48:47.646  Sending benchmark results to server.
+21:48:47.647  -- Node 0
+block-execute   	avg: 635.71us, max: 11.04ms, count: 4237
+current-episode 	value: 827
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 827755
+message-process 	avg: 27.92ms, max: 67.90ms, count: 50744
+proposal (since-start)	count: 828449
+request-queue   	avg: 33.75ms, max: 68.02ms
+slow-path       	ratio: 0.00
+
+
+[EPISODE REPORT] episode 827: protocol = cheapbft , throughput = 14177.05req/s ,
+ episode time = 0.7053652s, overall time = 889.3050518035889s
+{0} nextProtocol = cheapbft
+{0} processCheckpoints, checkpointNum:  827
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  827
+{0} Update last stable checkpoint to  827
+{0} processCheckpoints, checkpointNum:  827
+sending report for episode 828, reportSequence=828500
+notify learning agent for episode 828, exchangeSequence=828600
+epoch: 828, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  828
+[EPISODE REPORT] episode 828: protocol = cheapbft , throughput = 12408.96req/s ,
+ episode time = 0.80586904s, overall time = 890.1109208464622s
+{0} nextProtocol = cheapbft
+{0} processCheckpoints, checkpointNum:  828
+leader mode set to be stable for the next episode
+{0} Update last stable checkpoint to  828
+{0} processCheckpoints, checkpointNum:  828
+sending report for episode 829, reportSequence=829500
+notify learning agent for episode 829, exchangeSequence=829600
+epoch: 829, received next protocol: cheapbft
+[EPISODE REPORT] episode 829: protocol = cheapbft , throughput = 13095.00req/s ,
+ episode time = 0.76365s, overall time = 890.8745708465576s
+{0} processCheckpoints, checkpointNum:  829
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  829
+{0} Update last stable checkpoint to  829
+{0} processCheckpoints, checkpointNum:  829
+sending report for episode 830, reportSequence=830500
+notify learning agent for episode 830, exchangeSequence=830600
+epoch: 830, received next protocol: cheapbft
+[EPISODE REPORT] episode 830: protocol = cheapbft , throughput = 11333.86req/s ,
+ episode time = 0.8823121s, overall time = 891.7568829655647s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  830
+{0} processCheckpoints, checkpointNum:  830
+{0} Update last stable checkpoint to  830
+{0} processCheckpoints, checkpointNum:  830
+21:48:50.653  Sending benchmark results to server.
+21:48:50.655  -- Node 0
+block-execute   	avg: 600.26us, max: 33.98ms, count: 4164
+current-episode 	value: 831
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 831422
+message-process 	avg: 29.43ms, max: 91.83ms, count: 48073
+proposal (since-start)	count: 832116
+request-queue   	avg: 34.27ms, max: 92.65ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 831, reportSequence=831500
+notify learning agent for episode 831, exchangeSequence=831600
+epoch: 831, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  831
+[EPISODE REPORT] episode 831: protocol = cheapbft , throughput = 11010.64req/s ,
+ episode time = 0.9082127s, overall time = 892.6650956869125s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  831
+{0} Update last stable checkpoint to  831
+{0} processCheckpoints, checkpointNum:  831
+sending report for episode 832, reportSequence=832500
+notify learning agent for episode 832, exchangeSequence=832600
+epoch: 832, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  832
+[EPISODE REPORT] episode 832: protocol = cheapbft , throughput = 14530.68req/s ,
+ episode time = 0.6881989s, overall time = 893.3532946109772s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  832
+{0} Update last stable checkpoint to  832
+{0} processCheckpoints, checkpointNum:  832
+sending report for episode 833, reportSequence=833500
+notify learning agent for episode 833, exchangeSequence=833600
+epoch: 833, received next protocol: cheapbft
+[EPISODE REPORT] episode 833: protocol = cheapbft , throughput = 12610.76req/s ,
+ episode time = 0.79297346s, overall time = 894.1462680697441s
+{0} nextProtocol = cheapbft
+{0} processCheckpoints, checkpointNum:  833
+{0} Update last stable checkpoint to  833
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  833
+{0} processCheckpoints, checkpointNum:  833
+sending report for episode 834, reportSequence=834500
+notify learning agent for episode 834, exchangeSequence=834600
+epoch: 834, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  834
+{0} processCheckpoints, checkpointNum:  834
+{0} Update last stable checkpoint to  834
+[EPISODE REPORT] episode 834: protocol = cheapbft , throughput = 13982.36req/s ,
+ episode time = 0.7151867s, overall time = 894.8614547848701s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  834
+21:48:53.652  Sending benchmark results to server.
+21:48:53.653  -- Node 0
+block-execute   	avg: 828.50us, max: 22.39ms, count: 3654
+current-episode 	value: 835
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 835215
+message-process 	avg: 32.67ms, max: 90.00ms, count: 43838
+proposal (since-start)	count: 835909
+request-queue   	avg: 39.52ms, max: 90.18ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 835, reportSequence=835500
+notify learning agent for episode 835, exchangeSequence=835600
+epoch: 835, received next protocol: cheapbft
+[EPISODE REPORT] episode 835: protocol = cheapbft , throughput = 10666.48req/s ,
+ episode time = 0.93751615s, overall time = 895.7989709377289s
+{0} processCheckpoints, checkpointNum:  835
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  835
+{0} Update last stable checkpoint to  835
+{0} processCheckpoints, checkpointNum:  835
+sending report for episode 836, reportSequence=836500
+notify learning agent for episode 836, exchangeSequence=836600
+epoch: 836, received next protocol: cheapbft
+{0} processCheckpoints, checkpointNum:  836
+{0} processCheckpoints, checkpointNum:  836
+{0} Update last stable checkpoint to  836
+[EPISODE REPORT] episode 836: protocol = cheapbft , throughput = 9706.55req/s ,
+episode time = 1.0302317s, overall time = 896.8292026519775s
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  836
+21:48:56.722  Sending benchmark results to server.
+21:48:56.765  -- Node 0
+block-execute   	avg: 1.03ms, max: 91.01ms, count: 3147
+current-episode 	value: 837
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 837025
+message-process 	avg: 35.49ms, max: 141.23ms, count: 37773
+proposal (since-start)	count: 837720
+request-queue   	avg: 42.91ms, max: 141.48ms
+slow-path       	ratio: 0.00
+
+
+^C*** shutting down gRPC server since JVM is shutting down
+*** server shut down
+jaywang@Mac code %
