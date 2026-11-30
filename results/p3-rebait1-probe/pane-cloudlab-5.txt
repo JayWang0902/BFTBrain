@@ -1,0 +1,1827 @@
+ episode time = 0.66366076s, overall time = 1755.9951746165752s , time-ms = 1796
+055735417
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1872: protocol = zyzzyva , throughput = 12660.83req/s ,
+ episode time = 0.7898373s, overall time = 1756.7850119173527s , time-ms = 17960
+55736207
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1873: protocol = zyzzyva , throughput = 11352.63req/s ,
+ episode time = 0.88085276s, overall time = 1757.665864676237s , time-ms = 17960
+55737088
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:22:17.291  Sending benchmark results to server.
+11:22:17.292  -- Client 4
+current-episode 	value: 1874
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1874294
+request-execute 	avg: 35.40ms, max: 113.50ms, count: 41090
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	13696.67req/s
+
+
+[EPISODE REPORT] episode 1874: protocol = zyzzyva , throughput = 14047.68req/s ,
+ episode time = 0.7118611s, overall time = 1758.377725750208s , time-ms = 179605
+5737800
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1875: protocol = zyzzyva , throughput = 9964.42req/s ,
+episode time = 1.0035704s, overall time = 1759.3812961876392s , time-ms = 179605
+5738804
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1876: protocol = zyzzyva , throughput = 10984.70req/s ,
+ episode time = 0.9103575s, overall time = 1760.29165366292s , time-ms = 1796055
+739714
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:22:20.303  Sending benchmark results to server.
+11:22:20.304  -- Client 4
+current-episode 	value: 1877
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1877825
+request-execute 	avg: 37.94ms, max: 90.74ms, count: 38370
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	12790.00req/s
+
+
+[EPISODE REPORT] episode 1877: protocol = zyzzyva , throughput = 14125.32req/s ,
+ episode time = 0.70794874s, overall time = 1760.999602407217s , time-ms = 17960
+55740422
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1878: protocol = zyzzyva , throughput = 15657.80req/s ,
+ episode time = 0.6386595s, overall time = 1761.638261884451s , time-ms = 179605
+5741061
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1879: protocol = zyzzyva , throughput = 10484.00req/s ,
+ episode time = 0.9538344s, overall time = 1762.592096298933s , time-ms = 179605
+5742015
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1880: protocol = zyzzyva , throughput = 12103.06req/s ,
+ episode time = 0.82623726s, overall time = 1763.4183335602283s , time-ms = 1796
+055742842
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:22:23.310  Sending benchmark results to server.
+11:22:23.311  -- Client 4
+current-episode 	value: 1881
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1881542
+request-execute 	avg: 41.05ms, max: 146.61ms, count: 35170
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	11723.33req/s
+
+
+[EPISODE REPORT] episode 1881: protocol = zyzzyva , throughput = 13448.05req/s ,
+ episode time = 0.7436021s, overall time = 1764.1619356572628s , time-ms = 17960
+55743586
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1882: protocol = zyzzyva , throughput = 10822.06req/s ,
+ episode time = 0.9240382s, overall time = 1765.085973829031s , time-ms = 179605
+5744510
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:22:26.317  Sending benchmark results to server.
+11:22:26.318  -- Client 4
+current-episode 	value: 1883
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1883502
+request-execute 	avg: 39.39ms, max: 79.50ms, count: 37090
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	12363.33req/s
+
+
+11:22:29.319  Sending benchmark results to server.
+11:22:29.320  -- Client 4
+current-episode 	value: 1883
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1883727
+request-execute 	avg: 65.97ms, max: 680.58ms, count: 20060
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	6686.67req/s
+
+
+11:22:32.326  Sending benchmark results to server.
+11:22:32.328  -- Client 4
+current-episode 	value: 1883
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1883950
+request-execute 	avg: 664.27ms, max: 686.24ms, count: 2250
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	750.00req/s
+
+
+[EPISODE REPORT] episode 1883: protocol = zyzzyva , throughput = 1183.67req/s ,
+episode time = 8.448278s, overall time = 1773.534252256155s , time-ms = 17960557
+52958
+{4} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+11:22:35.324  Sending benchmark results to server.
+11:22:35.326  -- Client 4
+current-episode 	value: 1884
+current-protocol	value: hotstuff
+last-executed-sequence	num: 1884505
+request-execute 	avg: 672.07ms, max: 706.41ms, count: 2230
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	743.33req/s
+
+
+[EPISODE REPORT] episode 1884: protocol = hotstuff , throughput = 2470.90req/s ,
+ episode time = 4.047104s, overall time = 1777.581356137991s , time-ms = 1796055
+757006
+{4} nextProtocol = sbft
+leader mode set to be stable for the next episode
+11:22:38.331  Sending benchmark results to server.
+11:22:38.333  -- Client 4
+current-episode 	value: 1885
+current-protocol	value: sbft
+last-executed-sequence	num: 1885094
+request-execute 	avg: 268.62ms, max: 692.02ms, count: 5020
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	1673.33req/s
+
+
+11:22:41.333  Sending benchmark results to server.
+11:22:41.334  -- Client 4
+current-episode 	value: 1885
+current-protocol	value: sbft
+last-executed-sequence	num: 1885318
+request-execute 	avg: 232.85ms, max: 719.84ms, count: 6420
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	2140.00req/s
+
+
+11:22:44.342  Sending benchmark results to server.
+11:22:44.343  -- Client 4
+current-episode 	value: 1885
+current-protocol	value: sbft
+last-executed-sequence	num: 1885542
+request-execute 	avg: 667.83ms, max: 705.20ms, count: 2240
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	746.67req/s
+
+
+11:22:47.347  Sending benchmark results to server.
+11:22:47.347  -- Client 4
+current-episode 	value: 1885
+current-protocol	value: sbft
+last-executed-sequence	num: 1885768
+request-execute 	avg: 670.58ms, max: 709.87ms, count: 2230
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	743.33req/s
+
+
+11:22:50.348  Sending benchmark results to server.
+11:22:50.348  -- Client 4
+current-episode 	value: 1885
+current-protocol	value: sbft
+last-executed-sequence	num: 1885994
+request-execute 	avg: 671.11ms, max: 713.72ms, count: 2250
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	750.00req/s
+
+
+[EPISODE REPORT] episode 1885: protocol = sbft , throughput = 746.21req/s , epis
+ode time = 13.401016s, overall time = 1790.9823723733425s , time-ms = 1796055770
+408
+{4} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+11:22:53.359  Sending benchmark results to server.
+11:22:53.361  -- Client 4
+current-episode 	value: 1886
+current-protocol	value: hotstuff
+last-executed-sequence	num: 1886642
+request-execute 	avg: 660.44ms, max: 684.29ms, count: 2270
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	756.67req/s
+
+
+[EPISODE REPORT] episode 1886: protocol = hotstuff , throughput = 2532.66req/s ,
+ episode time = 3.9484208s, overall time = 1794.9307931363583s , time-ms = 17960
+55774357
+{4} nextProtocol = sbft
+leader mode set to be stable for the next episode
+11:22:56.361  Sending benchmark results to server.
+11:22:56.362  -- Client 4
+current-episode 	value: 1887
+current-protocol	value: sbft
+last-executed-sequence	num: 1887147
+request-execute 	avg: 209.46ms, max: 687.35ms, count: 6470
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	2156.67req/s
+
+
+11:22:59.368  Sending benchmark results to server.
+11:22:59.369  -- Client 4
+current-episode 	value: 1887
+current-protocol	value: sbft
+last-executed-sequence	num: 1887372
+request-execute 	avg: 294.57ms, max: 704.10ms, count: 5050
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	1683.33req/s
+
+
+11:23:02.379  Sending benchmark results to server.
+11:23:02.381  -- Client 4
+current-episode 	value: 1887
+current-protocol	value: sbft
+last-executed-sequence	num: 1887596
+request-execute 	avg: 669.33ms, max: 704.96ms, count: 2240
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	746.67req/s
+
+
+11:23:05.387  Sending benchmark results to server.
+11:23:05.388  -- Client 4
+current-episode 	value: 1887
+current-protocol	value: sbft
+last-executed-sequence	num: 1887820
+request-execute 	avg: 669.49ms, max: 709.82ms, count: 2240
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	746.67req/s
+
+
+[EPISODE REPORT] episode 1887: protocol = sbft , throughput = 746.68req/s , epis
+ode time = 13.392582s, overall time = 1808.3233750760555s , time-ms = 1796055787
+750
+{4} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+11:23:08.388  Sending benchmark results to server.
+11:23:08.389  -- Client 4
+current-episode 	value: 1888
+current-protocol	value: hotstuff
+last-executed-sequence	num: 1888044
+request-execute 	avg: 671.33ms, max: 706.82ms, count: 2240
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	746.67req/s
+
+
+11:23:11.398  Sending benchmark results to server.
+11:23:11.399  -- Client 4
+current-episode 	value: 1888
+current-protocol	value: hotstuff
+last-executed-sequence	num: 1888833
+request-execute 	avg: 605.13ms, max: 685.11ms, count: 2230
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	743.33req/s
+
+
+[EPISODE REPORT] episode 1888: protocol = hotstuff , throughput = 2529.74req/s ,
+ episode time = 3.9529784s, overall time = 1812.2763534486294s , time-ms = 17960
+55791703
+{4} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+11:23:14.406  Sending benchmark results to server.
+11:23:14.406  -- Client 4
+current-episode 	value: 1889
+current-protocol	value: hotstuff
+last-executed-sequence	num: 1889625
+request-execute 	avg: 194.48ms, max: 702.84ms, count: 7880
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	2626.67req/s
+
+
+[EPISODE REPORT] episode 1889: protocol = hotstuff , throughput = 2558.25req/s ,
+ episode time = 3.9089172s, overall time = 1816.1852706372738s , time-ms = 17960
+55795612
+{4} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+11:23:17.410  Sending benchmark results to server.
+11:23:17.410  -- Client 4
+current-episode 	value: 1890
+current-protocol	value: hotstuff
+last-executed-sequence	num: 1890412
+request-execute 	avg: 193.70ms, max: 710.37ms, count: 7920
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	2640.00req/s
+
+
+[EPISODE REPORT] episode 1890: protocol = hotstuff , throughput = 2537.55req/s ,
+ episode time = 3.9408166s, overall time = 1820.1260872781277s , time-ms = 17960
+55799553
+{4} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+11:23:20.413  Sending benchmark results to server.
+11:23:20.413  -- Client 4
+current-episode 	value: 1891
+current-protocol	value: hotstuff
+last-executed-sequence	num: 1891203
+request-execute 	avg: 199.82ms, max: 735.59ms, count: 7860
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	2620.00req/s
+
+
+11:23:23.417  Sending benchmark results to server.
+11:23:23.419  -- Client 4
+current-episode 	value: 1891
+current-protocol	value: hotstuff
+last-executed-sequence	num: 1891854
+request-execute 	avg: 208.70ms, max: 709.37ms, count: 6520
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	2173.33req/s
+
+
+[EPISODE REPORT] episode 1891: protocol = hotstuff , throughput = 2536.12req/s ,
+ episode time = 3.9430354s, overall time = 1824.0691226422787s , time-ms = 17960
+55803497
+{4} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+11:23:26.418  Sending benchmark results to server.
+11:23:26.418  -- Client 4
+current-episode 	value: 1892
+current-protocol	value: hotstuff
+last-executed-sequence	num: 1892642
+request-execute 	avg: 188.47ms, max: 690.43ms, count: 7850
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	2616.67req/s
+
+
+[EPISODE REPORT] episode 1892: protocol = hotstuff , throughput = 2575.78req/s ,
+ episode time = 3.8823211s, overall time = 1827.9514437615871s , time-ms = 17960
+55807379
+{4} nextProtocol = hotstuff
+leader mode set to be rotate for the next episode
+11:23:29.427  Sending benchmark results to server.
+11:23:29.428  -- Client 4
+current-episode 	value: 1893
+current-protocol	value: hotstuff
+last-executed-sequence	num: 1893433
+request-execute 	avg: 190.32ms, max: 712.71ms, count: 7940
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	2646.67req/s
+
+
+[EPISODE REPORT] episode 1893: protocol = hotstuff , throughput = 2542.79req/s ,
+ episode time = 3.932687s, overall time = 1831.8841308057308s , time-ms = 179605
+5811312
+{4} nextProtocol = pbft
+leader mode set to be stable for the next episode
+11:23:32.426  Sending benchmark results to server.
+11:23:32.427  -- Client 4
+current-episode 	value: 1894
+current-protocol	value: pbft
+last-executed-sequence	num: 1894080
+request-execute 	avg: 192.65ms, max: 700.15ms, count: 7900
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	2633.33req/s
+
+
+11:23:35.431  Sending benchmark results to server.
+11:23:35.432  -- Client 4
+current-episode 	value: 1894
+current-protocol	value: pbft
+last-executed-sequence	num: 1894299
+request-execute 	avg: 223.82ms, max: 698.08ms, count: 6460
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	2153.33req/s
+
+
+11:23:38.438  Sending benchmark results to server.
+11:23:38.439  -- Client 4
+current-episode 	value: 1894
+current-protocol	value: pbft
+last-executed-sequence	num: 1894520
+request-execute 	avg: 689.54ms, max: 718.00ms, count: 2180
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	726.67req/s
+
+
+11:23:41.449  Sending benchmark results to server.
+11:23:41.450  -- Client 4
+current-episode 	value: 1894
+current-protocol	value: pbft
+last-executed-sequence	num: 1894737
+request-execute 	avg: 680.91ms, max: 726.89ms, count: 2200
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	733.33req/s
+
+
+11:23:44.460  Sending benchmark results to server.
+11:23:44.461  -- Client 4
+current-episode 	value: 1894
+current-protocol	value: pbft
+last-executed-sequence	num: 1894956
+request-execute 	avg: 692.17ms, max: 719.97ms, count: 2160
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	720.00req/s
+
+
+[EPISODE REPORT] episode 1894: protocol = pbft , throughput = 728.56req/s , epis
+ode time = 13.725699s, overall time = 1845.6098302304745s , time-ms = 1796055825
+038
+{4} nextProtocol = sbft
+leader mode set to be stable for the next episode
+11:23:47.467  Sending benchmark results to server.
+11:23:47.468  -- Client 4
+current-episode 	value: 1895
+current-protocol	value: sbft
+last-executed-sequence	num: 1895179
+request-execute 	avg: 686.01ms, max: 709.02ms, count: 2190
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	730.00req/s
+
+
+11:23:50.473  Sending benchmark results to server.
+11:23:50.474  -- Client 4
+current-episode 	value: 1895
+current-protocol	value: sbft
+last-executed-sequence	num: 1895400
+request-execute 	avg: 607.07ms, max: 695.43ms, count: 2230
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	743.33req/s
+
+
+11:23:53.476  Sending benchmark results to server.
+11:23:53.477  -- Client 4
+current-episode 	value: 1895
+current-protocol	value: sbft
+last-executed-sequence	num: 1895627
+request-execute 	avg: 675.00ms, max: 693.41ms, count: 2210
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	736.67req/s
+
+
+11:23:56.484  Sending benchmark results to server.
+11:23:56.484  -- Client 4
+current-episode 	value: 1895
+current-protocol	value: sbft
+last-executed-sequence	num: 1895853
+request-execute 	avg: 662.69ms, max: 691.52ms, count: 2270
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	756.67req/s
+
+
+[EPISODE REPORT] episode 1895: protocol = sbft , throughput = 746.90req/s , epis
+ode time = 13.388725s, overall time = 1858.9985555112362s , time-ms = 1796055838
+427
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+11:23:59.489  Sending benchmark results to server.
+11:23:59.490  -- Client 4
+current-episode 	value: 1896
+current-protocol	value: cheapbft
+last-executed-sequence	num: 1896078
+request-execute 	avg: 669.62ms, max: 711.88ms, count: 2240
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	746.67req/s
+
+
+11:24:02.499  Sending benchmark results to server.
+11:24:02.500  -- Client 4
+current-episode 	value: 1896
+current-protocol	value: cheapbft
+last-executed-sequence	num: 1896300
+request-execute 	avg: 599.63ms, max: 685.11ms, count: 2250
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	750.00req/s
+
+
+11:24:05.501  Sending benchmark results to server.
+11:24:05.502  -- Client 4
+current-episode 	value: 1896
+current-protocol	value: cheapbft
+last-executed-sequence	num: 1896526
+request-execute 	avg: 676.83ms, max: 729.64ms, count: 2210
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	736.67req/s
+
+
+11:24:08.505  Sending benchmark results to server.
+11:24:08.505  -- Client 4
+current-episode 	value: 1896
+current-protocol	value: cheapbft
+last-executed-sequence	num: 1896749
+request-execute 	avg: 665.53ms, max: 705.45ms, count: 2260
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	753.33req/s
+
+
+11:24:11.513  Sending benchmark results to server.
+11:24:11.514  -- Client 4
+current-episode 	value: 1896
+current-protocol	value: cheapbft
+last-executed-sequence	num: 1896972
+request-execute 	avg: 671.67ms, max: 692.36ms, count: 2220
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	740.00req/s
+
+
+[EPISODE REPORT] episode 1896: protocol = cheapbft , throughput = 744.41req/s ,
+episode time = 13.433465s, overall time = 1872.4320205152035s , time-ms = 179605
+5851860
+{4} nextProtocol = prime
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1897: protocol = prime , throughput = 4620.50req/s , ep
+isode time = 2.164267s, overall time = 1874.5962875783443s , time-ms = 179605585
+4025
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:24:14.516  Sending benchmark results to server.
+11:24:14.517  -- Client 4
+current-episode 	value: 1898
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1898631
+request-execute 	avg: 668.52ms, max: 705.80ms, count: 2240
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	746.67req/s
+
+
+[EPISODE REPORT] episode 1898: protocol = zyzzyva , throughput = 14117.65req/s ,
+ episode time = 0.70833343s, overall time = 1875.3046210110188s , time-ms = 1796
+055854733
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1899: protocol = zyzzyva , throughput = 17938.65req/s ,
+ episode time = 0.5574555s, overall time = 1875.8620764911175s , time-ms = 17960
+55855291
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1900: protocol = zyzzyva , throughput = 15484.50req/s ,
+ episode time = 0.6458072s, overall time = 1876.5078836977482s , time-ms = 17960
+55855937
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1901: protocol = zyzzyva , throughput = 15051.77req/s ,
+ episode time = 0.6643736s, overall time = 1877.1722572743893s , time-ms = 17960
+55856601
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1902: protocol = zyzzyva , throughput = 16719.76req/s ,
+ episode time = 0.5980948s, overall time = 1877.7703520953655s , time-ms = 17960
+55857200
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:24:17.521  Sending benchmark results to server.
+11:24:17.521  -- Client 4
+current-episode 	value: 1903
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1903531
+request-execute 	avg: 115.70ms, max: 742.53ms, count: 13000
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	4333.33req/s
+
+
+[EPISODE REPORT] episode 1903: protocol = zyzzyva , throughput = 17322.94req/s ,
+ episode time = 0.5772694s, overall time = 1878.3476214706898s , time-ms = 17960
+55857777
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1904: protocol = zyzzyva , throughput = 17250.64req/s ,
+ episode time = 0.57968867s, overall time = 1878.9273101389408s , time-ms = 1796
+055858357
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1905: protocol = zyzzyva , throughput = 11145.76req/s ,
+ episode time = 0.89720243s, overall time = 1879.8245125710964s , time-ms = 1796
+055859254
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1906: protocol = zyzzyva , throughput = 16807.30req/s ,
+ episode time = 0.5949795s, overall time = 1880.4194920957088s , time-ms = 17960
+55859850
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1907: protocol = zyzzyva , throughput = 15482.28req/s ,
+ episode time = 0.64589965s, overall time = 1881.0653917491436s , time-ms = 1796
+055860496
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:24:20.524  Sending benchmark results to server.
+11:24:20.525  -- Client 4
+current-episode 	value: 1908
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1908048
+request-execute 	avg: 29.88ms, max: 98.38ms, count: 48590
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	16196.67req/s
+
+
+[EPISODE REPORT] episode 1908: protocol = zyzzyva , throughput = 18967.86req/s ,
+ episode time = 0.5272076s, overall time = 1881.592599362135s , time-ms = 179605
+5861023
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1909: protocol = zyzzyva , throughput = 12699.45req/s ,
+ episode time = 0.78743565s, overall time = 1882.3800350129604s , time-ms = 1796
+055861810
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1910: protocol = zyzzyva , throughput = 16437.88req/s ,
+ episode time = 0.6083512s, overall time = 1882.9883861839771s , time-ms = 17960
+55862419
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1911: protocol = zyzzyva , throughput = 17015.95req/s ,
+ episode time = 0.58768404s, overall time = 1883.5760702192783s , time-ms = 1796
+055863007
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1912: protocol = zyzzyva , throughput = 19214.92req/s ,
+ episode time = 0.52042884s, overall time = 1884.096499055624s , time-ms = 17960
+55863527
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:24:23.531  Sending benchmark results to server.
+11:24:23.532  -- Client 4
+current-episode 	value: 1913
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1913000
+request-execute 	avg: 32.70ms, max: 135.80ms, count: 44600
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14866.67req/s
+
+
+[EPISODE REPORT] episode 1913: protocol = zyzzyva , throughput = 14038.07req/s ,
+ episode time = 0.7123488s, overall time = 1884.808847874403s , time-ms = 179605
+5864240
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1914: protocol = zyzzyva , throughput = 16574.28req/s ,
+ episode time = 0.6033443s, overall time = 1885.412192195654s , time-ms = 179605
+5864843
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1915: protocol = zyzzyva , throughput = 17504.29req/s ,
+ episode time = 0.5712885s, overall time = 1885.983480721712s , time-ms = 179605
+5865415
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1916: protocol = zyzzyva , throughput = 16602.46req/s ,
+ episode time = 0.60232043s, overall time = 1886.585801154375s , time-ms = 17960
+55866017
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:24:26.537  Sending benchmark results to server.
+11:24:26.538  -- Client 4
+current-episode 	value: 1917
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1917649
+request-execute 	avg: 29.61ms, max: 106.34ms, count: 49160
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	16386.67req/s
+
+
+[EPISODE REPORT] episode 1917: protocol = zyzzyva , throughput = 13732.84req/s ,
+ episode time = 0.7281813s, overall time = 1887.3139824569225s , time-ms = 17960
+55866745
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1918: protocol = zyzzyva , throughput = 15968.83req/s ,
+ episode time = 0.62622005s, overall time = 1887.9402025043964s , time-ms = 1796
+055867372
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1919: protocol = zyzzyva , throughput = 16774.13req/s ,
+ episode time = 0.59615606s, overall time = 1888.536358565092s , time-ms = 17960
+55867968
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1920: protocol = zyzzyva , throughput = 16560.47req/s ,
+ episode time = 0.6038477s, overall time = 1889.1402062475681s , time-ms = 17960
+55868572
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1921: protocol = zyzzyva , throughput = 14650.86req/s ,
+ episode time = 0.6825538s, overall time = 1889.8227600753307s , time-ms = 17960
+55869255
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:24:29.545  Sending benchmark results to server.
+11:24:29.546  -- Client 4
+current-episode 	value: 1922
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1922595
+request-execute 	avg: 29.73ms, max: 74.78ms, count: 48970
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	16323.33req/s
+
+
+[EPISODE REPORT] episode 1922: protocol = zyzzyva , throughput = 18462.07req/s ,
+ episode time = 0.5416512s, overall time = 1890.364411264658s , time-ms = 179605
+5869796
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1923: protocol = zyzzyva , throughput = 15881.56req/s ,
+ episode time = 0.6296609s, overall time = 1890.9940721690655s , time-ms = 17960
+55870426
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1924: protocol = zyzzyva , throughput = 12950.85req/s ,
+ episode time = 0.7721503s, overall time = 1891.766222447157s , time-ms = 179605
+5871198
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1925: protocol = zyzzyva , throughput = 16115.15req/s ,
+ episode time = 0.62053406s, overall time = 1892.3867565095425s , time-ms = 1796
+055871819
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1926: protocol = zyzzyva , throughput = 18814.41req/s ,
+ episode time = 0.53150755s, overall time = 1892.9182640612125s , time-ms = 1796
+055872351
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:24:32.552  Sending benchmark results to server.
+11:24:32.552  -- Client 4
+current-episode 	value: 1927
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1927296
+request-execute 	avg: 31.27ms, max: 98.10ms, count: 46420
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	15473.33req/s
+
+
+[EPISODE REPORT] episode 1927: protocol = zyzzyva , throughput = 15866.15req/s ,
+ episode time = 0.6302726s, overall time = 1893.5485366880894s , time-ms = 17960
+55872981
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1928: protocol = zyzzyva , throughput = 13447.82req/s ,
+ episode time = 0.743615s, overall time = 1894.292151659727s , time-ms = 1796055
+873725
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1929: protocol = zyzzyva , throughput = 18480.74req/s ,
+ episode time = 0.5411038s, overall time = 1894.8332554399967s , time-ms = 17960
+55874266
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1930: protocol = zyzzyva , throughput = 14835.61req/s ,
+ episode time = 0.67405367s, overall time = 1895.5073091089725s , time-ms = 1796
+055874940
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:24:35.554  Sending benchmark results to server.
+11:24:35.555  -- Client 4
+current-episode 	value: 1931
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1931596
+request-execute 	avg: 30.29ms, max: 118.53ms, count: 48110
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	16036.67req/s
+
+
+[EPISODE REPORT] episode 1931: protocol = zyzzyva , throughput = 11753.71req/s ,
+ episode time = 0.8507953s, overall time = 1896.3581044375896s , time-ms = 17960
+55875791
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1932: protocol = zyzzyva , throughput = 14765.56req/s ,
+ episode time = 0.6772519s, overall time = 1897.0353563129902s , time-ms = 17960
+55876469
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1933: protocol = zyzzyva , throughput = 16505.08req/s ,
+ episode time = 0.60587394s, overall time = 1897.6412302553654s , time-ms = 1796
+055877075
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1934: protocol = zyzzyva , throughput = 17432.44req/s ,
+ episode time = 0.5736431s, overall time = 1898.2148733437061s , time-ms = 17960
+55877648
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1935: protocol = zyzzyva , throughput = 16350.85req/s ,
+ episode time = 0.6115891s, overall time = 1898.826462417841s , time-ms = 179605
+5878260
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:24:38.553  Sending benchmark results to server.
+11:24:38.554  -- Client 4
+current-episode 	value: 1936
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1936379
+request-execute 	avg: 31.91ms, max: 117.71ms, count: 44890
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14963.33req/s
+
+
+[EPISODE REPORT] episode 1936: protocol = zyzzyva , throughput = 10995.19req/s ,
+ episode time = 0.9094883s, overall time = 1899.7359507381916s , time-ms = 17960
+55879170
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1937: protocol = zyzzyva , throughput = 17940.74req/s ,
+ episode time = 0.5573905s, overall time = 1900.2933412492275s , time-ms = 17960
+55879727
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1938: protocol = zyzzyva , throughput = 17471.14req/s ,
+ episode time = 0.57237244s, overall time = 1900.865713685751s , time-ms = 17960
+55880300
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1939: protocol = zyzzyva , throughput = 14620.87req/s ,
+ episode time = 0.6839537s, overall time = 1901.5496673882008s , time-ms = 17960
+55880984
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:24:41.555  Sending benchmark results to server.
+11:24:41.556  -- Client 4
+current-episode 	value: 1940
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1940748
+request-execute 	avg: 31.59ms, max: 183.96ms, count: 46860
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	15620.00req/s
+
+
+[EPISODE REPORT] episode 1940: protocol = zyzzyva , throughput = 13486.28req/s ,
+ episode time = 0.74149436s, overall time = 1902.2911617457867s , time-ms = 1796
+055881726
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1941: protocol = zyzzyva , throughput = 17618.43req/s ,
+ episode time = 0.56758744s, overall time = 1902.8587491810322s , time-ms = 1796
+055882293
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1942: protocol = zyzzyva , throughput = 16333.21req/s ,
+ episode time = 0.6122495s, overall time = 1903.4709986746311s , time-ms = 17960
+55882906
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1943: protocol = zyzzyva , throughput = 16042.91req/s ,
+ episode time = 0.62332845s, overall time = 1904.094327121973s , time-ms = 17960
+55883529
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1944: protocol = zyzzyva , throughput = 15669.13req/s ,
+ episode time = 0.6381977s, overall time = 1904.7325248420238s , time-ms = 17960
+55884168
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:24:44.559  Sending benchmark results to server.
+11:24:44.560  -- Client 4
+current-episode 	value: 1945
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1945666
+request-execute 	avg: 33.44ms, max: 114.28ms, count: 43420
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14473.33req/s
+
+
+[EPISODE REPORT] episode 1945: protocol = zyzzyva , throughput = 17711.54req/s ,
+ episode time = 0.56460357s, overall time = 1905.2971284091473s , time-ms = 1796
+055884732
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1946: protocol = zyzzyva , throughput = 14304.87req/s ,
+ episode time = 0.6990626s, overall time = 1905.996190994978s , time-ms = 179605
+5885431
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1947: protocol = zyzzyva , throughput = 18528.41req/s ,
+ episode time = 0.5397118s, overall time = 1906.5359027683735s , time-ms = 17960
+55885971
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1948: protocol = zyzzyva , throughput = 16488.79req/s ,
+ episode time = 0.60647243s, overall time = 1907.1423752009869s , time-ms = 1796
+055886578
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1949: protocol = zyzzyva , throughput = 15332.86req/s ,
+ episode time = 0.6521941s, overall time = 1907.7945692837238s , time-ms = 17960
+55887230
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:24:47.563  Sending benchmark results to server.
+11:24:47.564  -- Client 4
+current-episode 	value: 1950
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1950574
+request-execute 	avg: 29.48ms, max: 63.62ms, count: 47940
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	15980.00req/s
+
+
+[EPISODE REPORT] episode 1950: protocol = zyzzyva , throughput = 15533.50req/s ,
+ episode time = 0.6437698s, overall time = 1908.4383390843868s , time-ms = 17960
+55887874
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1951: protocol = zyzzyva , throughput = 13168.22req/s ,
+ episode time = 0.7594041s, overall time = 1909.1977432072163s , time-ms = 17960
+55888634
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1952: protocol = zyzzyva , throughput = 13119.99req/s ,
+ episode time = 0.7621955s, overall time = 1909.9599387347698s , time-ms = 17960
+55889396
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1953: protocol = zyzzyva , throughput = 12712.53req/s ,
+ episode time = 0.7866252s, overall time = 1910.7465639412403s , time-ms = 17960
+55890183
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:24:50.567  Sending benchmark results to server.
+11:24:50.567  -- Client 4
+current-episode 	value: 1954
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1954579
+request-execute 	avg: 29.17ms, max: 64.60ms, count: 49220
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	16406.67req/s
+
+
+[EPISODE REPORT] episode 1954: protocol = zyzzyva , throughput = 14586.04req/s ,
+ episode time = 0.6855869s, overall time = 1911.4321508705616s , time-ms = 17960
+55890869
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1955: protocol = zyzzyva , throughput = 12459.41req/s ,
+ episode time = 0.8026063s, overall time = 1912.23475715518s , time-ms = 1796055
+891671
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1956: protocol = zyzzyva , throughput = 11511.79req/s ,
+ episode time = 0.8686743s, overall time = 1913.1034314334393s , time-ms = 17960
+55892540
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1957: protocol = zyzzyva , throughput = 16237.57req/s ,
+ episode time = 0.6158558s, overall time = 1913.7192872464657s , time-ms = 17960
+55893156
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:24:53.577  Sending benchmark results to server.
+11:24:53.578  -- Client 4
+current-episode 	value: 1958
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1958677
+request-execute 	avg: 35.75ms, max: 117.86ms, count: 40270
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	13423.33req/s
+
+
+[EPISODE REPORT] episode 1958: protocol = zyzzyva , throughput = 15513.64req/s ,
+ episode time = 0.64459413s, overall time = 1914.363881379366s , time-ms = 17960
+55893801
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1959: protocol = zyzzyva , throughput = 13327.43req/s ,
+ episode time = 0.7503322s, overall time = 1915.1142135560513s , time-ms = 17960
+55894551
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1960: protocol = zyzzyva , throughput = 17072.48req/s ,
+ episode time = 0.5857381s, overall time = 1915.6999516785145s , time-ms = 17960
+55895137
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1961: protocol = zyzzyva , throughput = 14946.90req/s ,
+ episode time = 0.66903496s, overall time = 1916.3689866364002s , time-ms = 1796
+055895807
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1962: protocol = zyzzyva , throughput = 15800.24req/s ,
+ episode time = 0.63290197s, overall time = 1917.001888602972s , time-ms = 17960
+55896440
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:24:56.582  Sending benchmark results to server.
+11:24:56.582  -- Client 4
+current-episode 	value: 1963
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1963245
+request-execute 	avg: 36.39ms, max: 113.19ms, count: 40330
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	13443.33req/s
+
+
+[EPISODE REPORT] episode 1963: protocol = zyzzyva , throughput = 16849.45req/s ,
+ episode time = 0.59349126s, overall time = 1917.595379859209s , time-ms = 17960
+55897033
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1964: protocol = zyzzyva , throughput = 14234.04req/s ,
+ episode time = 0.7025412s, overall time = 1918.2979210317135s , time-ms = 17960
+55897736
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1965: protocol = zyzzyva , throughput = 16524.77req/s ,
+ episode time = 0.60515213s, overall time = 1918.9030731618404s , time-ms = 1796
+055898341
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1966: protocol = zyzzyva , throughput = 18268.89req/s ,
+ episode time = 0.5473785s, overall time = 1919.4504516422749s , time-ms = 17960
+55898889
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1967: protocol = zyzzyva , throughput = 14491.26req/s ,
+ episode time = 0.6900713s, overall time = 1920.1405229270458s , time-ms = 17960
+55899579
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:24:59.584  Sending benchmark results to server.
+11:24:59.584  -- Client 4
+current-episode 	value: 1968
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1967999
+request-execute 	avg: 31.88ms, max: 70.81ms, count: 45640
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	15213.33req/s
+
+
+[EPISODE REPORT] episode 1968: protocol = zyzzyva , throughput = 15953.20req/s ,
+ episode time = 0.6268336s, overall time = 1920.767356544733s , time-ms = 179605
+5900206
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1969: protocol = zyzzyva , throughput = 13832.70req/s ,
+ episode time = 0.7229245s, overall time = 1921.4902810156345s , time-ms = 17960
+55900929
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1970: protocol = zyzzyva , throughput = 13427.51req/s ,
+ episode time = 0.74473995s, overall time = 1922.2350209653378s , time-ms = 1796
+055901674
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1971: protocol = zyzzyva , throughput = 18188.63req/s ,
+ episode time = 0.54979414s, overall time = 1922.7848151028156s , time-ms = 1796
+055902224
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:25:02.583  Sending benchmark results to server.
+11:25:02.583  -- Client 4
+current-episode 	value: 1972
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1972671
+request-execute 	avg: 30.36ms, max: 89.42ms, count: 48320
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	16106.67req/s
+
+
+[EPISODE REPORT] episode 1972: protocol = zyzzyva , throughput = 18070.12req/s ,
+ episode time = 0.5533997s, overall time = 1923.3382147848606s , time-ms = 17960
+55902777
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1973: protocol = zyzzyva , throughput = 12679.03req/s ,
+ episode time = 0.7887037s, overall time = 1924.126918464899s , time-ms = 179605
+5903566
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1974: protocol = zyzzyva , throughput = 14666.69req/s ,
+ episode time = 0.6818173s, overall time = 1924.8087357580662s , time-ms = 17960
+55904248
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1975: protocol = zyzzyva , throughput = 14394.13req/s ,
+ episode time = 0.6947279s, overall time = 1925.5034636557102s , time-ms = 17960
+55904943
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:25:05.592  Sending benchmark results to server.
+11:25:05.593  -- Client 4
+current-episode 	value: 1976
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1976775
+request-execute 	avg: 31.73ms, max: 108.15ms, count: 45570
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	15190.00req/s
+
+
+[EPISODE REPORT] episode 1976: protocol = zyzzyva , throughput = 12408.23req/s ,
+ episode time = 0.80591685s, overall time = 1926.3093805015087s , time-ms = 1796
+055905749
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1977: protocol = zyzzyva , throughput = 15532.45req/s ,
+ episode time = 0.64381355s, overall time = 1926.953194051981s , time-ms = 17960
+55906393
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1978: protocol = zyzzyva , throughput = 12706.52req/s ,
+ episode time = 0.7869977s, overall time = 1927.7401917278767s , time-ms = 17960
+55907180
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1979: protocol = zyzzyva , throughput = 14029.79req/s ,
+ episode time = 0.71276927s, overall time = 1928.45296099782s , time-ms = 179605
+5907893
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1980: protocol = zyzzyva , throughput = 14446.32req/s ,
+ episode time = 0.6922176s, overall time = 1929.1451785862446s , time-ms = 17960
+55908585
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:25:08.590  Sending benchmark results to server.
+11:25:08.591  -- Client 4
+current-episode 	value: 1981
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1981002
+request-execute 	avg: 32.88ms, max: 125.37ms, count: 43920
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14640.00req/s
+
+
+[EPISODE REPORT] episode 1981: protocol = zyzzyva , throughput = 14391.08req/s ,
+ episode time = 0.69487506s, overall time = 1929.8400536477566s , time-ms = 1796
+055909280
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1982: protocol = zyzzyva , throughput = 16130.60req/s ,
+ episode time = 0.61993957s, overall time = 1930.4599932134151s , time-ms = 1796
+055909900
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1983: protocol = zyzzyva , throughput = 17867.79req/s ,
+ episode time = 0.55966616s, overall time = 1931.019659370184s , time-ms = 17960
+55910460
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1984: protocol = zyzzyva , throughput = 15985.65req/s ,
+ episode time = 0.62556124s, overall time = 1931.6452206075191s , time-ms = 1796
+055911086
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:25:11.593  Sending benchmark results to server.
+11:25:11.593  -- Client 4
+current-episode 	value: 1985
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1985768
+request-execute 	avg: 36.39ms, max: 88.40ms, count: 40670
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	13556.67req/s
+
+
+[EPISODE REPORT] episode 1985: protocol = zyzzyva , throughput = 14893.32req/s ,
+ episode time = 0.671442s, overall time = 1932.3166625797749s , time-ms = 179605
+5911758
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1986: protocol = zyzzyva , throughput = 15452.30req/s ,
+ episode time = 0.64715296s, overall time = 1932.9638155400753s , time-ms = 1796
+055912405
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1987: protocol = zyzzyva , throughput = 15131.95req/s ,
+ episode time = 0.6608533s, overall time = 1933.624668866396s , time-ms = 179605
+5913066
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1988: protocol = zyzzyva , throughput = 16417.03req/s ,
+ episode time = 0.6091237s, overall time = 1934.2337925732136s , time-ms = 17960
+55913675
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:25:14.598  Sending benchmark results to server.
+11:25:14.599  -- Client 4
+current-episode 	value: 1989
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1989700
+request-execute 	avg: 30.45ms, max: 88.92ms, count: 47740
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	15913.33req/s
+
+
+11:25:17.610  Sending benchmark results to server.
+11:25:17.611  -- Client 4
+current-episode 	value: 1989
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1989928
+request-execute 	avg: 31.63ms, max: 235.58ms, count: 43550
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14516.67req/s
+
+
+[EPISODE REPORT] episode 1989: protocol = zyzzyva , throughput = 2047.48req/s ,
+episode time = 4.8840556s, overall time = 1939.117848187685s , time-ms = 1796055
+918559
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:25:20.617  Sending benchmark results to server.
+11:25:20.618  -- Client 4
+current-episode 	value: 1990
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1990151
+request-execute 	avg: 625.17ms, max: 674.04ms, count: 2290
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	763.33req/s
+
+
+11:25:23.624  Sending benchmark results to server.
+11:25:23.624  -- Client 4
+current-episode 	value: 1990
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1990371
+request-execute 	avg: 600.62ms, max: 826.86ms, count: 2230
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	743.33req/s
+
+
+11:25:26.634  Sending benchmark results to server.
+11:25:26.635  -- Client 4
+current-episode 	value: 1990
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1990599
+request-execute 	avg: 679.20ms, max: 696.81ms, count: 2210
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	736.67req/s
+
+
+11:25:29.635  Sending benchmark results to server.
+11:25:29.635  -- Client 4
+current-episode 	value: 1990
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1990824
+request-execute 	avg: 666.21ms, max: 705.03ms, count: 2250
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	750.00req/s
+
+
+[EPISODE REPORT] episode 1990: protocol = zyzzyva , throughput = 742.15req/s , e
+pisode time = 13.474339s, overall time = 1952.5921867191792s , time-ms = 1796055
+932035
+{4} nextProtocol = prime
+leader mode set to be stable for the next episode
+11:25:32.637  Sending benchmark results to server.
+11:25:32.638  -- Client 4
+current-episode 	value: 1991
+current-protocol	value: prime
+last-executed-sequence	num: 1991249
+request-execute 	avg: 664.89ms, max: 682.07ms, count: 2260
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	753.33req/s
+
+
+[EPISODE REPORT] episode 1991: protocol = prime , throughput = 4436.47req/s , ep
+isode time = 2.2540462s, overall time = 1954.846232920885s , time-ms = 179605593
+4289
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1992: protocol = zyzzyva , throughput = 14851.90req/s ,
+ episode time = 0.6733145s, overall time = 1955.519547432661s , time-ms = 179605
+5934963
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:25:35.641  Sending benchmark results to server.
+11:25:35.642  -- Client 4
+current-episode 	value: 1993
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1993877
+request-execute 	avg: 498.70ms, max: 759.51ms, count: 3010
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	1003.33req/s
+
+
+[EPISODE REPORT] episode 1993: protocol = zyzzyva , throughput = 13322.49req/s ,
+ episode time = 0.7506104s, overall time = 1956.2701578438282s , time-ms = 17960
+55935714
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1994: protocol = zyzzyva , throughput = 17271.63req/s ,
+ episode time = 0.57898414s, overall time = 1956.849141985178s , time-ms = 17960
+55936293
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1995: protocol = zyzzyva , throughput = 17324.64req/s ,
+ episode time = 0.57721263s, overall time = 1957.4263546168804s , time-ms = 1796
+055936870
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1996: protocol = zyzzyva , throughput = 16677.34req/s ,
+ episode time = 0.59961617s, overall time = 1958.02597078681s , time-ms = 179605
+5937470
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1997: protocol = zyzzyva , throughput = 14963.90req/s ,
+ episode time = 0.66827506s, overall time = 1958.6942458450794s , time-ms = 1796
+055938138
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:25:38.649  Sending benchmark results to server.
+11:25:38.650  -- Client 4
+current-episode 	value: 1998
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 1998762
+request-execute 	avg: 64.68ms, max: 212.11ms, count: 22290
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	7430.00req/s
+
+
+[EPISODE REPORT] episode 1998: protocol = zyzzyva , throughput = 15152.36req/s ,
+ episode time = 0.6599631s, overall time = 1959.3542089164257s , time-ms = 17960
+55938798
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 1999: protocol = zyzzyva , throughput = 16463.93req/s ,
+ episode time = 0.6073885s, overall time = 1959.9615974128246s , time-ms = 17960
+55939406
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2000: protocol = zyzzyva , throughput = 18218.34req/s ,
+ episode time = 0.5488973s, overall time = 1960.5104947388172s , time-ms = 17960
+55939955
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2001: protocol = zyzzyva , throughput = 16264.64req/s ,
+ episode time = 0.61483085s, overall time = 1961.125325590372s , time-ms = 17960
+55940570
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2002: protocol = zyzzyva , throughput = 16388.91req/s ,
+ episode time = 0.6101688s, overall time = 1961.7354944050312s , time-ms = 17960
+55941180
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:25:41.657  Sending benchmark results to server.
+11:25:41.658  -- Client 4
+current-episode 	value: 2003
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 2003754
+request-execute 	avg: 30.04ms, max: 92.82ms, count: 48930
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	16310.00req/s
+
+
+[EPISODE REPORT] episode 2003: protocol = zyzzyva , throughput = 16546.12req/s ,
+ episode time = 0.6043713s, overall time = 1962.3398657143116s , time-ms = 17960
+55941785
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2004: protocol = zyzzyva , throughput = 15541.38req/s ,
+ episode time = 0.6434433s, overall time = 1962.9833090007305s , time-ms = 17960
+55942428
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2005: protocol = zyzzyva , throughput = 16266.11req/s ,
+ episode time = 0.61477524s, overall time = 1963.5980842411518s , time-ms = 1796
+055943043
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2006: protocol = zyzzyva , throughput = 18493.42req/s ,
+ episode time = 0.54073274s, overall time = 1964.1388169825077s , time-ms = 1796
+055943584
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2007: protocol = zyzzyva , throughput = 17557.98req/s ,
+ episode time = 0.5695417s, overall time = 1964.7083586752415s , time-ms = 17960
+55944154
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:25:44.668  Sending benchmark results to server.
+11:25:44.669  -- Client 4
+current-episode 	value: 2008
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 2008822
+request-execute 	avg: 29.71ms, max: 50.97ms, count: 48940
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	16313.33req/s
+
+
+[EPISODE REPORT] episode 2008: protocol = zyzzyva , throughput = 15333.70req/s ,
+ episode time = 0.6521583s, overall time = 1965.3605169951916s , time-ms = 17960
+55944806
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2009: protocol = zyzzyva , throughput = 13714.16req/s ,
+ episode time = 0.7291733s, overall time = 1966.089690297842s , time-ms = 179605
+5945535
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2010: protocol = cheapbft , throughput = 14381.58req/s
+, episode time = 0.69533384s, overall time = 1966.7850241363049s , time-ms = 179
+6055946231
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2011: protocol = zyzzyva , throughput = 15314.85req/s ,
+ episode time = 0.652961s, overall time = 1967.4379851520061s , time-ms = 179605
+5946884
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2012: protocol = zyzzyva , throughput = 18519.47req/s ,
+ episode time = 0.53997236s, overall time = 1967.9779575169086s , time-ms = 1796
+055947424
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:25:47.678  Sending benchmark results to server.
+11:25:47.678  -- Client 4
+current-episode 	value: 2013
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 2013268
+request-execute 	avg: 28.66ms, max: 57.09ms, count: 51120
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	17040.00req/s
+
+
+[EPISODE REPORT] episode 2013: protocol = zyzzyva , throughput = 8186.05req/s ,
+episode time = 1.2215906s, overall time = 1969.1995481550694s , time-ms = 179605
+5948646
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2014: protocol = zyzzyva , throughput = 14994.91req/s ,
+ episode time = 0.666893s, overall time = 1969.8664411604404s , time-ms = 179605
+5949313
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2015: protocol = zyzzyva , throughput = 16081.92req/s ,
+ episode time = 0.6218164s, overall time = 1970.4882575571537s , time-ms = 17960
+55949935
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2016: protocol = zyzzyva , throughput = 16109.73req/s ,
+ episode time = 0.62074286s, overall time = 1971.10900041461s , time-ms = 179605
+5950555
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:25:50.688  Sending benchmark results to server.
+11:25:50.689  -- Client 4
+current-episode 	value: 2017
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 2017176
+request-execute 	avg: 32.89ms, max: 88.09ms, count: 44410
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14803.33req/s
+
+
+[EPISODE REPORT] episode 2017: protocol = zyzzyva , throughput = 13971.07req/s ,
+ episode time = 0.71576494s, overall time = 1971.824765354395s , time-ms = 17960
+55951271
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2018: protocol = zyzzyva , throughput = 14377.61req/s ,
+ episode time = 0.6955261s, overall time = 1972.5202914774418s , time-ms = 17960
+55951967
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2019: protocol = zyzzyva , throughput = 13603.71req/s ,
+ episode time = 0.73509336s, overall time = 1973.2553848326206s , time-ms = 1796
+055952702
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2020: protocol = zyzzyva , throughput = 17165.49req/s ,
+ episode time = 0.5825641s, overall time = 1973.837948948145s , time-ms = 179605
+5953285
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:25:53.693  Sending benchmark results to server.
+11:25:53.694  -- Client 4
+current-episode 	value: 2021
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 2021599
+request-execute 	avg: 36.83ms, max: 197.95ms, count: 39030
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	13010.00req/s
+
+
+[EPISODE REPORT] episode 2021: protocol = zyzzyva , throughput = 15051.34req/s ,
+ episode time = 0.66439265s, overall time = 1974.5023415982723s , time-ms = 1796
+055953949
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2022: protocol = zyzzyva , throughput = 14695.36req/s ,
+ episode time = 0.68048674s, overall time = 1975.1828283369541s , time-ms = 1796
+055954630
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2023: protocol = zyzzyva , throughput = 15924.40req/s ,
+ episode time = 0.62796724s, overall time = 1975.8107955753803s , time-ms = 1796
+055955258
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2024: protocol = zyzzyva , throughput = 9531.17req/s ,
+episode time = 1.0491891s, overall time = 1976.859984666109s , time-ms = 1796055
+956308
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:25:56.694  Sending benchmark results to server.
+11:25:56.695  -- Client 4
+current-episode 	value: 2025
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 2025650
+request-execute 	avg: 32.94ms, max: 95.86ms, count: 44020
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	14673.33req/s
+
+
+[EPISODE REPORT] episode 2025: protocol = zyzzyva , throughput = 14741.87req/s ,
+ episode time = 0.6783402s, overall time = 1977.5383248627186s , time-ms = 17960
+55956986
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2026: protocol = zyzzyva , throughput = 15575.25req/s ,
+ episode time = 0.64204407s, overall time = 1978.1803689301014s , time-ms = 1796
+055957628
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2027: protocol = zyzzyva , throughput = 15412.89req/s ,
+ episode time = 0.6488075s, overall time = 1978.8291764557362s , time-ms = 17960
+55958277
+{4} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2028: protocol = cheapbft , throughput = 9737.75req/s ,
+ episode time = 1.0269318s, overall time = 1979.8561082184315s , time-ms = 17960
+55959304
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:25:59.699  Sending benchmark results to server.
+11:25:59.700  -- Client 4
+current-episode 	value: 2029
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 2029446
+request-execute 	avg: 36.74ms, max: 125.23ms, count: 39650
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	13216.67req/s
+
+
+[EPISODE REPORT] episode 2029: protocol = zyzzyva , throughput = 12435.90req/s ,
+ episode time = 0.8041236s, overall time = 1980.6602317988873s , time-ms = 17960
+55960109
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2030: protocol = zyzzyva , throughput = 12629.31req/s ,
+ episode time = 0.7918089s, overall time = 1981.4520407021046s , time-ms = 17960
+55960901
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2031: protocol = zyzzyva , throughput = 14260.68req/s ,
+ episode time = 0.7012286s, overall time = 1982.1532693207264s , time-ms = 17960
+55961602
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2032: protocol = zyzzyva , throughput = 13370.79req/s ,
+ episode time = 0.74789906s, overall time = 1982.9011683762074s , time-ms = 1796
+055962350
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:26:02.712  Sending benchmark results to server.
+11:26:02.713  -- Client 4
+current-episode 	value: 2033
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 2033355
+request-execute 	avg: 35.44ms, max: 113.31ms, count: 40230
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	13410.00req/s
+
+
+[EPISODE REPORT] episode 2033: protocol = zyzzyva , throughput = 12850.71req/s ,
+ episode time = 0.77816725s, overall time = 1983.6793356239796s , time-ms = 1796
+055963128
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2034: protocol = zyzzyva , throughput = 14528.25req/s ,
+ episode time = 0.68831426s, overall time = 1984.3676498830318s , time-ms = 1796
+055963817
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2035: protocol = zyzzyva , throughput = 17666.32req/s ,
+ episode time = 0.56604874s, overall time = 1984.9336986243725s , time-ms = 1796
+055964383
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2036: protocol = zyzzyva , throughput = 17074.56req/s ,
+ episode time = 0.58566654s, overall time = 1985.5193651616573s , time-ms = 1796
+055964969
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2037: protocol = zyzzyva , throughput = 16463.52req/s ,
+ episode time = 0.6074034s, overall time = 1986.1267685592175s , time-ms = 17960
+55965576
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:26:05.721  Sending benchmark results to server.
+11:26:05.722  -- Client 4
+current-episode 	value: 2038
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 2038194
+request-execute 	avg: 36.81ms, max: 120.77ms, count: 39190
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	13063.33req/s
+
+
+[EPISODE REPORT] episode 2038: protocol = zyzzyva , throughput = 13658.01req/s ,
+ episode time = 0.73217106s, overall time = 1986.8589396178722s , time-ms = 1796
+055966309
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2039: protocol = zyzzyva , throughput = 15230.28req/s ,
+ episode time = 0.6565868s, overall time = 1987.5155264437199s , time-ms = 17960
+55966965
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2040: protocol = zyzzyva , throughput = 15226.61req/s ,
+ episode time = 0.6567449s, overall time = 1988.1722713410854s , time-ms = 17960
+55967622
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2041: protocol = zyzzyva , throughput = 16604.75req/s ,
+ episode time = 0.6022372s, overall time = 1988.7745085656643s , time-ms = 17960
+55968225
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:26:08.729  Sending benchmark results to server.
+11:26:08.730  -- Client 4
+current-episode 	value: 2042
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 2042720
+request-execute 	avg: 31.78ms, max: 111.33ms, count: 46070
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	15356.67req/s
+
+
+[EPISODE REPORT] episode 2042: protocol = zyzzyva , throughput = 15314.08req/s ,
+ episode time = 0.6529937s, overall time = 1989.427502244711s , time-ms = 179605
+5968878
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2043: protocol = zyzzyva , throughput = 16889.44req/s ,
+ episode time = 0.59208596s, overall time = 1990.019588202238s , time-ms = 17960
+55969470
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2044: protocol = zyzzyva , throughput = 15958.80req/s ,
+ episode time = 0.62661356s, overall time = 1990.6462017595768s , time-ms = 1796
+055970097
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2045: protocol = zyzzyva , throughput = 14884.01req/s ,
+ episode time = 0.6718619s, overall time = 1991.318063646555s , time-ms = 179605
+5970769
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2046: protocol = zyzzyva , throughput = 17096.99req/s ,
+ episode time = 0.5848984s, overall time = 1991.9029620587826s , time-ms = 17960
+55971354
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:26:11.734  Sending benchmark results to server.
+11:26:11.734  -- Client 4
+current-episode 	value: 2047
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 2047597
+request-execute 	avg: 31.59ms, max: 71.49ms, count: 46060
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	15353.33req/s
+
+
+[EPISODE REPORT] episode 2047: protocol = zyzzyva , throughput = 15969.88req/s ,
+ episode time = 0.62617886s, overall time = 1992.529140919447s , time-ms = 17960
+55971980
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2048: protocol = zyzzyva , throughput = 15425.67req/s ,
+ episode time = 0.6482702s, overall time = 1993.177411109209s , time-ms = 179605
+5972629
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2049: protocol = zyzzyva , throughput = 14582.52req/s ,
+ episode time = 0.68575263s, overall time = 1993.8631637394428s , time-ms = 1796
+055973315
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2050: protocol = zyzzyva , throughput = 15873.98req/s ,
+ episode time = 0.62996167s, overall time = 1994.4931254088879s , time-ms = 1796
+055973945
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2051: protocol = zyzzyva , throughput = 18159.12req/s ,
+ episode time = 0.55068755s, overall time = 1995.0438129603863s , time-ms = 1796
+055974495
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:26:14.733  Sending benchmark results to server.
+11:26:14.734  -- Client 4
+current-episode 	value: 2052
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 2052345
+request-execute 	avg: 30.90ms, max: 85.11ms, count: 47350
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	15783.33req/s
+
+
+[EPISODE REPORT] episode 2052: protocol = zyzzyva , throughput = 15699.93req/s ,
+ episode time = 0.6369456s, overall time = 1995.6807585656643s , time-ms = 17960
+55975132
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2053: protocol = zyzzyva , throughput = 17808.34req/s ,
+ episode time = 0.5615345s, overall time = 1996.2422930896282s , time-ms = 17960
+55975694
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2054: protocol = zyzzyva , throughput = 13385.13req/s ,
+ episode time = 0.7470976s, overall time = 1996.9893907010555s , time-ms = 17960
+55976441
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2055: protocol = zyzzyva , throughput = 14634.73req/s ,
+ episode time = 0.6833061s, overall time = 1997.6726967990398s , time-ms = 17960
+55977125
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+[EPISODE REPORT] episode 2056: protocol = zyzzyva , throughput = 17637.30req/s ,
+ episode time = 0.5669801s, overall time = 1998.2396769225597s , time-ms = 17960
+55977692
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+11:26:17.743  Sending benchmark results to server.
+11:26:17.743  -- Client 4
+current-episode 	value: 2057
+current-protocol	value: zyzzyva
+last-executed-sequence	num: 2057064
+request-execute 	avg: 30.83ms, max: 83.14ms, count: 47190
+request-interval	100.00us
+slow-path       	ratio: 0.00
+throughput      	15730.00req/s
+
+
+[EPISODE REPORT] episode 2057: protocol = zyzzyva , throughput = 15545.76req/s ,
+ episode time = 0.6432621s, overall time = 1998.8829390108585s , time-ms = 17960
+55978335
+{4} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+^C%
+jaywang@Mac code %

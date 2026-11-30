@@ -1,0 +1,5 @@
+2026-11-30 10:52:34 start results/p3-rebait-probe (--probe 1)
+2026-11-30 11:26:24 start results/p3-hold-probe (--probe 1)
+2026-11-30 12:00:14 start results/p3-rebait-orig ()
+2026-11-30 12:34:04 all done
+scripts/run_phase3_matrix.sh: line 31: 63359 Terminated: 15          caffeinate -i -t 36000 >&/dev/null

@@ -21,13 +21,13 @@ This paper asks whether the adaptation mechanism itself becomes an attack surfac
 
 **The attack that works: bait-and-stay.** Our starting hypothesis was a *bait-and-stay* attack: the attacker pushes the selector onto a worse protocol and then stops, while the selector stays there. With short attacks this does not happen: BFTBrain has not yet settled when the attack ends, sees the slowness disappear, and returns to the best protocol within seconds (Section 6.1). With an attack longer than the adaptation lag it does happen (Section 6.2). BFTBrain settles on Prime, the protocol the attack cannot slow down, and by then it has tried every exit from Prime under attack and learned that leaving is bad. Under Prime the measured proposal slowness is always zero, attack or not, so when the attacker stops nothing in BFTBrain's state changes, and it stays on Prime at ~4,800 req/s instead of ~18,000 on Zyzzyva. Its exploration only covers *untried* transitions, so nothing makes it re-check. The two outcomes are one mechanism under different attack timing: an attack shorter than the lag is never adapted to; an attack longer than the lag leaves the system stranded.
 
-**The fix: let the selector find out that an attack has ended.** Under the immune protocol the attack cannot be observed, so better measurement cannot help; the selector has to test. Our main contribution is randomized probing with back-off: after settling on a protocol chosen under attack, the selector occasionally runs one short epoch on the best attack-free protocol, stays if it is fast, and otherwise returns and doubles the interval. Random timing means an attacker who wants to keep the selector stranded must stay ready to attack at any time, paying the same as attacking a fixed protocol. Time-capped epochs make each probe cheap. We compare with simple forgetting (a bounded replay buffer) and BFTide's dwell period [2]. Probing escapes the trap and costs nothing otherwise; forgetting does not escape, because the stale "leaving is bad" samples are never replaced by new ones, and the dwell period slows every switch, including the switches away from a bad choice (Section 7).
+**The fix: let the selector find out that an attack has ended.** Under the immune protocol the attack cannot be observed, so better measurement cannot help; the selector has to test. Our main contribution is randomized probing with back-off: after settling on a protocol chosen under attack, the selector occasionally runs one short epoch on the best attack-free protocol, stays if it is fast, and otherwise returns and doubles the interval. Probing changes what the attacker must do: without it, one long attack strands the selector for good and the attacker can leave; with it, the attacker must stay and attack every probe, and the moment it leaves, the selector returns. We compare with simple forgetting (a bounded replay buffer) and BFTide's dwell period [2]. Probing escapes the trap and costs nothing otherwise. Against two probe-aware attackers, the best the attacker can do is keep the selector on Prime, the best protocol under attack, by staying present and attacking every probe; forgetting does not escape, because the stale "leaving is bad" samples are never replaced by new ones, and the dwell period slows every switch, including the switches away from a bad choice (Section 7).
 
 Contributions:
 
 1. A measurement of BFTBrain's adaptation lag under a slow-leader attack and its causes.
 2. Two attacks that exploit it: an on/off attacker faster than the lag removes the benefit of adaptation, and a bait-and-stay attacker strands the selector on a slow protocol after the attack ends (−73% throughput with no further attack).
-3. Randomized probing with back-off for online protocol selection, evaluated against both attacks and the no-attack case, and compared with forgetting and a BFTide-style dwell period. [TODO: probe-aware attacker, repeats.]
+3. Randomized probing with back-off for online protocol selection, evaluated against both attacks, two probe-aware attackers and the no-attack case, and compared with forgetting and a BFTide-style dwell period. [TODO: repeats.]
 
 > [NOTE] Contribution framing agreed with the professor: (1) validation, (2) attack evaluation, (3) improvement; (3) is the main contribution.
 
@@ -163,7 +163,7 @@ BFTBrain also implements a `single` model (one model over state and action) and 
 
 ## 7 Defenses
 
-> [TODO: Phase 3] Done: probing, forgetting, dwell; matrix in 7.2. Open: time-capped epochs, probe-aware attacker, probe tuning, repeats.
+> [TODO: Phase 3] Done: probing, forgetting, dwell; matrix in 7.2. Probe-aware attackers in 7.3. Open: time-capped epochs, probe tuning, repeats.
 
 The core problem is that under the immune protocol the attack cannot be observed, so the selector cannot tell when it ends. Measuring better does not help; the selector has to test.
 
@@ -176,9 +176,9 @@ The core problem is that under the immune protocol the attack cannot be observed
 | Dropped: attack memory | A feature remembering recent slowness would keep the selector on Prime longer, making the trap worse | — | — |
 | Deprioritized: shared models | Section 6.3: under-explores or reaches the trap faster | — | — |
 
-**Why randomization matters.** With a fixed probe schedule an attacker could attack only at probe times and keep the selector stranded cheaply. With random probe times, the attacker must stay ready to attack whenever the selector runs a vulnerable protocol; if it does, staying on Prime is the correct choice (the attack is ongoing), and if it does not, the probe succeeds and the selector returns.
+**What probing changes for the attacker.** Without probing, the attacker can attack once, long enough to strand the selector, and leave. With probing, it must stay present and attack every probe; if it does, staying on Prime is the correct choice (the attack is ongoing), and if it leaves, the next probe succeeds and the selector returns. Random probe times prevent a schedule the attacker could exploit, but they do not make holding expensive: being ready costs the attacker nothing, and back-off makes probes rarer (Section 7.3).
 
-**Evaluation plan.** Systems: original BFTBrain; + forgetting; + BFTide dwell; + probing; + probing and time-capped epochs. Scenarios: (1) the trap test of 6.2 (key metric: time to return to Zyzzyva after the attack ends); (2) the on/off attack of 6.1; (3) no attack (probe overhead); (4) a probe-aware attacker that resumes the attack as soon as the selector leaves Prime.
+**Evaluation plan.** Systems: original BFTBrain; + forgetting; + BFTide dwell; + probing; + probing and time-capped epochs. Scenarios: (1) the trap test of 6.2 (key metric: time to return to Zyzzyva after the attack ends); (2) the on/off attack of 6.1; (3) no attack (probe overhead); (4) probe-aware attackers (Section 7.3).
 
 ### 7.1 First result: probing on the trap test
 
@@ -250,7 +250,30 @@ Findings:
 - **Probing is the only one that escapes the trap without a cost elsewhere.** It averages 13,908 req/s after the attack, including the 209 s it takes to notice that the attack has ended, versus ~4,800 for the original and forgetting. Under on/off attacks and without an attack it matches the original (+4%).
 - **Drift.** Throughput falls in the last minutes of every no-attack run, the original included, so the drift comes from the setup (shared CPU, growing training cost), not from any defense.
 
-> [NOTE] All single runs; differences of ~2,000 req/s or less (e.g., forgetting vs. original without an attack) are within what we have seen between repeats. [TODO: 3 repeats of the key cells; probe-aware attacker; lower probe cap.]
+> [NOTE] All single runs; differences of ~2,000 req/s or less (e.g., forgetting vs. original without an attack) are within what we have seen between repeats. [TODO: 3 repeats of the key cells; lower probe cap.]
+
+### 7.3 Probe-aware attackers
+
+The attacker knows the selected protocol and knows that the selector probes. We test two strategies, both present from 180 s to the end (2,000 s), against the original and against probing (`exp/pilot/phase3-hold.yaml`, `phase3-rebait.yaml`; `SlowProposalFault`, which also logs the attacker's cost: the time its delay was actually applied).
+
+- **Hold:** attack whenever a vulnerable protocol runs. Under Prime the delay has no effect anyway, so after the selector settles this attacker only acts during probes.
+- **Rebait:** attack until the selector has stayed on Prime for 60 s, then go quiet (letting probes succeed); once the selector has been off Prime for 60 s, attack again. Without probing this is the trap test with an attacker that leaves as soon as the trap closes; with probing it lures the selector back every time it escapes.
+
+Average throughput (req/s) after the selector first settles on Prime (780–1,980 s), and the attacker's cost after that point:
+
+| Attacker | Original | + probing | Attacker's cost after settling (original → probing) | Runs |
+| --- | --- | --- | --- | --- |
+| Trap, then leave (6.2, 7.1) | ~4,800 | 13,908 (after the attack) | 0 → 0 | `phase3-trap-quadratic-long`, `phase3-trap-probe` |
+| Rebait | 4,774 | 6,884 | 0 → ~260 s (22% of the time) | `p3-rebait-orig`, `p3-rebait-probe` |
+| Hold | ~4,800 [TODO: run] | 4,441 | 0 → ~67 s (5 failed probes) | `p3-hold-probe` |
+
+- **Rebait, original:** the selector settles on Prime after ~12 minutes of attack; the attacker goes quiet and never needs to attack again (its total cost stays at 525 s), and the selector stays on Prime to the end.
+- **Rebait, probing:** after each quiet period the next probe succeeds and the selector returns to Zyzzyva; when the attack resumes, it is back on Prime within about a minute, because the transitions it must try were all tried during the first adaptation. It was lured back 4–5 times and still averages 44% more than the original, while the attacker has to keep paying.
+- **Hold, probing:** five failed probes, rarer as the interval doubles; throughput 6% below staying on Prime. This is the attacker's best strategy against probing, and it keeps the selector on Prime, which is the best protocol while the attack lasts.
+- **Takeaway:** with probing, none of the attackers we tested pushes the selector below the best protocol under attack. The attacker cannot leave without the selector returning.
+- **A first rebait version failed** (`p3-rebait1-*`). It went quiet at *any* visit to Prime, and BFTBrain's brief exploratory visits to Prime (about one epoch a minute) kept resetting it, so it never attacked long enough to strand the selector (both systems averaged ~9,500–12,000). To strand the selector, an attacker must keep attacking until the selector has truly settled.
+
+> [NOTE] Single runs. The hold/original cell uses the long trap run; a dedicated run is queued.
 
 ## 8 Related work
 
@@ -272,7 +295,7 @@ Findings:
 
 - Single machine: no real network delay and shared CPU.
 - Pilot and Phase 3 results are single runs.
-- Time-capped epochs and a probe-aware attacker are not yet evaluated.
+- Time-capped epochs are not yet evaluated; only two probe-aware strategies were tested.
 - View change disabled in BFTBrain; delay bound stands in for it.
 - Prime's immunity is idealized in BFTBrain (fault fully disabled).
 

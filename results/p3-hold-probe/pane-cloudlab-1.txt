@@ -1,0 +1,1843 @@
+sode time = 2.1777577s, overall time = 1815.798560589552s , time-ms = 1796057825
+000
+{0} nextProtocol = prime
+{0} processCheckpoints, checkpointNum:  858
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  858
+{0} Update last stable checkpoint to  858
+{0} processCheckpoints, checkpointNum:  858
+11:57:05.215  Sending benchmark results to server.
+11:57:05.215  -- Node 0
+block-execute   	avg: 80.11ms, max: 109.47ms, count: 1400
+current-episode 	value: 859
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 859049
+message-process 	avg: 12.12ms, max: 50.38ms, count: 22652
+proposal (since-start)	count: 862296
+request-queue   	avg: 19.04ms, max: 50.51ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 859, reportSequence=859500
+notify learning agent for episode 859, exchangeSequence=859600
+epoch: 859, received next protocol: prime
+[EPISODE REPORT] episode 859: protocol = prime , throughput = 4626.23req/s , epi
+sode time = 2.161587s, overall time = 1817.9601475894451s , time-ms = 1796057827
+162
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  859
+{0} processCheckpoints, checkpointNum:  859
+{0} Update last stable checkpoint to  859
+{0} processCheckpoints, checkpointNum:  859
+11:57:08.221  Sending benchmark results to server.
+11:57:08.221  -- Node 0
+block-execute   	avg: 83.09ms, max: 109.54ms, count: 1400
+current-episode 	value: 860
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 860449
+message-process 	avg: 11.38ms, max: 48.47ms, count: 22652
+proposal (since-start)	count: 863696
+request-queue   	avg: 18.07ms, max: 51.29ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 860, reportSequence=860500
+notify learning agent for episode 860, exchangeSequence=860600
+epoch: 860, received next protocol: prime
+[EPISODE REPORT] episode 860: protocol = prime , throughput = 4622.36req/s , epi
+sode time = 2.1633985s, overall time = 1820.1235460937023s , time-ms = 179605782
+9325
+{0} nextProtocol = prime
+{0} processCheckpoints, checkpointNum:  860
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  860
+{0} Update last stable checkpoint to  860
+{0} processCheckpoints, checkpointNum:  860
+sending report for episode 861, reportSequence=861500
+notify learning agent for episode 861, exchangeSequence=861600
+epoch: 861, received next protocol: prime
+11:57:11.231  Sending benchmark results to server.
+11:57:11.231  -- Node 0
+block-execute   	avg: 81.63ms, max: 110.77ms, count: 1400
+current-episode 	value: 861
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 861849
+message-process 	avg: 11.95ms, max: 44.71ms, count: 22400
+proposal (since-start)	count: 865096
+request-queue   	avg: 18.99ms, max: 44.82ms
+slow-path       	ratio: 0.00
+
+
+[EPISODE REPORT] episode 861: protocol = prime , throughput = 4602.44req/s , epi
+sode time = 2.17276s, overall time = 1822.296306103468s , time-ms = 179605783149
+8
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  861
+{0} processCheckpoints, checkpointNum:  861
+{0} Update last stable checkpoint to  861
+{0} processCheckpoints, checkpointNum:  861
+sending report for episode 862, reportSequence=862500
+notify learning agent for episode 862, exchangeSequence=862600
+epoch: 862, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  862
+{0} processCheckpoints, checkpointNum:  862
+{0} Update last stable checkpoint to  862
+{0} processCheckpoints, checkpointNum:  862
+[EPISODE REPORT] episode 862: protocol = prime , throughput = 4625.97req/s , epi
+sode time = 2.1617086s, overall time = 1824.4580146968365s , time-ms = 179605783
+3660
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+11:57:14.241  Sending benchmark results to server.
+11:57:14.241  -- Node 0
+block-execute   	avg: 82.17ms, max: 111.63ms, count: 1400
+current-episode 	value: 863
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 863249
+message-process 	avg: 12.10ms, max: 48.60ms, count: 22182
+proposal (since-start)	count: 866481
+request-queue   	avg: 19.28ms, max: 48.77ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 863, reportSequence=863500
+notify learning agent for episode 863, exchangeSequence=863600
+epoch: 863, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  863
+[EPISODE REPORT] episode 863: protocol = prime , throughput = 4605.42req/s , epi
+sode time = 2.1713562s, overall time = 1826.6293708980083s , time-ms = 179605783
+5832
+{0} processCheckpoints, checkpointNum:  863
+{0} Update last stable checkpoint to  863
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  863
+sending report for episode 864, reportSequence=864500
+notify learning agent for episode 864, exchangeSequence=864600
+11:57:17.242  Sending benchmark results to server.
+11:57:17.244  -- Node 0
+block-execute   	avg: 81.95ms, max: 109.22ms, count: 1350
+current-episode 	value: 864
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 864649
+message-process 	avg: 12.13ms, max: 48.69ms, count: 22565
+proposal (since-start)	count: 867867
+request-queue   	avg: 19.19ms, max: 48.83ms
+slow-path       	ratio: 0.00
+
+
+epoch: 864, received next protocol: prime
+[EPISODE REPORT] episode 864: protocol = prime , throughput = 4662.18req/s , epi
+sode time = 2.144921s, overall time = 1828.7742919623852s , time-ms = 1796057837
+977
+{0} processCheckpoints, checkpointNum:  864
+{0} processCheckpoints, checkpointNum:  864
+{0} Update last stable checkpoint to  864
+{0} processCheckpoints, checkpointNum:  864
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+sending report for episode 865, reportSequence=865500
+notify learning agent for episode 865, exchangeSequence=865600
+epoch: 865, received next protocol: prime
+[EPISODE REPORT] episode 865: protocol = prime , throughput = 4673.15req/s , epi
+sode time = 2.1398823s, overall time = 1830.9141742885113s , time-ms = 179605784
+0117
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  865
+{0} processCheckpoints, checkpointNum:  865
+{0} Update last stable checkpoint to  865
+{0} processCheckpoints, checkpointNum:  865
+11:57:20.254  Sending benchmark results to server.
+11:57:20.254  -- Node 0
+block-execute   	avg: 80.89ms, max: 109.23ms, count: 1400
+current-episode 	value: 866
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 866049
+message-process 	avg: 12.42ms, max: 51.45ms, count: 22582
+proposal (since-start)	count: 869273
+request-queue   	avg: 19.55ms, max: 52.42ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 866, reportSequence=866500
+notify learning agent for episode 866, exchangeSequence=866600
+epoch: 866, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  866
+{0} processCheckpoints, checkpointNum:  866
+{0} Update last stable checkpoint to  866
+[EPISODE REPORT] episode 866: protocol = prime , throughput = 4685.29req/s , epi
+sode time = 2.134338s, overall time = 1833.0485121905804s , time-ms = 1796057842
+252
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  866
+{0} [ATTACK COST] time-ms=1796057842337 effective-ms=641574
+11:57:23.255  Sending benchmark results to server.
+11:57:23.256  -- Node 0
+block-execute   	avg: 80.72ms, max: 109.42ms, count: 1400
+current-episode 	value: 867
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 867449
+message-process 	avg: 12.04ms, max: 41.78ms, count: 22604
+proposal (since-start)	count: 870694
+request-queue   	avg: 19.07ms, max: 42.73ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 867, reportSequence=867500
+notify learning agent for episode 867, exchangeSequence=867600
+epoch: 867, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  867
+{0} processCheckpoints, checkpointNum:  867
+{0} Update last stable checkpoint to  867
+{0} processCheckpoints, checkpointNum:  867
+[EPISODE REPORT] episode 867: protocol = prime , throughput = 4667.79req/s , epi
+sode time = 2.1423433s, overall time = 1835.19085547328s , time-ms = 17960578443
+94
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+sending report for episode 868, reportSequence=868500
+notify learning agent for episode 868, exchangeSequence=868600
+epoch: 868, received next protocol: prime
+11:57:26.258  Sending benchmark results to server.
+11:57:26.259  -- Node 0
+block-execute   	avg: 80.99ms, max: 109.03ms, count: 1400
+current-episode 	value: 868
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 868849
+message-process 	avg: 12.36ms, max: 56.34ms, count: 22676
+proposal (since-start)	count: 872079
+request-queue   	avg: 19.68ms, max: 56.48ms
+slow-path       	ratio: 0.00
+
+
+{0} processCheckpoints, checkpointNum:  868
+{0} processCheckpoints, checkpointNum:  868
+{0} Update last stable checkpoint to  868
+{0} processCheckpoints, checkpointNum:  868
+[EPISODE REPORT] episode 868: protocol = prime , throughput = 4654.58req/s , epi
+sode time = 2.1484196s, overall time = 1837.3392750918865s , time-ms = 179605784
+6543
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+sending report for episode 869, reportSequence=869500
+notify learning agent for episode 869, exchangeSequence=869600
+epoch: 869, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  869
+{0} processCheckpoints, checkpointNum:  869
+{0} Update last stable checkpoint to  869
+{0} processCheckpoints, checkpointNum:  869
+[EPISODE REPORT] episode 869: protocol = prime , throughput = 4674.71req/s , epi
+sode time = 2.139172s, overall time = 1839.4784471690655s , time-ms = 1796057848
+682
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+11:57:29.263  Sending benchmark results to server.
+11:57:29.263  -- Node 0
+block-execute   	avg: 81.12ms, max: 109.35ms, count: 1400
+current-episode 	value: 870
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 870249
+message-process 	avg: 11.69ms, max: 45.20ms, count: 22746
+proposal (since-start)	count: 873496
+request-queue   	avg: 18.49ms, max: 45.36ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 870, reportSequence=870500
+notify learning agent for episode 870, exchangeSequence=870600
+epoch: 870, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  870
+{0} processCheckpoints, checkpointNum:  870
+{0} Update last stable checkpoint to  870
+[EPISODE REPORT] episode 870: protocol = prime , throughput = 4673.58req/s , epi
+sode time = 2.1396878s, overall time = 1841.618134945631s , time-ms = 1796057850
+822
+{0} nextProtocol = prime
+{0} processCheckpoints, checkpointNum:  870
+leader mode set to be stable for the next episode
+sending report for episode 871, reportSequence=871500
+notify learning agent for episode 871, exchangeSequence=871600
+epoch: 871, received next protocol: prime
+11:57:32.268  Sending benchmark results to server.
+11:57:32.268  -- Node 0
+block-execute   	avg: 81.98ms, max: 109.48ms, count: 1400
+current-episode 	value: 871
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 871649
+message-process 	avg: 11.52ms, max: 39.34ms, count: 22649
+proposal (since-start)	count: 874868
+request-queue   	avg: 18.31ms, max: 39.82ms
+slow-path       	ratio: 0.00
+
+
+[EPISODE REPORT] episode 871: protocol = prime , throughput = 4647.75req/s , epi
+sode time = 2.1515777s, overall time = 1843.7697126567364s , time-ms = 179605785
+2974
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  871
+{0} processCheckpoints, checkpointNum:  871
+{0} Update last stable checkpoint to  871
+{0} processCheckpoints, checkpointNum:  871
+sending report for episode 872, reportSequence=872500
+notify learning agent for episode 872, exchangeSequence=872600
+epoch: 872, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  872
+{0} processCheckpoints, checkpointNum:  872
+{0} Update last stable checkpoint to  872
+{0} processCheckpoints, checkpointNum:  872
+[EPISODE REPORT] episode 872: protocol = prime , throughput = 4625.05req/s , epi
+sode time = 2.162139s, overall time = 1845.9318515956402s , time-ms = 1796057855
+136
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+11:57:35.274  Sending benchmark results to server.
+11:57:35.275  -- Node 0
+block-execute   	avg: 80.20ms, max: 109.19ms, count: 1400
+current-episode 	value: 873
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 873049
+message-process 	avg: 12.43ms, max: 61.40ms, count: 22523
+proposal (since-start)	count: 876278
+request-queue   	avg: 19.71ms, max: 61.66ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 873, reportSequence=873500
+notify learning agent for episode 873, exchangeSequence=873600
+epoch: 873, received next protocol: prime
+[EPISODE REPORT] episode 873: protocol = prime , throughput = 4628.58req/s , epi
+sode time = 2.16049s, overall time = 1848.092341631651s , time-ms = 179605785729
+7
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  873
+{0} processCheckpoints, checkpointNum:  873
+{0} Update last stable checkpoint to  873
+{0} processCheckpoints, checkpointNum:  873
+11:57:38.283  Sending benchmark results to server.
+11:57:38.284  -- Node 0
+block-execute   	avg: 80.31ms, max: 109.10ms, count: 1400
+current-episode 	value: 874
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 874449
+message-process 	avg: 12.51ms, max: 56.38ms, count: 22643
+proposal (since-start)	count: 877671
+request-queue   	avg: 20.08ms, max: 56.48ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 874, reportSequence=874500
+notify learning agent for episode 874, exchangeSequence=874600
+epoch: 874, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  874
+{0} processCheckpoints, checkpointNum:  874
+{0} Update last stable checkpoint to  874
+{0} processCheckpoints, checkpointNum:  874
+[EPISODE REPORT] episode 874: protocol = prime , throughput = 4677.47req/s , epi
+sode time = 2.1379082s, overall time = 1850.230249851942s , time-ms = 1796057859
+435
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+sending report for episode 875, reportSequence=875500
+notify learning agent for episode 875, exchangeSequence=875600
+epoch: 875, received next protocol: prime
+11:57:41.294  Sending benchmark results to server.
+11:57:41.294  -- Node 0
+block-execute   	avg: 82.83ms, max: 110.00ms, count: 1400
+current-episode 	value: 875
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 875849
+message-process 	avg: 11.67ms, max: 44.34ms, count: 22118
+proposal (since-start)	count: 879059
+request-queue   	avg: 18.44ms, max: 46.02ms
+slow-path       	ratio: 0.00
+
+
+{0} processCheckpoints, checkpointNum:  875
+{0} processCheckpoints, checkpointNum:  875
+[EPISODE REPORT] episode 875: protocol = prime , throughput = 4621.02req/s , epi
+sode time = 2.1640222s, overall time = 1852.3942720592022s , time-ms = 179605786
+1599
+{0} Update last stable checkpoint to  875
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  875
+sending report for episode 876, reportSequence=876500
+notify learning agent for episode 876, exchangeSequence=876600
+epoch: 876, received next protocol: prime
+[EPISODE REPORT] episode 876: protocol = prime , throughput = 4618.84req/s , epi
+sode time = 2.1650457s, overall time = 1854.5593177974224s , time-ms = 179605786
+3764
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  876
+{0} processCheckpoints, checkpointNum:  876
+{0} Update last stable checkpoint to  876
+{0} processCheckpoints, checkpointNum:  876
+11:57:44.300  Sending benchmark results to server.
+11:57:44.301  -- Node 0
+block-execute   	avg: 81.25ms, max: 109.09ms, count: 1350
+current-episode 	value: 877
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 877199
+message-process 	avg: 12.28ms, max: 53.77ms, count: 22521
+proposal (since-start)	count: 880446
+request-queue   	avg: 19.35ms, max: 53.80ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 877, reportSequence=877500
+notify learning agent for episode 877, exchangeSequence=877600
+epoch: 877, received next protocol: prime
+[EPISODE REPORT] episode 877: protocol = prime , throughput = 4590.58req/s , epi
+sode time = 2.1783721s, overall time = 1856.7376899421215s , time-ms = 179605786
+5943
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  877
+{0} processCheckpoints, checkpointNum:  877
+{0} Update last stable checkpoint to  877
+{0} processCheckpoints, checkpointNum:  877
+sending report for episode 878, reportSequence=878500
+11:57:47.302  Sending benchmark results to server.
+11:57:47.302  -- Node 0
+block-execute   	avg: 81.10ms, max: 110.53ms, count: 1400
+current-episode 	value: 878
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 878599
+message-process 	avg: 12.63ms, max: 46.11ms, count: 22649
+proposal (since-start)	count: 881846
+request-queue   	avg: 19.88ms, max: 46.30ms
+slow-path       	ratio: 0.00
+
+
+notify learning agent for episode 878, exchangeSequence=878600
+epoch: 878, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  878
+{0} processCheckpoints, checkpointNum:  878
+{0} Update last stable checkpoint to  878
+[EPISODE REPORT] episode 878: protocol = prime , throughput = 4681.85req/s , epi
+sode time = 2.1359065s, overall time = 1858.8735964000225s , time-ms = 179605786
+8079
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  878
+sending report for episode 879, reportSequence=879500
+notify learning agent for episode 879, exchangeSequence=879600
+epoch: 879, received next protocol: prime
+[EPISODE REPORT] episode 879: protocol = prime , throughput = 4582.26req/s , epi
+sode time = 2.1823297s, overall time = 1861.055926054716s , time-ms = 1796057870
+261
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  879
+{0} processCheckpoints, checkpointNum:  879
+{0} Update last stable checkpoint to  879
+{0} processCheckpoints, checkpointNum:  879
+11:57:50.306  Sending benchmark results to server.
+11:57:50.306  -- Node 0
+block-execute   	avg: 82.38ms, max: 109.57ms, count: 1400
+current-episode 	value: 880
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 879999
+message-process 	avg: 11.98ms, max: 50.98ms, count: 22527
+proposal (since-start)	count: 883243
+request-queue   	avg: 18.86ms, max: 51.16ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 880, reportSequence=880500
+notify learning agent for episode 880, exchangeSequence=880600
+epoch: 880, received next protocol: prime
+[EPISODE REPORT] episode 880: protocol = prime , throughput = 4682.67req/s , epi
+sode time = 2.135534s, overall time = 1863.1914601027966s , time-ms = 1796057872
+397
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  880
+{0} processCheckpoints, checkpointNum:  880
+{0} Update last stable checkpoint to  880
+{0} processCheckpoints, checkpointNum:  880
+{0} [ATTACK COST] time-ms=1796057872404 effective-ms=641574
+11:57:53.314  Sending benchmark results to server.
+11:57:53.314  -- Node 0
+block-execute   	avg: 80.18ms, max: 109.41ms, count: 1400
+current-episode 	value: 881
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 881399
+message-process 	avg: 12.43ms, max: 52.80ms, count: 22416
+proposal (since-start)	count: 884646
+request-queue   	avg: 19.67ms, max: 52.92ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 881, reportSequence=881500
+notify learning agent for episode 881, exchangeSequence=881600
+epoch: 881, received next protocol: prime
+[EPISODE REPORT] episode 881: protocol = prime , throughput = 4674.58req/s , epi
+sode time = 2.139232s, overall time = 1865.3306920230389s , time-ms = 1796057874
+536
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  881
+{0} processCheckpoints, checkpointNum:  881
+{0} Update last stable checkpoint to  881
+{0} processCheckpoints, checkpointNum:  881
+sending report for episode 882, reportSequence=882500
+notify learning agent for episode 882, exchangeSequence=882600
+epoch: 882, received next protocol: prime
+11:57:56.320  Sending benchmark results to server.
+11:57:56.320  -- Node 0
+block-execute   	avg: 81.84ms, max: 112.95ms, count: 1400
+current-episode 	value: 882
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 882799
+message-process 	avg: 12.27ms, max: 51.73ms, count: 22301
+proposal (since-start)	count: 886046
+request-queue   	avg: 19.58ms, max: 51.84ms
+slow-path       	ratio: 0.00
+
+
+{0} processCheckpoints, checkpointNum:  882
+[EPISODE REPORT] episode 882: protocol = prime , throughput = 4688.05req/s , epi
+sode time = 2.133082s, overall time = 1867.4637739360332s , time-ms = 1796057876
+669
+{0} nextProtocol = prime
+{0} processCheckpoints, checkpointNum:  882
+{0} Update last stable checkpoint to  882
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  882
+sending report for episode 883, reportSequence=883500
+notify learning agent for episode 883, exchangeSequence=883600
+epoch: 883, received next protocol: prime
+[EPISODE REPORT] episode 883: protocol = prime , throughput = 4636.11req/s , epi
+sode time = 2.156983s, overall time = 1869.6207568347454s , time-ms = 1796057878
+826
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  883
+{0} processCheckpoints, checkpointNum:  883
+{0} Update last stable checkpoint to  883
+{0} processCheckpoints, checkpointNum:  883
+11:57:59.329  Sending benchmark results to server.
+11:57:59.329  -- Node 0
+block-execute   	avg: 79.76ms, max: 109.03ms, count: 1400
+current-episode 	value: 884
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 884199
+message-process 	avg: 12.41ms, max: 48.74ms, count: 22813
+proposal (since-start)	count: 887446
+request-queue   	avg: 19.77ms, max: 48.95ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 884, reportSequence=884500
+notify learning agent for episode 884, exchangeSequence=884600
+epoch: 884, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  884
+{0} processCheckpoints, checkpointNum:  884
+{0} Update last stable checkpoint to  884
+{0} processCheckpoints, checkpointNum:  884
+[EPISODE REPORT] episode 884: protocol = prime , throughput = 4638.60req/s , epi
+sode time = 2.1558225s, overall time = 1871.776579350233s , time-ms = 1796057880
+982
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+sending report for episode 885, reportSequence=885500
+11:58:02.339  Sending benchmark results to server.
+11:58:02.339  -- Node 0
+block-execute   	avg: 80.12ms, max: 109.07ms, count: 1400
+current-episode 	value: 885
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 885599
+message-process 	avg: 12.45ms, max: 56.48ms, count: 22740
+proposal (since-start)	count: 888846
+request-queue   	avg: 19.37ms, max: 56.61ms
+slow-path       	ratio: 0.00
+
+
+notify learning agent for episode 885, exchangeSequence=885600
+epoch: 885, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  885
+[EPISODE REPORT] episode 885: protocol = prime , throughput = 4601.37req/s , epi
+sode time = 2.173264s, overall time = 1873.949843376875s , time-ms = 17960578831
+56
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  885
+{0} Update last stable checkpoint to  885
+{0} processCheckpoints, checkpointNum:  885
+sending report for episode 886, reportSequence=886500
+notify learning agent for episode 886, exchangeSequence=886600
+epoch: 886, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  886
+[EPISODE REPORT] episode 886: protocol = prime , throughput = 4660.40req/s , epi
+sode time = 2.145738s, overall time = 1876.0955812633038s , time-ms = 1796057885
+302
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  886
+{0} Update last stable checkpoint to  886
+{0} processCheckpoints, checkpointNum:  886
+11:58:05.347  Sending benchmark results to server.
+11:58:05.349  -- Node 0
+block-execute   	avg: 81.67ms, max: 112.73ms, count: 1350
+current-episode 	value: 887
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 886999
+message-process 	avg: 12.21ms, max: 49.99ms, count: 22306
+proposal (since-start)	count: 890243
+request-queue   	avg: 19.38ms, max: 50.15ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 887, reportSequence=887500
+notify learning agent for episode 887, exchangeSequence=887600
+epoch: 887, received next protocol: prime
+[EPISODE REPORT] episode 887: protocol = prime , throughput = 4652.17req/s , epi
+sode time = 2.1495323s, overall time = 1878.245113581419s , time-ms = 1796057887
+451
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  887
+{0} processCheckpoints, checkpointNum:  887
+{0} Update last stable checkpoint to  887
+{0} processCheckpoints, checkpointNum:  887
+11:58:08.353  Sending benchmark results to server.
+11:58:08.353  -- Node 0
+block-execute   	avg: 81.29ms, max: 109.13ms, count: 1400
+current-episode 	value: 888
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 888399
+message-process 	avg: 12.13ms, max: 46.93ms, count: 22652
+proposal (since-start)	count: 891646
+request-queue   	avg: 19.30ms, max: 47.00ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 888, reportSequence=888500
+notify learning agent for episode 888, exchangeSequence=888600
+epoch: 888, received next protocol: prime
+[EPISODE REPORT] episode 888: protocol = prime , throughput = 4437.79req/s , epi
+sode time = 2.2533722s, overall time = 1880.4984857738018s , time-ms = 179605788
+9705
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  888
+{0} processCheckpoints, checkpointNum:  888
+{0} Update last stable checkpoint to  888
+{0} processCheckpoints, checkpointNum:  888
+sending report for episode 889, reportSequence=889500
+notify learning agent for episode 889, exchangeSequence=889600
+epoch: 889, received next protocol: prime
+11:58:11.363  Sending benchmark results to server.
+11:58:11.364  -- Node 0
+block-execute   	avg: 81.44ms, max: 109.25ms, count: 1400
+current-episode 	value: 889
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 889749
+message-process 	avg: 12.51ms, max: 58.78ms, count: 22652
+proposal (since-start)	count: 892985
+request-queue   	avg: 19.71ms, max: 58.92ms
+slow-path       	ratio: 0.00
+
+
+{0} processCheckpoints, checkpointNum:  889
+{0} processCheckpoints, checkpointNum:  889
+{0} Update last stable checkpoint to  889
+[EPISODE REPORT] episode 889: protocol = prime , throughput = 4644.28req/s , epi
+sode time = 2.153186s, overall time = 1882.6516718566418s , time-ms = 1796057891
+858
+{0} nextProtocol = prime
+{0} processCheckpoints, checkpointNum:  889
+leader mode set to be stable for the next episode
+sending report for episode 890, reportSequence=890500
+notify learning agent for episode 890, exchangeSequence=890600
+epoch: 890, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  890
+{0} processCheckpoints, checkpointNum:  890
+{0} Update last stable checkpoint to  890
+{0} processCheckpoints, checkpointNum:  890
+[EPISODE REPORT] episode 890: protocol = prime , throughput = 4656.35req/s , epi
+sode time = 2.1476066s, overall time = 1884.7992784678936s , time-ms = 179605789
+4006
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+11:58:14.367  Sending benchmark results to server.
+11:58:14.368  -- Node 0
+block-execute   	avg: 81.20ms, max: 125.32ms, count: 1350
+current-episode 	value: 891
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 891149
+message-process 	avg: 12.62ms, max: 69.51ms, count: 21462
+proposal (since-start)	count: 894386
+request-queue   	avg: 19.82ms, max: 140.83ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 891, reportSequence=891500
+notify learning agent for episode 891, exchangeSequence=891600
+epoch: 891, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  891
+{0} processCheckpoints, checkpointNum:  891
+{0} Update last stable checkpoint to  891
+{0} processCheckpoints, checkpointNum:  891
+[EPISODE REPORT] episode 891: protocol = prime , throughput = 4653.42req/s , epi
+sode time = 2.1489563s, overall time = 1886.9482347667217s , time-ms = 179605789
+6155
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+sending report for episode 892, reportSequence=892500
+11:58:17.378  Sending benchmark results to server.
+11:58:17.378  -- Node 0
+block-execute   	avg: 80.08ms, max: 108.93ms, count: 1400
+current-episode 	value: 892
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 892549
+message-process 	avg: 12.90ms, max: 77.89ms, count: 22993
+proposal (since-start)	count: 895777
+request-queue   	avg: 20.09ms, max: 78.11ms
+slow-path       	ratio: 0.00
+
+
+notify learning agent for episode 892, exchangeSequence=892600
+epoch: 892, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  892
+{0} processCheckpoints, checkpointNum:  892
+{0} Update last stable checkpoint to  892
+[EPISODE REPORT] episode 892: protocol = prime , throughput = 4640.92req/s , epi
+sode time = 2.154743s, overall time = 1889.1029777228832s , time-ms = 1796057898
+310
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  892
+sending report for episode 893, reportSequence=893500
+notify learning agent for episode 893, exchangeSequence=893600
+epoch: 893, received next protocol: prime
+11:58:20.385  Sending benchmark results to server.
+11:58:20.387  -- Node 0
+block-execute   	avg: 81.36ms, max: 112.51ms, count: 1400
+current-episode 	value: 893
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 893949
+message-process 	avg: 11.90ms, max: 42.29ms, count: 22462
+proposal (since-start)	count: 897192
+request-queue   	avg: 19.03ms, max: 42.44ms
+slow-path       	ratio: 0.00
+
+
+{0} processCheckpoints, checkpointNum:  893
+{0} processCheckpoints, checkpointNum:  893
+{0} Update last stable checkpoint to  893
+{0} processCheckpoints, checkpointNum:  893
+[EPISODE REPORT] episode 893: protocol = prime , throughput = 4656.46req/s , epi
+sode time = 2.147552s, overall time = 1891.2505297362804s , time-ms = 1796057900
+458
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+sending report for episode 894, reportSequence=894500
+notify learning agent for episode 894, exchangeSequence=894600
+epoch: 894, received next protocol: prime
+{0} [ATTACK COST] time-ms=1796057902510 effective-ms=641574
+[EPISODE REPORT] episode 894: protocol = prime , throughput = 4650.68req/s , epi
+sode time = 2.1502218s, overall time = 1893.4007515609264s , time-ms = 179605790
+2608
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  894
+{0} processCheckpoints, checkpointNum:  894
+{0} Update last stable checkpoint to  894
+{0} processCheckpoints, checkpointNum:  894
+11:58:23.397  Sending benchmark results to server.
+11:58:23.397  -- Node 0
+block-execute   	avg: 80.90ms, max: 111.25ms, count: 1400
+current-episode 	value: 895
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 895349
+message-process 	avg: 12.22ms, max: 47.16ms, count: 22528
+proposal (since-start)	count: 898585
+request-queue   	avg: 19.43ms, max: 48.90ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 895, reportSequence=895500
+notify learning agent for episode 895, exchangeSequence=895600
+epoch: 895, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  895
+{0} processCheckpoints, checkpointNum:  895
+{0} Update last stable checkpoint to  895
+[EPISODE REPORT] episode 895: protocol = prime , throughput = 4693.52req/s , epi
+sode time = 2.1305983s, overall time = 1895.5313498675823s , time-ms = 179605790
+4739
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  895
+sending report for episode 896, reportSequence=896500
+notify learning agent for episode 896, exchangeSequence=896600
+epoch: 896, received next protocol: prime
+11:58:26.405  Sending benchmark results to server.
+11:58:26.407  -- Node 0
+block-execute   	avg: 80.61ms, max: 111.44ms, count: 1400
+current-episode 	value: 896
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 896749
+message-process 	avg: 12.67ms, max: 66.26ms, count: 22679
+proposal (since-start)	count: 899982
+request-queue   	avg: 20.15ms, max: 66.30ms
+slow-path       	ratio: 0.00
+
+
+{0} processCheckpoints, checkpointNum:  896
+{0} processCheckpoints, checkpointNum:  896
+{0} Update last stable checkpoint to  896
+{0} processCheckpoints, checkpointNum:  896
+[EPISODE REPORT] episode 896: protocol = prime , throughput = 4620.93req/s , epi
+sode time = 2.1640677s, overall time = 1897.695417612791s , time-ms = 1796057906
+903
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+sending report for episode 897, reportSequence=897500
+notify learning agent for episode 897, exchangeSequence=897600
+epoch: 897, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  897
+{0} processCheckpoints, checkpointNum:  897
+{0} Update last stable checkpoint to  897
+{0} processCheckpoints, checkpointNum:  897
+[EPISODE REPORT] episode 897: protocol = prime , throughput = 4638.49req/s , epi
+sode time = 2.155872s, overall time = 1899.8512897193432s , time-ms = 1796057909
+059
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+11:58:29.415  Sending benchmark results to server.
+11:58:29.416  -- Node 0
+block-execute   	avg: 80.71ms, max: 109.64ms, count: 1400
+current-episode 	value: 898
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 898149
+message-process 	avg: 11.82ms, max: 47.86ms, count: 22800
+proposal (since-start)	count: 901384
+request-queue   	avg: 18.62ms, max: 47.90ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 898, reportSequence=898500
+notify learning agent for episode 898, exchangeSequence=898600
+epoch: 898, received next protocol: prime
+[EPISODE REPORT] episode 898: protocol = prime , throughput = 4657.30req/s , epi
+sode time = 2.1471648s, overall time = 1901.998454540968s , time-ms = 1796057911
+206
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  898
+{0} processCheckpoints, checkpointNum:  898
+{0} Update last stable checkpoint to  898
+{0} processCheckpoints, checkpointNum:  898
+sending report for episode 899, reportSequence=899500
+11:58:32.424  Sending benchmark results to server.
+11:58:32.424  -- Node 0
+block-execute   	avg: 81.91ms, max: 110.03ms, count: 1356
+current-episode 	value: 899
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 899549
+message-process 	avg: 12.35ms, max: 50.42ms, count: 22039
+proposal (since-start)	count: 902796
+request-queue   	avg: 19.66ms, max: 50.58ms
+slow-path       	ratio: 0.00
+
+
+notify learning agent for episode 899, exchangeSequence=899600
+epoch: 899, received next protocol: prime
+[EPISODE REPORT] episode 899: protocol = prime , throughput = 4652.43req/s , epi
+sode time = 2.1494133s, overall time = 1904.1478678882122s , time-ms = 179605791
+3356
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  899
+{0} processCheckpoints, checkpointNum:  899
+{0} Update last stable checkpoint to  899
+{0} processCheckpoints, checkpointNum:  899
+sending report for episode 900, reportSequence=900500
+notify learning agent for episode 900, exchangeSequence=900600
+epoch: 900, received next protocol: prime
+11:58:35.434  Sending benchmark results to server.
+11:58:35.435  -- Node 0
+block-execute   	avg: 81.32ms, max: 109.00ms, count: 1394
+current-episode 	value: 900
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 900949
+message-process 	avg: 11.99ms, max: 43.44ms, count: 22644
+proposal (since-start)	count: 904157
+request-queue   	avg: 18.92ms, max: 43.69ms
+slow-path       	ratio: 0.00
+
+
+[EPISODE REPORT] episode 900: protocol = prime , throughput = 4617.26req/s , epi
+sode time = 2.1657858s, overall time = 1906.313653677702s , time-ms = 1796057915
+521
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  900
+{0} processCheckpoints, checkpointNum:  900
+{0} Update last stable checkpoint to  900
+{0} processCheckpoints, checkpointNum:  900
+sending report for episode 901, reportSequence=901500
+notify learning agent for episode 901, exchangeSequence=901600
+epoch: 901, received next protocol: prime
+[EPISODE REPORT] episode 901: protocol = prime , throughput = 4678.75req/s , epi
+sode time = 2.1373253s, overall time = 1908.4509789645672s , time-ms = 179605791
+7659
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  901
+{0} processCheckpoints, checkpointNum:  901
+{0} Update last stable checkpoint to  901
+{0} processCheckpoints, checkpointNum:  901
+11:58:38.444  Sending benchmark results to server.
+11:58:38.446  -- Node 0
+block-execute   	avg: 81.29ms, max: 109.06ms, count: 1400
+current-episode 	value: 902
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 902349
+message-process 	avg: 12.31ms, max: 50.52ms, count: 22652
+proposal (since-start)	count: 905572
+request-queue   	avg: 19.39ms, max: 54.86ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 902, reportSequence=902500
+notify learning agent for episode 902, exchangeSequence=902600
+epoch: 902, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  902
+{0} processCheckpoints, checkpointNum:  902
+{0} Update last stable checkpoint to  902
+{0} processCheckpoints, checkpointNum:  902
+[EPISODE REPORT] episode 902: protocol = prime , throughput = 4654.86req/s , epi
+sode time = 2.148291s, overall time = 1910.5992700755596s , time-ms = 1796057919
+807
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+sending report for episode 903, reportSequence=903500
+notify learning agent for episode 903, exchangeSequence=903600
+epoch: 903, received next protocol: prime
+11:58:41.454  Sending benchmark results to server.
+11:58:41.454  -- Node 0
+block-execute   	avg: 80.55ms, max: 109.08ms, count: 1400
+current-episode 	value: 903
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 903749
+message-process 	avg: 12.47ms, max: 50.05ms, count: 22652
+proposal (since-start)	count: 906961
+request-queue   	avg: 19.58ms, max: 50.14ms
+slow-path       	ratio: 0.00
+
+
+{0} processCheckpoints, checkpointNum:  903
+{0} processCheckpoints, checkpointNum:  903
+{0} Update last stable checkpoint to  903
+[EPISODE REPORT] episode 903: protocol = prime , throughput = 4611.52req/s , epi
+sode time = 2.1684833s, overall time = 1912.7677533328533s , time-ms = 179605792
+1976
+{0} processCheckpoints, checkpointNum:  903
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+sending report for episode 904, reportSequence=904500
+notify learning agent for episode 904, exchangeSequence=904600
+epoch: 904, received next protocol: prime
+[EPISODE REPORT] episode 904: protocol = prime , throughput = 4643.26req/s , epi
+sode time = 2.1536608s, overall time = 1914.9214141070843s , time-ms = 179605792
+4130
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  904
+{0} processCheckpoints, checkpointNum:  904
+{0} Update last stable checkpoint to  904
+{0} processCheckpoints, checkpointNum:  904
+11:58:44.466  Sending benchmark results to server.
+11:58:44.466  -- Node 0
+block-execute   	avg: 80.53ms, max: 109.13ms, count: 1400
+current-episode 	value: 905
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 905149
+message-process 	avg: 12.52ms, max: 60.79ms, count: 22652
+proposal (since-start)	count: 908357
+request-queue   	avg: 19.61ms, max: 60.94ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 905, reportSequence=905500
+notify learning agent for episode 905, exchangeSequence=905600
+epoch: 905, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  905
+{0} processCheckpoints, checkpointNum:  905
+{0} Update last stable checkpoint to  905
+[EPISODE REPORT] episode 905: protocol = prime , throughput = 4641.72req/s , epi
+sode time = 2.1543734s, overall time = 1917.0757875144482s , time-ms = 179605792
+6284
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  905
+sending report for episode 906, reportSequence=906500
+11:58:47.476  Sending benchmark results to server.
+11:58:47.478  -- Node 0
+block-execute   	avg: 81.37ms, max: 110.13ms, count: 1400
+current-episode 	value: 906
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 906549
+message-process 	avg: 12.81ms, max: 54.97ms, count: 22127
+proposal (since-start)	count: 909752
+request-queue   	avg: 20.04ms, max: 55.06ms
+slow-path       	ratio: 0.00
+
+
+notify learning agent for episode 906, exchangeSequence=906600
+epoch: 906, received next protocol: prime
+[EPISODE REPORT] episode 906: protocol = prime , throughput = 4653.24req/s , epi
+sode time = 2.1490388s, overall time = 1919.2248263061047s , time-ms = 179605792
+8433
+{0} processCheckpoints, checkpointNum:  906
+{0} nextProtocol = prime
+{0} processCheckpoints, checkpointNum:  906
+{0} Update last stable checkpoint to  906
+{0} processCheckpoints, checkpointNum:  906
+leader mode set to be stable for the next episode
+sending report for episode 907, reportSequence=907500
+notify learning agent for episode 907, exchangeSequence=907600
+epoch: 907, received next protocol: prime
+11:58:50.484  Sending benchmark results to server.
+11:58:50.485  -- Node 0
+block-execute   	avg: 80.59ms, max: 109.85ms, count: 1400
+current-episode 	value: 907
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 907949
+message-process 	avg: 12.43ms, max: 57.27ms, count: 22697
+proposal (since-start)	count: 911157
+request-queue   	avg: 19.76ms, max: 57.43ms
+slow-path       	ratio: 0.00
+
+
+{0} processCheckpoints, checkpointNum:  907
+{0} processCheckpoints, checkpointNum:  907
+{0} Update last stable checkpoint to  907
+{0} processCheckpoints, checkpointNum:  907
+[EPISODE REPORT] episode 907: protocol = prime , throughput = 4653.25req/s , epi
+sode time = 2.1490355s, overall time = 1921.373861759901s , time-ms = 1796057930
+583
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+sending report for episode 908, reportSequence=908500
+notify learning agent for episode 908, exchangeSequence=908600
+epoch: 908, received next protocol: prime
+{0} [ATTACK COST] time-ms=1796057932568 effective-ms=641574
+[EPISODE REPORT] episode 908: protocol = prime , throughput = 4614.34req/s , epi
+sode time = 2.1671555s, overall time = 1923.5410172641277s , time-ms = 179605793
+2750
+{0} processCheckpoints, checkpointNum:  908
+{0} nextProtocol = prime
+{0} processCheckpoints, checkpointNum:  908
+leader mode set to be stable for the next episode
+{0} Update last stable checkpoint to  908
+{0} processCheckpoints, checkpointNum:  908
+11:58:53.495  Sending benchmark results to server.
+11:58:53.496  -- Node 0
+block-execute   	avg: 81.53ms, max: 109.16ms, count: 1350
+current-episode 	value: 909
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 909349
+message-process 	avg: 12.17ms, max: 43.16ms, count: 22323
+proposal (since-start)	count: 912560
+request-queue   	avg: 19.39ms, max: 43.34ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 909, reportSequence=909500
+notify learning agent for episode 909, exchangeSequence=909600
+epoch: 909, received next protocol: prime
+[EPISODE REPORT] episode 909: protocol = prime , throughput = 4682.84req/s , epi
+sode time = 2.135458s, overall time = 1925.6764752566814s , time-ms = 1796057934
+886
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  909
+{0} processCheckpoints, checkpointNum:  909
+{0} Update last stable checkpoint to  909
+{0} processCheckpoints, checkpointNum:  909
+sending report for episode 910, reportSequence=910500
+notify learning agent for episode 910, exchangeSequence=910600
+epoch: 910, received next protocol: prime
+11:58:56.501  Sending benchmark results to server.
+11:58:56.501  -- Node 0
+block-execute   	avg: 81.42ms, max: 109.22ms, count: 1400
+current-episode 	value: 910
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 910699
+message-process 	avg: 12.12ms, max: 48.82ms, count: 22652
+proposal (since-start)	count: 913946
+request-queue   	avg: 19.00ms, max: 48.98ms
+slow-path       	ratio: 0.00
+
+
+{0} processCheckpoints, checkpointNum:  910
+{0} processCheckpoints, checkpointNum:  910
+{0} Update last stable checkpoint to  910
+[EPISODE REPORT] episode 910: protocol = prime , throughput = 4626.15req/s , epi
+sode time = 2.161627s, overall time = 1927.838102310896s , time-ms = 17960579370
+47
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  910
+sending report for episode 911, reportSequence=911500
+notify learning agent for episode 911, exchangeSequence=911600
+epoch: 911, received next protocol: prime
+[EPISODE REPORT] episode 911: protocol = prime , throughput = 4667.23req/s , epi
+sode time = 2.1425974s, overall time = 1929.9806997478008s , time-ms = 179605793
+9190
+{0} processCheckpoints, checkpointNum:  911
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  911
+{0} Update last stable checkpoint to  911
+{0} processCheckpoints, checkpointNum:  911
+11:58:59.510  Sending benchmark results to server.
+11:58:59.511  -- Node 0
+block-execute   	avg: 81.06ms, max: 109.51ms, count: 1400
+current-episode 	value: 912
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 912149
+message-process 	avg: 11.89ms, max: 48.45ms, count: 22652
+proposal (since-start)	count: 915346
+request-queue   	avg: 18.81ms, max: 48.62ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 912, reportSequence=912500
+notify learning agent for episode 912, exchangeSequence=912600
+epoch: 912, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  912
+{0} processCheckpoints, checkpointNum:  912
+{0} Update last stable checkpoint to  912
+{0} processCheckpoints, checkpointNum:  912
+[EPISODE REPORT] episode 912: protocol = prime , throughput = 4695.10req/s , epi
+sode time = 2.1298778s, overall time = 1932.1105775535107s , time-ms = 179605794
+1320
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+sending report for episode 913, reportSequence=913500
+11:59:02.517  Sending benchmark results to server.
+11:59:02.517  -- Node 0
+block-execute   	avg: 81.99ms, max: 110.36ms, count: 1400
+current-episode 	value: 913
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 913549
+message-process 	avg: 11.65ms, max: 45.55ms, count: 22652
+proposal (since-start)	count: 916756
+request-queue   	avg: 18.44ms, max: 45.58ms
+slow-path       	ratio: 0.00
+
+
+notify learning agent for episode 913, exchangeSequence=913600
+epoch: 913, received next protocol: prime
+[EPISODE REPORT] episode 913: protocol = prime , throughput = 4651.51req/s , epi
+sode time = 2.149841s, overall time = 1934.2604186236858s , time-ms = 1796057943
+470
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  913
+{0} processCheckpoints, checkpointNum:  913
+{0} Update last stable checkpoint to  913
+{0} processCheckpoints, checkpointNum:  913
+sending report for episode 914, reportSequence=914500
+notify learning agent for episode 914, exchangeSequence=914600
+epoch: 914, received next protocol: prime
+11:59:05.526  Sending benchmark results to server.
+11:59:05.526  -- Node 0
+block-execute   	avg: 80.91ms, max: 109.11ms, count: 1400
+current-episode 	value: 914
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 914949
+message-process 	avg: 12.21ms, max: 54.67ms, count: 22652
+proposal (since-start)	count: 918175
+request-queue   	avg: 19.23ms, max: 54.85ms
+slow-path       	ratio: 0.00
+
+
+{0} processCheckpoints, checkpointNum:  914
+[EPISODE REPORT] episode 914: protocol = prime , throughput = 4676.70req/s , epi
+sode time = 2.138259s, overall time = 1936.3986775577068s , time-ms = 1796057945
+608
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  914
+{0} Update last stable checkpoint to  914
+{0} processCheckpoints, checkpointNum:  914
+sending report for episode 915, reportSequence=915500
+notify learning agent for episode 915, exchangeSequence=915600
+epoch: 915, received next protocol: prime
+[EPISODE REPORT] episode 915: protocol = prime , throughput = 4660.85req/s , epi
+sode time = 2.1455297s, overall time = 1938.544207304716s , time-ms = 1796057947
+754
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  915
+{0} processCheckpoints, checkpointNum:  915
+{0} Update last stable checkpoint to  915
+{0} processCheckpoints, checkpointNum:  915
+11:59:08.528  Sending benchmark results to server.
+11:59:08.529  -- Node 0
+block-execute   	avg: 81.28ms, max: 109.17ms, count: 1400
+current-episode 	value: 916
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 916349
+message-process 	avg: 12.20ms, max: 48.60ms, count: 22652
+proposal (since-start)	count: 919577
+request-queue   	avg: 19.05ms, max: 48.98ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 916, reportSequence=916500
+notify learning agent for episode 916, exchangeSequence=916600
+epoch: 916, received next protocol: prime
+[EPISODE REPORT] episode 916: protocol = prime , throughput = 4664.04req/s , epi
+sode time = 2.1440656s, overall time = 1940.6882729232311s , time-ms = 179605794
+9898
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  916
+{0} processCheckpoints, checkpointNum:  916
+{0} Update last stable checkpoint to  916
+{0} processCheckpoints, checkpointNum:  916
+sending report for episode 917, reportSequence=917500
+notify learning agent for episode 917, exchangeSequence=917600
+epoch: 917, received next protocol: prime
+11:59:11.558  Sending benchmark results to server.
+11:59:11.558  -- Node 0
+block-execute   	avg: 79.13ms, max: 109.20ms, count: 1400
+current-episode 	value: 917
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 917749
+message-process 	avg: 12.73ms, max: 49.95ms, count: 22652
+proposal (since-start)	count: 920968
+request-queue   	avg: 20.15ms, max: 50.19ms
+slow-path       	ratio: 0.00
+
+
+{0} processCheckpoints, checkpointNum:  917
+[EPISODE REPORT] episode 917: protocol = prime , throughput = 4655.46req/s , epi
+sode time = 2.1480165s, overall time = 1942.8362893760204s , time-ms = 179605795
+2046
+{0} processCheckpoints, checkpointNum:  917
+{0} nextProtocol = prime
+{0} Update last stable checkpoint to  917
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  917
+sending report for episode 918, reportSequence=918500
+notify learning agent for episode 918, exchangeSequence=918600
+epoch: 918, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  918
+{0} processCheckpoints, checkpointNum:  918
+{0} Update last stable checkpoint to  918
+{0} processCheckpoints, checkpointNum:  918
+[EPISODE REPORT] episode 918: protocol = prime , throughput = 4630.92req/s , epi
+sode time = 2.1593971s, overall time = 1944.9956865012646s , time-ms = 179605795
+4206
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+11:59:14.554  Sending benchmark results to server.
+11:59:14.579  -- Node 0
+block-execute   	avg: 81.17ms, max: 108.94ms, count: 1400
+current-episode 	value: 919
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 919149
+message-process 	avg: 12.24ms, max: 43.51ms, count: 22652
+proposal (since-start)	count: 922353
+request-queue   	avg: 19.15ms, max: 43.67ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 919, reportSequence=919500
+notify learning agent for episode 919, exchangeSequence=919600
+epoch: 919, received next protocol: prime
+[EPISODE REPORT] episode 919: protocol = prime , throughput = 4606.26req/s , epi
+sode time = 2.170959s, overall time = 1947.1666454970837s , time-ms = 1796057956
+377
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  919
+{0} processCheckpoints, checkpointNum:  919
+{0} Update last stable checkpoint to  919
+{0} processCheckpoints, checkpointNum:  919
+11:59:17.545  Sending benchmark results to server.
+11:59:17.545  -- Node 0
+block-execute   	avg: 79.72ms, max: 113.67ms, count: 1400
+current-episode 	value: 920
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 920499
+message-process 	avg: 13.01ms, max: 90.09ms, count: 22652
+proposal (since-start)	count: 923746
+request-queue   	avg: 19.59ms, max: 90.18ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 920, reportSequence=920500
+notify learning agent for episode 920, exchangeSequence=920600
+epoch: 920, received next protocol: prime
+[EPISODE REPORT] episode 920: protocol = prime , throughput = 4660.83req/s , epi
+sode time = 2.1455414s, overall time = 1949.3121869266033s , time-ms = 179605795
+8523
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  920
+{0} processCheckpoints, checkpointNum:  920
+{0} Update last stable checkpoint to  920
+{0} processCheckpoints, checkpointNum:  920
+sending report for episode 921, reportSequence=921500
+notify learning agent for episode 921, exchangeSequence=921600
+epoch: 921, received next protocol: prime
+11:59:20.552  Sending benchmark results to server.
+11:59:20.552  -- Node 0
+block-execute   	avg: 81.36ms, max: 109.93ms, count: 1400
+current-episode 	value: 921
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 921899
+message-process 	avg: 12.50ms, max: 48.21ms, count: 22410
+proposal (since-start)	count: 925146
+request-queue   	avg: 19.41ms, max: 48.34ms
+slow-path       	ratio: 0.00
+
+
+{0} processCheckpoints, checkpointNum:  921
+[EPISODE REPORT] episode 921: protocol = prime , throughput = 4623.06req/s , epi
+sode time = 2.163071s, overall time = 1951.4752578437328s , time-ms = 1796057960
+686
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  921
+{0} Update last stable checkpoint to  921
+{0} processCheckpoints, checkpointNum:  921
+sending report for episode 922, reportSequence=922500
+notify learning agent for episode 922, exchangeSequence=922600
+epoch: 922, received next protocol: prime
+{0} [ATTACK COST] time-ms=1796057962602 effective-ms=641574
+[EPISODE REPORT] episode 922: protocol = prime , throughput = 4632.36req/s , epi
+sode time = 2.1587265s, overall time = 1953.633984297514s , time-ms = 1796057962
+845
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  922
+{0} processCheckpoints, checkpointNum:  922
+{0} Update last stable checkpoint to  922
+{0} processCheckpoints, checkpointNum:  922
+11:59:23.561  Sending benchmark results to server.
+11:59:23.562  -- Node 0
+block-execute   	avg: 80.24ms, max: 110.04ms, count: 1400
+current-episode 	value: 923
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 923299
+message-process 	avg: 12.76ms, max: 75.70ms, count: 22361
+proposal (since-start)	count: 926546
+request-queue   	avg: 20.02ms, max: 75.80ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 923, reportSequence=923500
+notify learning agent for episode 923, exchangeSequence=923600
+epoch: 923, received next protocol: prime
+[EPISODE REPORT] episode 923: protocol = prime , throughput = 4664.95req/s , epi
+sode time = 2.1436443s, overall time = 1955.7776286303997s , time-ms = 179605796
+4988
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  923
+{0} processCheckpoints, checkpointNum:  923
+{0} Update last stable checkpoint to  923
+{0} processCheckpoints, checkpointNum:  923
+sending report for episode 924, reportSequence=924500
+notify learning agent for episode 924, exchangeSequence=924600
+epoch: 924, received next protocol: prime
+11:59:26.571  Sending benchmark results to server.
+11:59:26.572  -- Node 0
+block-execute   	avg: 81.43ms, max: 109.34ms, count: 1350
+current-episode 	value: 924
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 924699
+message-process 	avg: 12.22ms, max: 47.94ms, count: 22376
+proposal (since-start)	count: 927946
+request-queue   	avg: 19.33ms, max: 48.14ms
+slow-path       	ratio: 0.00
+
+
+[EPISODE REPORT] episode 924: protocol = prime , throughput = 4649.17req/s , epi
+sode time = 2.1509225s, overall time = 1957.9285511672497s , time-ms = 179605796
+7140
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  924
+{0} processCheckpoints, checkpointNum:  924
+{0} Update last stable checkpoint to  924
+{0} processCheckpoints, checkpointNum:  924
+sending report for episode 925, reportSequence=925500
+notify learning agent for episode 925, exchangeSequence=925600
+epoch: 925, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  925
+{0} processCheckpoints, checkpointNum:  925
+{0} Update last stable checkpoint to  925
+{0} processCheckpoints, checkpointNum:  925
+[EPISODE REPORT] episode 925: protocol = prime , throughput = 4665.43req/s , epi
+sode time = 2.143423s, overall time = 1960.071974247694s , time-ms = 17960579692
+83
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+11:59:29.582  Sending benchmark results to server.
+11:59:29.582  -- Node 0
+block-execute   	avg: 79.74ms, max: 111.67ms, count: 1450
+current-episode 	value: 926
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 926099
+message-process 	avg: 12.46ms, max: 47.35ms, count: 22762
+proposal (since-start)	count: 929346
+request-queue   	avg: 19.97ms, max: 47.87ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 926, reportSequence=926500
+notify learning agent for episode 926, exchangeSequence=926600
+epoch: 926, received next protocol: prime
+[EPISODE REPORT] episode 926: protocol = prime , throughput = 4680.17req/s , epi
+sode time = 2.1366732s, overall time = 1962.2086474597454s , time-ms = 179605797
+1420
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  926
+{0} processCheckpoints, checkpointNum:  926
+{0} Update last stable checkpoint to  926
+{0} processCheckpoints, checkpointNum:  926
+11:59:32.592  Sending benchmark results to server.
+11:59:32.592  -- Node 0
+block-execute   	avg: 81.11ms, max: 111.84ms, count: 1350
+current-episode 	value: 927
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 927499
+message-process 	avg: 12.27ms, max: 49.81ms, count: 22542
+proposal (since-start)	count: 930746
+request-queue   	avg: 19.35ms, max: 49.92ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 927, reportSequence=927500
+notify learning agent for episode 927, exchangeSequence=927600
+epoch: 927, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  927
+[EPISODE REPORT] episode 927: protocol = prime , throughput = 4639.78req/s , epi
+sode time = 2.155276s, overall time = 1964.3639235198498s , time-ms = 1796057973
+575
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  927
+{0} Update last stable checkpoint to  927
+{0} processCheckpoints, checkpointNum:  927
+sending report for episode 928, reportSequence=928500
+notify learning agent for episode 928, exchangeSequence=928600
+epoch: 928, received next protocol: prime
+11:59:35.602  Sending benchmark results to server.
+11:59:35.602  -- Node 0
+block-execute   	avg: 79.60ms, max: 109.22ms, count: 1400
+current-episode 	value: 928
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 928899
+message-process 	avg: 12.65ms, max: 53.61ms, count: 22652
+proposal (since-start)	count: 932146
+request-queue   	avg: 19.91ms, max: 59.99ms
+slow-path       	ratio: 0.00
+
+
+[EPISODE REPORT] episode 928: protocol = prime , throughput = 4650.83req/s , epi
+sode time = 2.1501536s, overall time = 1966.5140771567822s , time-ms = 179605797
+5726
+{0} nextProtocol = prime
+{0} processCheckpoints, checkpointNum:  928
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  928
+{0} Update last stable checkpoint to  928
+{0} processCheckpoints, checkpointNum:  928
+sending report for episode 929, reportSequence=929500
+notify learning agent for episode 929, exchangeSequence=929600
+epoch: 929, received next protocol: prime
+[EPISODE REPORT] episode 929: protocol = prime , throughput = 4679.68req/s , epi
+sode time = 2.136897s, overall time = 1968.6509742438793s , time-ms = 1796057977
+863
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  929
+{0} processCheckpoints, checkpointNum:  929
+{0} Update last stable checkpoint to  929
+{0} processCheckpoints, checkpointNum:  929
+11:59:38.609  Sending benchmark results to server.
+11:59:38.610  -- Node 0
+block-execute   	avg: 81.93ms, max: 109.13ms, count: 1400
+current-episode 	value: 930
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 930299
+message-process 	avg: 11.81ms, max: 45.41ms, count: 22652
+proposal (since-start)	count: 933546
+request-queue   	avg: 18.75ms, max: 47.28ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 930, reportSequence=930500
+notify learning agent for episode 930, exchangeSequence=930600
+epoch: 930, received next protocol: prime
+[EPISODE REPORT] episode 930: protocol = prime , throughput = 4686.31req/s , epi
+sode time = 2.1338751s, overall time = 1970.7848493754864s , time-ms = 179605797
+9997
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  930
+{0} processCheckpoints, checkpointNum:  930
+{0} Update last stable checkpoint to  930
+{0} processCheckpoints, checkpointNum:  930
+sending report for episode 931, reportSequence=931500
+notify learning agent for episode 931, exchangeSequence=931600
+epoch: 931, received next protocol: prime
+11:59:41.620  Sending benchmark results to server.
+11:59:41.622  -- Node 0
+block-execute   	avg: 80.38ms, max: 109.14ms, count: 1400
+current-episode 	value: 931
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 931749
+message-process 	avg: 12.32ms, max: 50.24ms, count: 22652
+proposal (since-start)	count: 934952
+request-queue   	avg: 19.67ms, max: 50.35ms
+slow-path       	ratio: 0.00
+
+
+{0} processCheckpoints, checkpointNum:  931
+{0} processCheckpoints, checkpointNum:  931
+{0} Update last stable checkpoint to  931
+{0} processCheckpoints, checkpointNum:  931
+[EPISODE REPORT] episode 931: protocol = prime , throughput = 4646.02req/s , epi
+sode time = 2.1523812s, overall time = 1972.9372305572033s , time-ms = 179605798
+2149
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+sending report for episode 932, reportSequence=932500
+notify learning agent for episode 932, exchangeSequence=932600
+epoch: 932, received next protocol: prime
+[EPISODE REPORT] episode 932: protocol = prime , throughput = 4686.67req/s , epi
+sode time = 2.133709s, overall time = 1975.0709395110607s , time-ms = 1796057984
+283
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  932
+{0} processCheckpoints, checkpointNum:  932
+{0} Update last stable checkpoint to  932
+{0} processCheckpoints, checkpointNum:  932
+11:59:44.622  Sending benchmark results to server.
+11:59:44.623  -- Node 0
+block-execute   	avg: 79.03ms, max: 110.03ms, count: 1400
+current-episode 	value: 933
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 933149
+message-process 	avg: 12.21ms, max: 49.84ms, count: 22652
+proposal (since-start)	count: 936362
+request-queue   	avg: 19.46ms, max: 49.86ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 933, reportSequence=933500
+notify learning agent for episode 933, exchangeSequence=933600
+epoch: 933, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  933
+{0} processCheckpoints, checkpointNum:  933
+{0} Update last stable checkpoint to  933
+[EPISODE REPORT] episode 933: protocol = prime , throughput = 4642.95req/s , epi
+sode time = 2.1538045s, overall time = 1977.2247440516949s , time-ms = 179605798
+6437
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  933
+sending report for episode 934, reportSequence=934500
+11:59:47.629  Sending benchmark results to server.
+11:59:47.630  -- Node 0
+block-execute   	avg: 80.86ms, max: 109.07ms, count: 1400
+current-episode 	value: 934
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 934549
+message-process 	avg: 11.65ms, max: 38.88ms, count: 22652
+proposal (since-start)	count: 937752
+request-queue   	avg: 18.62ms, max: 39.06ms
+slow-path       	ratio: 0.00
+
+
+notify learning agent for episode 934, exchangeSequence=934600
+epoch: 934, received next protocol: prime
+[EPISODE REPORT] episode 934: protocol = prime , throughput = 4640.98req/s , epi
+sode time = 2.1547163s, overall time = 1979.3794603049755s , time-ms = 179605798
+8592
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  934
+{0} processCheckpoints, checkpointNum:  934
+{0} Update last stable checkpoint to  934
+{0} processCheckpoints, checkpointNum:  934
+sending report for episode 935, reportSequence=935500
+notify learning agent for episode 935, exchangeSequence=935600
+epoch: 935, received next protocol: prime
+11:59:50.633  Sending benchmark results to server.
+11:59:50.633  -- Node 0
+block-execute   	avg: 81.17ms, max: 109.74ms, count: 1400
+current-episode 	value: 935
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 935899
+message-process 	avg: 11.99ms, max: 54.26ms, count: 22652
+proposal (since-start)	count: 939146
+request-queue   	avg: 18.83ms, max: 55.62ms
+slow-path       	ratio: 0.00
+
+
+[EPISODE REPORT] episode 935: protocol = prime , throughput = 4644.35req/s , epi
+sode time = 2.1531518s, overall time = 1981.53261205554s , time-ms = 17960579907
+45
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  935
+{0} processCheckpoints, checkpointNum:  935
+{0} Update last stable checkpoint to  935
+{0} processCheckpoints, checkpointNum:  935
+sending report for episode 936, reportSequence=936500
+notify learning agent for episode 936, exchangeSequence=936600
+epoch: 936, received next protocol: prime
+{0} [ATTACK COST] time-ms=1796057992669 effective-ms=641574
+{0} processCheckpoints, checkpointNum:  936
+{0} processCheckpoints, checkpointNum:  936
+{0} Update last stable checkpoint to  936
+{0} processCheckpoints, checkpointNum:  936
+[EPISODE REPORT] episode 936: protocol = prime , throughput = 4643.69req/s , epi
+sode time = 2.1534598s, overall time = 1983.6860718429089s , time-ms = 179605799
+2899
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+11:59:53.634  Sending benchmark results to server.
+11:59:53.635  -- Node 0
+block-execute   	avg: 79.11ms, max: 110.45ms, count: 1400
+current-episode 	value: 937
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 937299
+message-process 	avg: 12.90ms, max: 55.15ms, count: 22652
+proposal (since-start)	count: 940546
+request-queue   	avg: 20.33ms, max: 55.30ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 937, reportSequence=937500
+notify learning agent for episode 937, exchangeSequence=937600
+epoch: 937, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  937
+{0} processCheckpoints, checkpointNum:  937
+{0} Update last stable checkpoint to  937
+{0} processCheckpoints, checkpointNum:  937
+[EPISODE REPORT] episode 937: protocol = prime , throughput = 4662.37req/s , epi
+sode time = 2.14483s, overall time = 1985.8309018313885s , time-ms = 17960579950
+44
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+sending report for episode 938, reportSequence=938500
+notify learning agent for episode 938, exchangeSequence=938600
+epoch: 938, received next protocol: prime
+11:59:56.636  Sending benchmark results to server.
+11:59:56.636  -- Node 0
+block-execute   	avg: 81.48ms, max: 112.89ms, count: 1400
+current-episode 	value: 938
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 938699
+message-process 	avg: 12.11ms, max: 47.80ms, count: 22370
+proposal (since-start)	count: 941946
+request-queue   	avg: 19.21ms, max: 48.02ms
+slow-path       	ratio: 0.00
+
+
+{0} processCheckpoints, checkpointNum:  938
+{0} processCheckpoints, checkpointNum:  938
+{0} Update last stable checkpoint to  938
+{0} processCheckpoints, checkpointNum:  938
+[EPISODE REPORT] episode 938: protocol = prime , throughput = 4667.60req/s , epi
+sode time = 2.1424274s, overall time = 1987.9733292758465s , time-ms = 179605799
+7186
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+sending report for episode 939, reportSequence=939500
+notify learning agent for episode 939, exchangeSequence=939600
+epoch: 939, received next protocol: prime
+[EPISODE REPORT] episode 939: protocol = prime , throughput = 4645.63req/s , epi
+sode time = 2.1525607s, overall time = 1990.1258899867535s , time-ms = 179605799
+9339
+{0} processCheckpoints, checkpointNum:  939
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  939
+{0} Update last stable checkpoint to  939
+{0} processCheckpoints, checkpointNum:  939
+11:59:59.640  Sending benchmark results to server.
+11:59:59.640  -- Node 0
+block-execute   	avg: 80.13ms, max: 109.90ms, count: 1400
+current-episode 	value: 940
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 940099
+message-process 	avg: 12.31ms, max: 50.35ms, count: 22934
+proposal (since-start)	count: 943346
+request-queue   	avg: 19.28ms, max: 50.45ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 940, reportSequence=940500
+notify learning agent for episode 940, exchangeSequence=940600
+epoch: 940, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  940
+[EPISODE REPORT] episode 940: protocol = prime , throughput = 4603.05req/s , epi
+sode time = 2.1724737s, overall time = 1992.2983636558056s , time-ms = 179605800
+1512
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  940
+{0} Update last stable checkpoint to  940
+{0} processCheckpoints, checkpointNum:  940
+12:00:02.650  Sending benchmark results to server.
+12:00:02.651  -- Node 0
+block-execute   	avg: 81.63ms, max: 110.14ms, count: 1400
+current-episode 	value: 941
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 941499
+message-process 	avg: 12.01ms, max: 48.36ms, count: 22506
+proposal (since-start)	count: 944734
+request-queue   	avg: 18.98ms, max: 48.56ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 941, reportSequence=941500
+notify learning agent for episode 941, exchangeSequence=941600
+epoch: 941, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  941
+{0} processCheckpoints, checkpointNum:  941
+{0} Update last stable checkpoint to  941
+{0} processCheckpoints, checkpointNum:  941
+[EPISODE REPORT] episode 941: protocol = prime , throughput = 4606.64req/s , epi
+sode time = 2.1707792s, overall time = 1994.469142884016s , time-ms = 1796058003
+682
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+sending report for episode 942, reportSequence=942500
+notify learning agent for episode 942, exchangeSequence=942600
+epoch: 942, received next protocol: prime
+12:00:05.657  Sending benchmark results to server.
+12:00:05.657  -- Node 0
+block-execute   	avg: 80.26ms, max: 112.98ms, count: 1400
+current-episode 	value: 942
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 942899
+message-process 	avg: 13.13ms, max: 59.40ms, count: 22123
+proposal (since-start)	count: 946133
+request-queue   	avg: 20.67ms, max: 59.67ms
+slow-path       	ratio: 0.00
+
+
+[EPISODE REPORT] episode 942: protocol = prime , throughput = 4621.80req/s , epi
+sode time = 2.163657s, overall time = 1996.632799834013s , time-ms = 17960580058
+46
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  942
+{0} processCheckpoints, checkpointNum:  942
+{0} Update last stable checkpoint to  942
+{0} processCheckpoints, checkpointNum:  942
+sending report for episode 943, reportSequence=943500
+notify learning agent for episode 943, exchangeSequence=943600
+epoch: 943, received next protocol: prime
+[EPISODE REPORT] episode 943: protocol = prime , throughput = 4626.09req/s , epi
+sode time = 2.1616504s, overall time = 1998.7944502532482s , time-ms = 179605800
+8008
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  943
+{0} processCheckpoints, checkpointNum:  943
+{0} Update last stable checkpoint to  943
+{0} processCheckpoints, checkpointNum:  943
+12:00:08.666  Sending benchmark results to server.
+12:00:08.667  -- Node 0
+block-execute   	avg: 82.63ms, max: 109.72ms, count: 1350
+current-episode 	value: 944
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 944299
+message-process 	avg: 11.84ms, max: 44.51ms, count: 22518
+proposal (since-start)	count: 947507
+request-queue   	avg: 18.74ms, max: 44.70ms
+slow-path       	ratio: 0.00
+
+
+^C*** shutting down gRPC server since JVM is shutting down
+*** server shut down
+jaywang@Mac code %

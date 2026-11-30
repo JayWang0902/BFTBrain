@@ -18,7 +18,7 @@ An attacker that controls the timing of its behavior can exploit how BFTBrain, a
 
 **What we found.** It depends on the attack's timing. With short on/off attacks, BFTBrain never finishes adapting: during attacks it performs like an attacked Zyzzyva, and when an attack stops it sees the slowness disappear and returns within seconds, so adaptation simply brings no benefit. With an attack longer than BFTBrain's ~10-minute adaptation time, it settles on Prime, the only protocol the attack cannot slow down. Under Prime the attack is invisible, so when the attacker stops, BFTBrain cannot tell and stays on slow Prime. The bait-and-stay attack works.
 
-**What we did about it.** Under Prime the attack cannot be observed, so the selector has to test: occasionally and at random times, try the fast protocol for one short epoch, stay if it is fast, and back off if it is not. Random timing means an attacker who wants to keep the system stranded must stay ready to attack all the time, which costs as much as attacking a fixed protocol.
+**What we did about it.** Under Prime the attack cannot be observed, so the selector has to test: occasionally and at random times, try the fast protocol for one short epoch, stay if it is fast, and back off if it is not. An attacker who wants to keep the system stranded can no longer attack once and leave: it must stay and attack every probe.
 
 In our first experiments this works: the selector returns to the fast protocol about 3.5 minutes after the attack ends.
 
@@ -37,17 +37,16 @@ Phase 1 is complete and Phase 2 is a short, three-run experiment for the Nov 7 u
 
 3. **A long attack, then a stop, strands BFTBrain (bait-and-stay).** Attacked for 15 minutes, BFTBrain settles on Prime after ~10 minutes; after the attack stops it stays on Prime for the rest of the run (~5 minutes in one run, ~15 minutes and ~440 epochs in a repeat) at ~4,800 req/s instead of ~18,000 on Zyzzyva. BFTBrain's other model structures do not avoid this: one under-explores, the other falls into the same trap faster (Appendix F).
 
-4. **Randomized probing gets BFTBrain out; simple fixes do not.** After the trap attack ends, BFTBrain with probing averages 13,908 req/s (back on Zyzzyva after 209 s), versus ~4,800 for the original and for forgetting, which both stay on Prime. A BFTide-style dwell period does escape, but slowly and erratically (11,705), and it costs about 30% even without an attack. Probing matches the original under short on/off attacks and without an attack (Appendix G).
+4. **Randomized probing gets BFTBrain out; simple fixes do not.** After the trap attack ends, BFTBrain with probing averages 13,908 req/s (back on Zyzzyva after 209 s), versus ~4,800 for the original and for forgetting, which both stay on Prime. A BFTide-style dwell period does escape, but slowly and erratically (11,705), and it costs about 30% even without an attack. Probing matches the original under short on/off attacks and without an attack (Appendix G). Against attackers that know about probing, the attacker's best option is to stay and attack every probe, which keeps the system on Prime, the best protocol while the attack lasts; an attacker that repeatedly lets it escape and lures it back still leaves it 44% better off than the original (Appendix H).
 
 ![Throughput over time: during attacks BFTBrain falls with Zyzzyva to ~830 req/s; Prime holds ~4,800](figures/phase2-throughput.png)
 
 ## Next steps
 
-Phase 3's first round is done (Key result 4). Three additions make it ready for a paper:
+Phase 3's main experiments are done (Key result 4). Two additions make it ready for a paper:
 
-1. **Probe-aware attacker.** An attacker that knows about probing and resumes the attack whenever the selector leaves Prime. With random probe times it must stay ready all the time; we will measure what that costs it and what it gains.
-2. **Repeats.** Every result so far is a single run; we will repeat the key runs three times to get error bars.
-3. **Probe tuning.** Return after a long attack takes ~3.5 minutes because the probe interval grows to 160 epochs during the attack; a lower cap should shorten this at the price of more failed probes.
+1. **Repeats.** Every result so far is a single run; we will repeat the key runs three times to get error bars.
+2. **Probe tuning.** Return after a long attack takes ~3.5 minutes because the probe interval grows to 160 epochs during the attack; a lower cap should shorten this at the price of more failed probes.
 
 Time-capped epochs (making each failed probe cheaper) are deferred.
 
@@ -216,4 +215,16 @@ Each system ran in three scenarios (`results/p3-*`, summary in `results/p3-summa
 - **The dwell period slows every switch**, including switching away from a bad choice. Without an attack, an early exploratory switch to Prime was held for ~170 epochs.
 - **Throughput drift.** Every no-attack run, the original included, loses throughput in its last minutes, so the drift comes from the single-machine setup, not from the defenses.
 - **Caveat:** single runs; differences below ~2,000 req/s are within noise.
+
+## H. Probe-aware attackers
+
+Both attackers know the selected protocol and are present from 180 s to the end. **Hold** attacks whenever a vulnerable protocol runs, so after the selector settles on Prime it only acts during probes. **Rebait** attacks until the selector has stayed on Prime for 60 s, goes quiet so a probe can succeed, and attacks again once the selector has been off Prime for 60 s. Average throughput after the selector first settles on Prime (780–1,980 s):
+
+| Attacker | Original | + probing | Attacker's extra cost with probing |
+| --- | --- | --- | --- |
+| Trap, then leave | ~4,800 | 13,908 | none |
+| Rebait | 4,774 | 6,884 | ~260 s of attack |
+| Hold | ~4,800 | 4,441 | ~67 s (5 failed probes) |
+
+With probing, the selector returns to Prime within about a minute each time it is re-attacked, so luring it back does not pay. The attacker's best option is to hold, which keeps the selector on Prime: the best protocol while the attack lasts. Single runs (`results/p3-rebait-*`, `results/p3-hold-probe`).
 
