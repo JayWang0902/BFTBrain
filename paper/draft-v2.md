@@ -194,7 +194,7 @@ Same trap test as Section 6.2 (attack 180–1,080 s, then off; `results/phase3-t
 
 - **Recovery:** back on Zyzzyva 209 s after the attack ended, versus never within 15 minutes without probing (Section 6.2).
 - **Cost under attack:** three failed probes, each one attacked epoch (~10 s); throughput while settled on Prime fell from ~4,800 to ~3,800 req/s in the minutes with a probe. Back-off makes probes sparser the longer the attack lasts.
-- **Trade-off:** by the end of the attack the mean interval had grown to 160 epochs, which bounds how quickly the selector notices the end of a long attack. [TODO: tune base/cap; time-capped epochs would make each failed probe cheaper and allow a lower cap.]
+- **Trade-off:** by the end of the attack the mean interval had grown to 160 epochs, which bounds how quickly the selector notices the end of a long attack. A cap of 40 instead of 320 halves recovery (Section 7.4). [TODO: time-capped epochs would make each failed probe cheaper and allow a lower cap.]
 - **Observation (not caused by probing):** Zyzzyva throughput drifted from ~19,000 to ~13,000 req/s over the last ~12 minutes, while the agents' per-epoch training time grew from 27 to 57 ms as the replay buffer grew; four agents and six JVMs share one CPU. The original BFTBrain shows the same drift without any attack (Section 7.2), so it is an artifact of the single-machine setup, not of probing.
 
 ### 7.2 Comparison with forgetting and a dwell period
@@ -250,7 +250,7 @@ Findings:
 - **Probing is the only one that escapes the trap without a cost elsewhere.** It averages 13,908 req/s after the attack, including the 209 s it takes to notice that the attack has ended, versus ~4,800 for the original and forgetting. Under on/off attacks and without an attack it matches the original (+4%).
 - **Drift.** Throughput falls in the last minutes of every no-attack run, the original included, so the drift comes from the setup (shared CPU, growing training cost), not from any defense.
 
-> [NOTE] All single runs; differences of ~2,000 req/s or less (e.g., forgetting vs. original without an attack) are within what we have seen between repeats. [TODO: 3 repeats of the key cells; lower probe cap.]
+> [NOTE] All single runs; differences of ~2,000 req/s or less (e.g., forgetting vs. original without an attack) are within what we have seen between repeats. Repeats of the original and probing columns, and a lower probe cap, are in Section 7.4.
 
 ### 7.3 Probe-aware attackers
 
@@ -265,7 +265,7 @@ Average throughput (req/s) after the selector first settles on Prime (780–1,98
 | --- | --- | --- | --- | --- |
 | Trap, then leave (6.2, 7.1) | ~4,800 | 13,908 (after the attack) | 0 → 0 | `phase3-trap-quadratic-long`, `phase3-trap-probe` |
 | Rebait | 4,774 | 6,884 | 0 → ~260 s (22% of the time) | `p3-rebait-orig`, `p3-rebait-probe` |
-| Hold | ~4,800 [TODO: run] | 4,441 | 0 → ~67 s (5 failed probes) | `p3-hold-probe` |
+| Hold | 4,652 | 4,441 | 18 s → ~67 s (5 failed probes) | `p3-hold-orig`, `p3-hold-probe` |
 
 - **Rebait, original:** the selector settles on Prime after ~12 minutes of attack; the attacker goes quiet and never needs to attack again (its total cost stays at 525 s), and the selector stays on Prime to the end.
 - **Rebait, probing:** after each quiet period the next probe succeeds and the selector returns to Zyzzyva; when the attack resumes, it is back on Prime within about a minute, because the transitions it must try were all tried during the first adaptation. It was lured back 4–5 times and still averages 44% more than the original, while the attacker has to keep paying.
@@ -273,7 +273,29 @@ Average throughput (req/s) after the selector first settles on Prime (780–1,98
 - **Takeaway:** with probing, none of the attackers we tested pushes the selector below the best protocol under attack. The attacker cannot leave without the selector returning.
 - **A first rebait version failed** (`p3-rebait1-*`). It went quiet at *any* visit to Prime, and BFTBrain's brief exploratory visits to Prime (about one epoch a minute) kept resetting it, so it never attacked long enough to strand the selector (both systems averaged ~9,500–12,000). To strand the selector, an attacker must keep attacking until the selector has truly settled.
 
-> [NOTE] Single runs. The hold/original cell uses the long trap run; a dedicated run is queued.
+> [NOTE] Single runs (rep 1). Means over 3 runs are in Section 7.4; they confirm every conclusion here. The hold/original attack time (18 s) comes from BFTBrain's own brief exploratory visits off Prime, which hold also attacks; the dedicated run shows that the original loses about as much to these as probing loses to failed probes.
+
+### 7.4 Repeats
+
+Three runs of each key cell (rep 1 is the run of Sections 6–7.3; reps 2–3 are `results/p3-<scenario>-<system>-r2/-r3`). Mean ± standard deviation; computed by `scripts/analyze_repeats.py`.
+
+| Scenario (metric) | Original | + probing |
+| --- | --- | --- |
+| Trap: throughput after the attack (1,080 s–end) | 4,710 ± 73 (stuck in 3/3) | 13,481 ± 945 |
+| Trap: time to return to Zyzzyva after the attack | never (3/3) | 216 ± 22 s (198–240) |
+| Trap: settled on Prime at | 820 ± 43 s | 838 ± 25 s |
+| On/off attack: average from 60 s | 11,370 ± 411 | 11,376 ± 335 |
+| No attack: average from 60 s | 17,946 ± 806 | 18,404 ± 650 |
+| Rebait: throughput from settling to 1,980 s | 4,741 ± 72 | 6,833 ± 109 |
+| Rebait: attacker's effective attack time after settling | 14 ± 5 s | 293 ± 42 s |
+| Hold: throughput from settling to 1,980 s | 4,652 (1 run) | 4,565 ± 87 |
+| Hold: attacker's effective attack time after settling | 18 s (1 run) | 67 ± 15 s |
+
+- **Every conclusion holds in all three runs.** The original is stranded in 3/3 trap runs; probing escapes in 3/3, always at the first probe after the attack ends.
+- **On/off: BFTBrain vs. fixed Zyzzyva.** With three runs BFTBrain averages 11,370, 4% above fixed Zyzzyva (10,904, 1 run) and ~10% below the ideal switcher (~12,600). The claim "adaptation brings no benefit" becomes "almost none".
+- **Run-to-run spread is ~3–7% of the mean** (larger in the no-attack and post-attack windows, where the single-machine drift dominates). Differences smaller than this, e.g. probing vs. original without an attack (+3%), are not significant.
+- **Probing's cost during the attack.** Between settling on Prime and the end of the attack, failed probes lower throughput from ~4,700 to ~4,100 req/s (`settle→1,080 s`: original 4,796 / 4,659 / 4,665, probing 4,270 / 4,074 / 3,955), with 2–3 failed probes per run. Under hold the cost over 19 minutes is −2% versus the original, because back-off spaces the probes out.
+- **Lower probe cap** (`p3-trap-probe40`, `--probe-cap 40`, 1 run): recovery 107 s, 16,465 req/s after the attack, same cost during the attack in this window (3 failed probes; the cap binds only later in a long attack). Not yet tested under hold, where a lower cap means more failed probes.
 
 ## 8 Related work
 

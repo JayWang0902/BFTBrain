@@ -1,0 +1,28 @@
+
+jaywang@Mac scripts % cd ~/BFTBrain/code && ../scripts/kill_process_port.sh 9026
+ && ../scripts/kill_process_port.sh 9046
+./run.sh CoordinatorServer -p 9020 -r pbft
+Process killed
+Process killed
+jaywang@Mac code % ./run.sh CoordinatorServer -p 9020 -r pbft
+Config value not found: demo.enabled
+Config value not found: protocol.general.f
+Config value not found: protocol.general.f
+Config value not found: protocol.general.f
+Config value not found: protocol.general.f
+Config value not found: protocol.general.f
+Config value not found: protocol.general.f
+Press Enter after all units are connected, to start the benchmark.
+03:25:55.151  Unit 0 is connected.
+03:25:56.158  Unit 1 is connected.
+03:25:57.177  Unit 2 is connected.
+03:25:58.194  Unit 3 is connected.
+03:26:04.252  Unit 4 is connected.
+
+Clients: [4]
+Nodes: [0, 1, 2, 3]
+Units initialized.
+Benchmark started.
+Available commands: "stop"
+$ ^C%
+jaywang@Mac code %

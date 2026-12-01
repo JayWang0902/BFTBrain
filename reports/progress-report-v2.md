@@ -43,10 +43,10 @@ Phase 1 is complete and Phase 2 is a short, three-run experiment for the Nov 7 u
 
 ## Next steps
 
-Phase 3's main experiments are done (Key result 4). Two additions make it ready for a paper:
+Phase 3's main experiments are done (Key result 4) and the key cells are repeated:
 
-1. **Repeats.** Every result so far is a single run; we will repeat the key runs three times to get error bars.
-2. **Probe tuning.** Return after a long attack takes ~3.5 minutes because the probe interval grows to 160 epochs during the attack; a lower cap should shorten this at the price of more failed probes.
+1. **Repeats (done).** Three runs per key cell confirm every conclusion: the original is stranded in 3/3 trap runs (4,710 ± 73 req/s after the attack); probing escapes in 3/3 (216 ± 22 s, 13,481 ± 945 req/s); on/off and no-attack differences are within run-to-run spread; rebait 6,833 ± 109 vs. 4,741 ± 72; hold 4,565 ± 87 vs. 4,652. Details in `paper/draft-v2.md` Section 7.4.
+2. **Probe tuning (first run).** A probe-interval cap of 40 instead of 320 epochs halves recovery (107 s); its cost under a long hold attack is not yet measured.
 
 Time-capped epochs (making each failed probe cheaper) are deferred.
 

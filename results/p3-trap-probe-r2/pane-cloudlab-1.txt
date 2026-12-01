@@ -1,0 +1,1960 @@
+block-execute   	avg: 66.89ms, max: 110.88ms, count: 1411
+current-episode 	value: 1546
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 1546049
+message-process 	avg: 18.22ms, max: 98.57ms, count: 22837
+proposal (since-start)	count: 1641707
+request-queue   	avg: 28.47ms, max: 123.20ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 1546, reportSequence=1546500
+notify learning agent for episode 1546, exchangeSequence=1546600
+epoch: 1546, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  1546
+{0} processCheckpoints, checkpointNum:  1546
+{0} Update last stable checkpoint to  1546
+{0} processCheckpoints, checkpointNum:  1546
+[EPISODE REPORT] episode 1546: protocol = prime , throughput = 4535.22req/s , ep
+isode time = 2.204964s, overall time = 1886.3243062198162s , time-ms = 179609659
+7331
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+22:43:18.233  Sending benchmark results to server.
+22:43:18.233  -- Node 0
+block-execute   	avg: 71.82ms, max: 110.01ms, count: 1408
+current-episode 	value: 1547
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 1547399
+message-process 	avg: 14.98ms, max: 65.27ms, count: 22697
+proposal (since-start)	count: 1643105
+request-queue   	avg: 23.57ms, max: 147.27ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 1547, reportSequence=1547500
+notify learning agent for episode 1547, exchangeSequence=1547600
+epoch: 1547, received next protocol: prime
+[EPISODE REPORT] episode 1547: protocol = prime , throughput = 4821.28req/s , ep
+isode time = 2.0741374s, overall time = 1888.3984436690807s , time-ms = 17960965
+99405
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1547
+{0} processCheckpoints, checkpointNum:  1547
+{0} Update last stable checkpoint to  1547
+{0} processCheckpoints, checkpointNum:  1547
+sending report for episode 1548, reportSequence=1548500
+notify learning agent for episode 1548, exchangeSequence=1548600
+epoch: 1548, received next protocol: prime
+22:43:21.242  Sending benchmark results to server.
+22:43:21.243  -- Node 0
+block-execute   	avg: 80.10ms, max: 180.18ms, count: 1350
+current-episode 	value: 1548
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 1548849
+message-process 	avg: 14.81ms, max: 101.91ms, count: 21523
+proposal (since-start)	count: 1644555
+request-queue   	avg: 22.66ms, max: 117.37ms
+slow-path       	ratio: 0.00
+
+
+{0} processCheckpoints, checkpointNum:  1548
+{0} processCheckpoints, checkpointNum:  1548
+{0} Update last stable checkpoint to  1548
+{0} processCheckpoints, checkpointNum:  1548
+[EPISODE REPORT] episode 1548: protocol = prime , throughput = 4803.30req/s , ep
+isode time = 2.0819025s, overall time = 1890.480346173048s , time-ms = 179609660
+1487
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+sending report for episode 1549, reportSequence=1549500
+notify learning agent for episode 1549, exchangeSequence=1549600
+epoch: 1549, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  1549
+{0} processCheckpoints, checkpointNum:  1549
+{0} Update last stable checkpoint to  1549
+{0} processCheckpoints, checkpointNum:  1549
+[EPISODE REPORT] episode 1549: protocol = prime , throughput = 4790.45req/s , ep
+isode time = 2.0874856s, overall time = 1892.5678317248821s , time-ms = 17960966
+03575
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} [ATTACK COST] time-ms=1796096603891 effective-ms=612652
+22:43:24.243  Sending benchmark results to server.
+22:43:24.244  -- Node 0
+block-execute   	avg: 74.98ms, max: 105.15ms, count: 1450
+current-episode 	value: 1550
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 1550299
+message-process 	avg: 13.98ms, max: 55.12ms, count: 23091
+proposal (since-start)	count: 1645995
+request-queue   	avg: 21.97ms, max: 55.25ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 1550, reportSequence=1550500
+notify learning agent for episode 1550, exchangeSequence=1550600
+epoch: 1550, received next protocol: prime
+[EPISODE REPORT] episode 1550: protocol = prime , throughput = 4567.03req/s , ep
+isode time = 2.189607s, overall time = 1894.7574386298656s , time-ms = 179609660
+5764
+{0} processCheckpoints, checkpointNum:  1550
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1550
+{0} Update last stable checkpoint to  1550
+{0} processCheckpoints, checkpointNum:  1550
+sending report for episode 1551, reportSequence=1551500
+notify learning agent for episode 1551, exchangeSequence=1551600
+epoch: 1551, received next protocol: prime
+22:43:27.244  Sending benchmark results to server.
+22:43:27.245  -- Node 0
+block-execute   	avg: 72.92ms, max: 105.14ms, count: 1400
+current-episode 	value: 1551
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 1551699
+message-process 	avg: 14.87ms, max: 68.03ms, count: 23452
+proposal (since-start)	count: 1647371
+request-queue   	avg: 23.37ms, max: 68.07ms
+slow-path       	ratio: 0.00
+
+
+[EPISODE REPORT] episode 1551: protocol = prime , throughput = 4561.02req/s , ep
+isode time = 2.192491s, overall time = 1896.9499296844006s , time-ms = 179609660
+7957
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1551
+{0} processCheckpoints, checkpointNum:  1551
+{0} Update last stable checkpoint to  1551
+{0} processCheckpoints, checkpointNum:  1551
+sending report for episode 1552, reportSequence=1552500
+notify learning agent for episode 1552, exchangeSequence=1552600
+epoch: 1552, received next protocol: prime
+[EPISODE REPORT] episode 1552: protocol = prime , throughput = 4585.35req/s , ep
+isode time = 2.180858s, overall time = 1899.1307875812054s , time-ms = 179609661
+0138
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1552
+{0} processCheckpoints, checkpointNum:  1552
+{0} Update last stable checkpoint to  1552
+{0} processCheckpoints, checkpointNum:  1552
+22:43:30.248  Sending benchmark results to server.
+22:43:30.248  -- Node 0
+block-execute   	avg: 74.50ms, max: 125.07ms, count: 1400
+current-episode 	value: 1553
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 1553049
+message-process 	avg: 15.33ms, max: 74.86ms, count: 22549
+proposal (since-start)	count: 1648712
+request-queue   	avg: 23.68ms, max: 123.55ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 1553, reportSequence=1553500
+notify learning agent for episode 1553, exchangeSequence=1553600
+epoch: 1553, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  1553
+[EPISODE REPORT] episode 1553: protocol = prime , throughput = 4792.35req/s , ep
+isode time = 2.0866575s, overall time = 1901.2174451053143s , time-ms = 17960966
+12225
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1553
+{0} Update last stable checkpoint to  1553
+{0} processCheckpoints, checkpointNum:  1553
+22:43:33.253  Sending benchmark results to server.
+22:43:33.253  -- Node 0
+block-execute   	avg: 67.19ms, max: 113.12ms, count: 1397
+current-episode 	value: 1554
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 1554449
+message-process 	avg: 18.29ms, max: 96.45ms, count: 22215
+proposal (since-start)	count: 1650155
+request-queue   	avg: 28.89ms, max: 178.34ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 1554, reportSequence=1554500
+notify learning agent for episode 1554, exchangeSequence=1554600
+epoch: 1554, received next protocol: prime
+[EPISODE REPORT] episode 1554: protocol = prime , throughput = 4798.47req/s , ep
+isode time = 2.0839992s, overall time = 1903.3014442622662s , time-ms = 17960966
+14309
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1554
+{0} processCheckpoints, checkpointNum:  1554
+{0} Update last stable checkpoint to  1554
+{0} processCheckpoints, checkpointNum:  1554
+sending report for episode 1555, reportSequence=1555500
+notify learning agent for episode 1555, exchangeSequence=1555600
+epoch: 1555, received next protocol: prime
+22:43:36.259  Sending benchmark results to server.
+22:43:36.259  -- Node 0
+block-execute   	avg: 73.52ms, max: 105.54ms, count: 1403
+current-episode 	value: 1555
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 1555899
+message-process 	avg: 13.95ms, max: 51.95ms, count: 22535
+proposal (since-start)	count: 1651605
+request-queue   	avg: 22.31ms, max: 135.22ms
+slow-path       	ratio: 0.00
+
+
+[EPISODE REPORT] episode 1555: protocol = prime , throughput = 4577.88req/s , ep
+isode time = 2.1844153s, overall time = 1905.4858596026897s , time-ms = 17960966
+16494
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1555
+{0} processCheckpoints, checkpointNum:  1555
+{0} Update last stable checkpoint to  1555
+{0} processCheckpoints, checkpointNum:  1555
+sending report for episode 1556, reportSequence=1556500
+notify learning agent for episode 1556, exchangeSequence=1556600
+epoch: 1556, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  1556
+{0} processCheckpoints, checkpointNum:  1556
+{0} Update last stable checkpoint to  1556
+[EPISODE REPORT] episode 1556: protocol = prime , throughput = 3981.65req/s , ep
+isode time = 2.5115237s, overall time = 1907.997383326292s , time-ms = 179609661
+9006
+{0} processCheckpoints, checkpointNum:  1556
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+22:43:39.263  Sending benchmark results to server.
+22:43:39.263  -- Node 0
+block-execute   	avg: 74.94ms, max: 104.97ms, count: 1400
+current-episode 	value: 1557
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 1557099
+message-process 	avg: 13.57ms, max: 52.47ms, count: 23336
+proposal (since-start)	count: 1652804
+request-queue   	avg: 21.32ms, max: 52.74ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 1557, reportSequence=1557500
+notify learning agent for episode 1557, exchangeSequence=1557600
+epoch: 1557, received next protocol: prime
+[EPISODE REPORT] episode 1557: protocol = prime , throughput = 4368.27req/s , ep
+isode time = 2.2892344s, overall time = 1910.2866177260876s , time-ms = 17960966
+21295
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1557
+{0} processCheckpoints, checkpointNum:  1557
+{0} Update last stable checkpoint to  1557
+{0} processCheckpoints, checkpointNum:  1557
+22:43:42.268  Sending benchmark results to server.
+22:43:42.269  -- Node 0
+block-execute   	avg: 71.34ms, max: 226.75ms, count: 1217
+current-episode 	value: 1558
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 1558449
+message-process 	avg: 24.21ms, max: 147.57ms, count: 19715
+proposal (since-start)	count: 1654137
+request-queue   	avg: 38.44ms, max: 154.57ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 1558, reportSequence=1558500
+notify learning agent for episode 1558, exchangeSequence=1558600
+epoch: 1558, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  1558
+[EPISODE REPORT] episode 1558: protocol = prime , throughput = 4823.33req/s , ep
+isode time = 2.0732553s, overall time = 1912.3598730266094s , time-ms = 17960966
+23369
+{0} processCheckpoints, checkpointNum:  1558
+{0} Update last stable checkpoint to  1558
+{0} nextProtocol = prime
+{0} processCheckpoints, checkpointNum:  1558
+leader mode set to be stable for the next episode
+sending report for episode 1559, reportSequence=1559500
+notify learning agent for episode 1559, exchangeSequence=1559600
+epoch: 1559, received next protocol: prime
+22:43:45.273  Sending benchmark results to server.
+22:43:45.273  -- Node 0
+block-execute   	avg: 72.46ms, max: 181.04ms, count: 1333
+current-episode 	value: 1559
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 1559899
+message-process 	avg: 20.51ms, max: 147.58ms, count: 21589
+proposal (since-start)	count: 1655582
+request-queue   	avg: 31.13ms, max: 147.69ms
+slow-path       	ratio: 0.00
+
+
+{0} processCheckpoints, checkpointNum:  1559
+{0} processCheckpoints, checkpointNum:  1559
+{0} Update last stable checkpoint to  1559
+{0} processCheckpoints, checkpointNum:  1559
+[EPISODE REPORT] episode 1559: protocol = prime , throughput = 4811.04req/s , ep
+isode time = 2.0785534s, overall time = 1914.438426464796s , time-ms = 179609662
+5447
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+sending report for episode 1560, reportSequence=1560500
+notify learning agent for episode 1560, exchangeSequence=1560600
+epoch: 1560, received next protocol: prime
+[EPISODE REPORT] episode 1560: protocol = prime , throughput = 4574.81req/s , ep
+isode time = 2.185882s, overall time = 1916.6243085563183s , time-ms = 179609662
+7633
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1560
+{0} processCheckpoints, checkpointNum:  1560
+{0} Update last stable checkpoint to  1560
+{0} processCheckpoints, checkpointNum:  1560
+22:43:48.275  Sending benchmark results to server.
+22:43:48.275  -- Node 0
+block-execute   	avg: 71.95ms, max: 106.16ms, count: 1450
+current-episode 	value: 1561
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 1561299
+message-process 	avg: 15.71ms, max: 67.44ms, count: 23409
+proposal (since-start)	count: 1656973
+request-queue   	avg: 24.68ms, max: 67.62ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 1561, reportSequence=1561500
+notify learning agent for episode 1561, exchangeSequence=1561600
+epoch: 1561, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  1561
+{0} processCheckpoints, checkpointNum:  1561
+{0} Update last stable checkpoint to  1561
+{0} processCheckpoints, checkpointNum:  1561
+[EPISODE REPORT] episode 1561: protocol = prime , throughput = 4817.32req/s , ep
+isode time = 2.075841s, overall time = 1918.7001495063305s , time-ms = 179609662
+9709
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+sending report for episode 1562, reportSequence=1562500
+notify learning agent for episode 1562, exchangeSequence=1562600
+epoch: 1562, received next protocol: prime
+22:43:51.277  Sending benchmark results to server.
+22:43:51.278  -- Node 0
+block-execute   	avg: 74.25ms, max: 165.60ms, count: 1400
+current-episode 	value: 1562
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 1562747
+message-process 	avg: 16.96ms, max: 103.22ms, count: 22214
+proposal (since-start)	count: 1658419
+request-queue   	avg: 24.59ms, max: 103.42ms
+slow-path       	ratio: 0.00
+
+
+{0} processCheckpoints, checkpointNum:  1562
+{0} processCheckpoints, checkpointNum:  1562
+{0} Update last stable checkpoint to  1562
+{0} processCheckpoints, checkpointNum:  1562
+[EPISODE REPORT] episode 1562: protocol = prime , throughput = 4598.02req/s , ep
+isode time = 2.1748505s, overall time = 1920.8749999701977s , time-ms = 17960966
+31885
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+sending report for episode 1563, reportSequence=1563500
+notify learning agent for episode 1563, exchangeSequence=1563600
+epoch: 1563, received next protocol: prime
+{0} [ATTACK COST] time-ms=1796096633941 effective-ms=612652
+[EPISODE REPORT] episode 1563: protocol = prime , throughput = 4809.33req/s , ep
+isode time = 2.0792923s, overall time = 1922.954292267561s , time-ms = 179609663
+3964
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1563
+{0} processCheckpoints, checkpointNum:  1563
+{0} Update last stable checkpoint to  1563
+{0} processCheckpoints, checkpointNum:  1563
+22:43:54.282  Sending benchmark results to server.
+22:43:54.282  -- Node 0
+block-execute   	avg: 70.96ms, max: 109.63ms, count: 1448
+current-episode 	value: 1564
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 1564149
+message-process 	avg: 16.13ms, max: 88.11ms, count: 23155
+proposal (since-start)	count: 1659810
+request-queue   	avg: 24.46ms, max: 88.21ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 1564, reportSequence=1564500
+notify learning agent for episode 1564, exchangeSequence=1564600
+epoch: 1564, received next protocol: prime
+[EPISODE REPORT] episode 1564: protocol = prime , throughput = 4594.34req/s , ep
+isode time = 2.176589s, overall time = 1925.130881279707s , time-ms = 1796096636
+141
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1564
+{0} processCheckpoints, checkpointNum:  1564
+{0} Update last stable checkpoint to  1564
+{0} processCheckpoints, checkpointNum:  1564
+sending report for episode 1565, reportSequence=1565500
+22:43:57.284  Sending benchmark results to server.
+22:43:57.286  -- Node 0
+block-execute   	avg: 71.51ms, max: 107.34ms, count: 1402
+current-episode 	value: 1565
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 1565549
+message-process 	avg: 15.18ms, max: 67.74ms, count: 22675
+proposal (since-start)	count: 1661206
+request-queue   	avg: 23.76ms, max: 153.20ms
+slow-path       	ratio: 0.00
+
+
+notify learning agent for episode 1565, exchangeSequence=1565600
+epoch: 1565, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  1565
+{0} processCheckpoints, checkpointNum:  1565
+{0} Update last stable checkpoint to  1565
+[EPISODE REPORT] episode 1565: protocol = prime , throughput = 4570.56req/s , ep
+isode time = 2.1879148s, overall time = 1927.3187961280346s , time-ms = 17960966
+38329
+{0} nextProtocol = prime
+{0} processCheckpoints, checkpointNum:  1565
+leader mode set to be stable for the next episode
+sending report for episode 1566, reportSequence=1566500
+notify learning agent for episode 1566, exchangeSequence=1566600
+epoch: 1566, received next protocol: zyzzyva
+22:44:00.290  Sending benchmark results to server.
+22:44:00.308  -- Node 0
+block-execute   	avg: 71.73ms, max: 168.95ms, count: 1350
+current-episode 	value: 1566
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 1566858
+message-process 	avg: 16.49ms, max: 104.63ms, count: 22634
+proposal (since-start)	count: 1662552
+request-queue   	avg: 25.73ms, max: 104.81ms
+slow-path       	ratio: 0.00
+
+
+[EPISODE REPORT] episode 1566: protocol = prime , throughput = 4388.69req/s , ep
+isode time = 2.2785866s, overall time = 1929.5973827540874s , time-ms = 17960966
+40608
+{0} processCheckpoints, checkpointNum:  1566
+{0} nextProtocol = zyzzyva
+{0} processCheckpoints, checkpointNum:  1566
+leader mode set to be stable for the next episode
+{0} Update last stable checkpoint to  1566
+{0} processCheckpoints, checkpointNum:  1566
+{0} [ATTACK STATE] time-ms=1796096640665 attacking=false protocol=zyzzyva effect
+ive=false timer-ms=20
+sending report for episode 1567, reportSequence=1567500
+notify learning agent for episode 1567, exchangeSequence=1567600
+epoch: 1567, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1567: protocol = zyzzyva , throughput = 15091.24req/s ,
+ episode time = 0.66263616s, overall time = 1930.260018914938s , time-ms = 17960
+96641271
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1567
+{0} processCheckpoints, checkpointNum:  1567
+{0} Update last stable checkpoint to  1567
+{0} processCheckpoints, checkpointNum:  1567
+sending report for episode 1568, reportSequence=1568500
+notify learning agent for episode 1568, exchangeSequence=1568600
+epoch: 1568, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1568: protocol = zyzzyva , throughput = 14770.51req/s ,
+ episode time = 0.67702484s, overall time = 1930.9370437562466s , time-ms = 1796
+096641948
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1568
+{0} processCheckpoints, checkpointNum:  1568
+{0} Update last stable checkpoint to  1568
+{0} processCheckpoints, checkpointNum:  1568
+sending report for episode 1569, reportSequence=1569500
+notify learning agent for episode 1569, exchangeSequence=1569600
+epoch: 1569, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1569: protocol = zyzzyva , throughput = 15117.54req/s ,
+ episode time = 0.6614832s, overall time = 1931.5985269844532s , time-ms = 17960
+96642610
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1569
+{0} processCheckpoints, checkpointNum:  1569
+{0} Update last stable checkpoint to  1569
+{0} processCheckpoints, checkpointNum:  1569
+sending report for episode 1570, reportSequence=1570500
+notify learning agent for episode 1570, exchangeSequence=1570600
+epoch: 1570, received next protocol: zyzzyva
+22:44:03.291  Sending benchmark results to server.
+22:44:03.292  -- Node 0
+block-execute   	avg: 67.62ms, max: 139.51ms, count: 1369
+current-episode 	value: 1570
+current-protocol	value: zyzzyva
+in-dark			value: false
+last-executed-sequence	num: 1570994
+message-process 	avg: 20.13ms, max: 90.70ms, count: 22165
+proposal (since-start)	count: 1667133
+request-queue   	avg: 31.21ms, max: 132.20ms
+slow-path       	ratio: 0.00
+
+
+[EPISODE REPORT] episode 1570: protocol = zyzzyva , throughput = 14565.97req/s ,
+ episode time = 0.68653154s, overall time = 1932.285058528185s , time-ms = 17960
+96643296
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1570
+{0} processCheckpoints, checkpointNum:  1570
+{0} Update last stable checkpoint to  1570
+{0} processCheckpoints, checkpointNum:  1570
+sending report for episode 1571, reportSequence=1571500
+notify learning agent for episode 1571, exchangeSequence=1571600
+epoch: 1571, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1571: protocol = zyzzyva , throughput = 14429.43req/s ,
+ episode time = 0.693028s, overall time = 1932.97808650136s , time-ms = 17960966
+43993
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1571
+{0} Update last stable checkpoint to  1571
+{0} processCheckpoints, checkpointNum:  1571
+{0} processCheckpoints, checkpointNum:  1571
+sending report for episode 1572, reportSequence=1572500
+notify learning agent for episode 1572, exchangeSequence=1572600
+epoch: 1572, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1572: protocol = zyzzyva , throughput = 13946.55req/s ,
+ episode time = 0.71702296s, overall time = 1933.6951094567776s , time-ms = 1796
+096644710
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1572
+{0} processCheckpoints, checkpointNum:  1572
+{0} Update last stable checkpoint to  1572
+{0} processCheckpoints, checkpointNum:  1572
+sending report for episode 1573, reportSequence=1573500
+notify learning agent for episode 1573, exchangeSequence=1573600
+epoch: 1573, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1573: protocol = zyzzyva , throughput = 14158.63req/s ,
+ episode time = 0.70628315s, overall time = 1934.401392608881s , time-ms = 17960
+96645417
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1573
+{0} processCheckpoints, checkpointNum:  1573
+{0} Update last stable checkpoint to  1573
+{0} processCheckpoints, checkpointNum:  1573
+sending report for episode 1574, reportSequence=1574500
+notify learning agent for episode 1574, exchangeSequence=1574600
+epoch: 1574, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1574: protocol = zyzzyva , throughput = 15539.04req/s ,
+ episode time = 0.6435405s, overall time = 1935.0449331104755s , time-ms = 17960
+96646061
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1574
+{0} processCheckpoints, checkpointNum:  1574
+{0} Update last stable checkpoint to  1574
+{0} processCheckpoints, checkpointNum:  1574
+22:44:06.296  Sending benchmark results to server.
+22:44:06.297  -- Node 0
+block-execute   	avg: 6.07ms, max: 120.76ms, count: 3782
+current-episode 	value: 1575
+current-protocol	value: zyzzyva
+in-dark			value: false
+last-executed-sequence	num: 1575254
+message-process 	avg: 29.88ms, max: 102.80ms, count: 39087
+proposal (since-start)	count: 1671958
+request-queue   	avg: 31.74ms, max: 116.68ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 1575, reportSequence=1575500
+notify learning agent for episode 1575, exchangeSequence=1575600
+epoch: 1575, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1575: protocol = zyzzyva , throughput = 13819.98req/s ,
+ episode time = 0.7235902s, overall time = 1935.7685233056545s , time-ms = 17960
+96646784
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1575
+{0} processCheckpoints, checkpointNum:  1575
+{0} Update last stable checkpoint to  1575
+{0} processCheckpoints, checkpointNum:  1575
+sending report for episode 1576, reportSequence=1576500
+notify learning agent for episode 1576, exchangeSequence=1576600
+epoch: 1576, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1576: protocol = zyzzyva , throughput = 16295.04req/s ,
+ episode time = 0.61368364s, overall time = 1936.3822069466114s , time-ms = 1796
+096647398
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1576
+{0} Update last stable checkpoint to  1576
+{0} processCheckpoints, checkpointNum:  1576
+{0} processCheckpoints, checkpointNum:  1576
+sending report for episode 1577, reportSequence=1577500
+notify learning agent for episode 1577, exchangeSequence=1577600
+epoch: 1577, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1577: protocol = zyzzyva , throughput = 16503.55req/s ,
+ episode time = 0.6059301s, overall time = 1936.988137036562s , time-ms = 179609
+6648004
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1577
+{0} processCheckpoints, checkpointNum:  1577
+{0} Update last stable checkpoint to  1577
+{0} processCheckpoints, checkpointNum:  1577
+sending report for episode 1578, reportSequence=1578500
+notify learning agent for episode 1578, exchangeSequence=1578600
+epoch: 1578, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1578: protocol = zyzzyva , throughput = 17447.74req/s ,
+ episode time = 0.5731402s, overall time = 1937.5612772405148s , time-ms = 17960
+96648578
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1578
+{0} processCheckpoints, checkpointNum:  1578
+{0} Update last stable checkpoint to  1578
+{0} processCheckpoints, checkpointNum:  1578
+sending report for episode 1579, reportSequence=1579500
+notify learning agent for episode 1579, exchangeSequence=1579600
+epoch: 1579, received next protocol: sbft
+22:44:09.297  Sending benchmark results to server.
+22:44:09.298  -- Node 0
+block-execute   	avg: 19.80us, max: 3.95ms, count: 4323
+current-episode 	value: 1579
+current-protocol	value: zyzzyva
+in-dark			value: false
+last-executed-sequence	num: 1579959
+message-process 	avg: 32.58ms, max: 72.81ms, count: 43229
+proposal (since-start)	count: 1677229
+request-queue   	avg: 33.44ms, max: 84.11ms
+slow-path       	ratio: 0.00
+
+
+[EPISODE REPORT] episode 1579: protocol = zyzzyva , throughput = 13526.10req/s ,
+ episode time = 0.7393116s, overall time = 1938.3005888164043s , time-ms = 17960
+96649317
+{0} nextProtocol = sbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1579
+{0} processCheckpoints, checkpointNum:  1579
+{0} Update last stable checkpoint to  1579
+{0} processCheckpoints, checkpointNum:  1579
+{0} [ATTACK STATE] time-ms=1796096649405 attacking=false protocol=sbft effective
+=false timer-ms=20
+sending report for episode 1580, reportSequence=1580500
+notify learning agent for episode 1580, exchangeSequence=1580600
+epoch: 1580, received next protocol: cheapbft
+[EPISODE REPORT] episode 1580: protocol = sbft , throughput = 12236.81req/s , ep
+isode time = 0.81720614s, overall time = 1939.1177949607372s , time-ms = 1796096
+650135
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1580
+{0} processCheckpoints, checkpointNum:  1580
+{0} Update last stable checkpoint to  1580
+{0} processCheckpoints, checkpointNum:  1580
+{0} [ATTACK STATE] time-ms=1796096650217 attacking=false protocol=cheapbft effec
+tive=false timer-ms=20
+sending report for episode 1581, reportSequence=1581500
+notify learning agent for episode 1581, exchangeSequence=1581600
+epoch: 1581, received next protocol: prime
+[EPISODE REPORT] episode 1581: protocol = cheapbft , throughput = 12942.01req/s
+, episode time = 0.7726775s, overall time = 1939.8904724419117s , time-ms = 1796
+096650908
+{0} processCheckpoints, checkpointNum:  1581
+{0} nextProtocol = prime
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1581
+{0} Update last stable checkpoint to  1581
+{0} processCheckpoints, checkpointNum:  1581
+{0} [ATTACK STATE] time-ms=1796096650940 attacking=false protocol=prime effectiv
+e=false timer-ms=20
+sending report for episode 1582, reportSequence=1582500
+notify learning agent for episode 1582, exchangeSequence=1582600
+epoch: 1582, received next protocol: zyzzyva
+22:44:12.303  Sending benchmark results to server.
+22:44:12.303  -- Node 0
+block-execute   	avg: 17.61us, max: 2.03ms, count: 4555
+current-episode 	value: 1582
+current-protocol	value: prime
+in-dark			value: false
+last-executed-sequence	num: 1582649
+message-process 	avg: 30.39ms, max: 82.11ms, count: 45542
+proposal (since-start)	count: 1679972
+request-queue   	avg: 30.98ms, max: 82.32ms
+slow-path       	ratio: 0.00
+
+
+[EPISODE REPORT] episode 1582: protocol = prime , throughput = 4841.22req/s , ep
+isode time = 2.0655951s, overall time = 1941.9560675919056s , time-ms = 17960966
+52974
+{0} nextProtocol = zyzzyva
+{0} processCheckpoints, checkpointNum:  1582
+{0} processCheckpoints, checkpointNum:  1582
+{0} Update last stable checkpoint to  1582
+{0} processCheckpoints, checkpointNum:  1582
+leader mode set to be stable for the next episode
+{0} [ATTACK STATE] time-ms=1796096653028 attacking=false protocol=zyzzyva effect
+ive=false timer-ms=20
+sending report for episode 1583, reportSequence=1583500
+notify learning agent for episode 1583, exchangeSequence=1583600
+epoch: 1583, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1583: protocol = zyzzyva , throughput = 15910.29req/s ,
+ episode time = 0.62852424s, overall time = 1942.5845918357372s , time-ms = 1796
+096653602
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1583
+{0} processCheckpoints, checkpointNum:  1583
+{0} Update last stable checkpoint to  1583
+{0} processCheckpoints, checkpointNum:  1583
+sending report for episode 1584, reportSequence=1584500
+notify learning agent for episode 1584, exchangeSequence=1584600
+epoch: 1584, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1584: protocol = zyzzyva , throughput = 15576.95req/s ,
+ episode time = 0.6419743s, overall time = 1943.226566106081s , time-ms = 179609
+6654245
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1584
+{0} processCheckpoints, checkpointNum:  1584
+{0} Update last stable checkpoint to  1584
+{0} processCheckpoints, checkpointNum:  1584
+sending report for episode 1585, reportSequence=1585500
+notify learning agent for episode 1585, exchangeSequence=1585600
+epoch: 1585, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1585: protocol = zyzzyva , throughput = 14675.07req/s ,
+ episode time = 0.6814279s, overall time = 1943.9079940021038s , time-ms = 17960
+96654926
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1585
+{0} processCheckpoints, checkpointNum:  1585
+{0} Update last stable checkpoint to  1585
+{0} processCheckpoints, checkpointNum:  1585
+sending report for episode 1586, reportSequence=1586500
+22:44:15.308  Sending benchmark results to server.
+22:44:15.308  -- Node 0
+block-execute   	avg: 11.13ms, max: 103.47ms, count: 3121
+current-episode 	value: 1586
+current-protocol	value: zyzzyva
+in-dark			value: false
+last-executed-sequence	num: 1586541
+message-process 	avg: 27.72ms, max: 97.61ms, count: 39299
+proposal (since-start)	count: 1684337
+request-queue   	avg: 34.88ms, max: 97.80ms
+slow-path       	ratio: 0.00
+
+
+notify learning agent for episode 1586, exchangeSequence=1586600
+epoch: 1586, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1586: protocol = zyzzyva , throughput = 13709.64req/s ,
+ episode time = 0.72941357s, overall time = 1944.6374075710773s , time-ms = 1796
+096655656
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1586
+{0} Update last stable checkpoint to  1586
+{0} processCheckpoints, checkpointNum:  1586
+{0} processCheckpoints, checkpointNum:  1586
+sending report for episode 1587, reportSequence=1587500
+notify learning agent for episode 1587, exchangeSequence=1587600
+epoch: 1587, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1587: protocol = zyzzyva , throughput = 17380.22req/s ,
+ episode time = 0.57536674s, overall time = 1945.2127743065357s , time-ms = 1796
+096656231
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1587
+{0} Update last stable checkpoint to  1587
+{0} processCheckpoints, checkpointNum:  1587
+{0} processCheckpoints, checkpointNum:  1587
+sending report for episode 1588, reportSequence=1588500
+notify learning agent for episode 1588, exchangeSequence=1588600
+epoch: 1588, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1588: protocol = zyzzyva , throughput = 14571.02req/s ,
+ episode time = 0.6862938s, overall time = 1945.8990680873394s , time-ms = 17960
+96656918
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1588
+{0} processCheckpoints, checkpointNum:  1588
+{0} Update last stable checkpoint to  1588
+{0} processCheckpoints, checkpointNum:  1588
+sending report for episode 1589, reportSequence=1589500
+notify learning agent for episode 1589, exchangeSequence=1589600
+epoch: 1589, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1589: protocol = zyzzyva , throughput = 16190.78req/s ,
+ episode time = 0.61763537s, overall time = 1946.5167034566402s , time-ms = 1796
+096657536
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1589
+{0} Update last stable checkpoint to  1589
+{0} processCheckpoints, checkpointNum:  1589
+{0} processCheckpoints, checkpointNum:  1589
+sending report for episode 1590, reportSequence=1590500
+notify learning agent for episode 1590, exchangeSequence=1590600
+epoch: 1590, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1590: protocol = zyzzyva , throughput = 14291.29req/s ,
+ episode time = 0.69972664s, overall time = 1947.2164300978184s , time-ms = 1796
+096658236
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1590
+{0} processCheckpoints, checkpointNum:  1590
+{0} Update last stable checkpoint to  1590
+{0} processCheckpoints, checkpointNum:  1590
+22:44:18.309  Sending benchmark results to server.
+22:44:18.310  -- Node 0
+block-execute   	avg: 11.63ms, max: 104.51ms, count: 3426
+current-episode 	value: 1591
+current-protocol	value: zyzzyva
+in-dark			value: false
+last-executed-sequence	num: 1591126
+message-process 	avg: 27.31ms, max: 81.74ms, count: 37358
+proposal (since-start)	count: 1689559
+request-queue   	avg: 30.48ms, max: 82.48ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 1591, reportSequence=1591500
+notify learning agent for episode 1591, exchangeSequence=1591600
+epoch: 1591, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1591: protocol = zyzzyva , throughput = 16824.65req/s ,
+ episode time = 0.5943659s, overall time = 1947.8107959926128s , time-ms = 17960
+96658830
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1591
+{0} processCheckpoints, checkpointNum:  1591
+{0} Update last stable checkpoint to  1591
+{0} processCheckpoints, checkpointNum:  1591
+sending report for episode 1592, reportSequence=1592500
+notify learning agent for episode 1592, exchangeSequence=1592600
+epoch: 1592, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1592: protocol = zyzzyva , throughput = 18711.33req/s ,
+ episode time = 0.5344357s, overall time = 1948.3452316820621s , time-ms = 17960
+96659365
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1592
+{0} processCheckpoints, checkpointNum:  1592
+{0} Update last stable checkpoint to  1592
+{0} processCheckpoints, checkpointNum:  1592
+sending report for episode 1593, reportSequence=1593500
+notify learning agent for episode 1593, exchangeSequence=1593600
+epoch: 1593, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1593: protocol = zyzzyva , throughput = 14303.56req/s ,
+ episode time = 0.69912684s, overall time = 1949.0443585217s , time-ms = 1796096
+660064
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1593
+{0} processCheckpoints, checkpointNum:  1593
+{0} Update last stable checkpoint to  1593
+{0} processCheckpoints, checkpointNum:  1593
+sending report for episode 1594, reportSequence=1594500
+notify learning agent for episode 1594, exchangeSequence=1594600
+epoch: 1594, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1594: protocol = zyzzyva , throughput = 14329.48req/s ,
+ episode time = 0.6978619s, overall time = 1949.7422204315662s , time-ms = 17960
+96660762
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1594
+{0} processCheckpoints, checkpointNum:  1594
+{0} Update last stable checkpoint to  1594
+{0} processCheckpoints, checkpointNum:  1594
+sending report for episode 1595, reportSequence=1595500
+notify learning agent for episode 1595, exchangeSequence=1595600
+epoch: 1595, received next protocol: zyzzyva
+22:44:21.312  Sending benchmark results to server.
+22:44:21.313  -- Node 0
+block-execute   	avg: 16.30us, max: 1.67ms, count: 4590
+current-episode 	value: 1595
+current-protocol	value: zyzzyva
+in-dark			value: false
+last-executed-sequence	num: 1595964
+message-process 	avg: 30.69ms, max: 64.81ms, count: 45896
+proposal (since-start)	count: 1694903
+request-queue   	avg: 31.41ms, max: 65.01ms
+slow-path       	ratio: 0.00
+
+
+[EPISODE REPORT] episode 1595: protocol = zyzzyva , throughput = 17506.47req/s ,
+ episode time = 0.5712175s, overall time = 1950.3134379088879s , time-ms = 17960
+96661334
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1595
+{0} processCheckpoints, checkpointNum:  1595
+{0} Update last stable checkpoint to  1595
+{0} processCheckpoints, checkpointNum:  1595
+sending report for episode 1596, reportSequence=1596500
+notify learning agent for episode 1596, exchangeSequence=1596600
+epoch: 1596, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1596: protocol = zyzzyva , throughput = 14636.69req/s ,
+ episode time = 0.6832147s, overall time = 1950.9966526329517s , time-ms = 17960
+96662017
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1596
+{0} processCheckpoints, checkpointNum:  1596
+{0} Update last stable checkpoint to  1596
+{0} processCheckpoints, checkpointNum:  1596
+sending report for episode 1597, reportSequence=1597500
+notify learning agent for episode 1597, exchangeSequence=1597600
+epoch: 1597, received next protocol: sbft
+[EPISODE REPORT] episode 1597: protocol = zyzzyva , throughput = 11949.41req/s ,
+ episode time = 0.8368613s, overall time = 1951.833513945341s , time-ms = 179609
+6662854
+{0} nextProtocol = sbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1597
+{0} processCheckpoints, checkpointNum:  1597
+{0} Update last stable checkpoint to  1597
+{0} processCheckpoints, checkpointNum:  1597
+{0} [ATTACK STATE] time-ms=1796096662924 attacking=false protocol=sbft effective
+=false timer-ms=20
+sending report for episode 1598, reportSequence=1598500
+notify learning agent for episode 1598, exchangeSequence=1598600
+epoch: 1598, received next protocol: cheapbft
+{0} [ATTACK COST] time-ms=1796096663958 effective-ms=612652
+[EPISODE REPORT] episode 1598: protocol = sbft , throughput = 8483.33req/s , epi
+sode time = 1.1787827s, overall time = 1953.0122966468334s , time-ms = 179609666
+4033
+{0} nextProtocol = cheapbft
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1598
+{0} processCheckpoints, checkpointNum:  1598
+{0} Update last stable checkpoint to  1598
+{0} processCheckpoints, checkpointNum:  1598
+{0} [ATTACK STATE] time-ms=1796096664063 attacking=false protocol=cheapbft effec
+tive=false timer-ms=20
+22:44:24.317  Sending benchmark results to server.
+22:44:24.319  -- Node 0
+block-execute   	avg: 16.55us, max: 3.81ms, count: 4665
+current-episode 	value: 1599
+current-protocol	value: cheapbft
+in-dark			value: false
+last-executed-sequence	num: 1599341
+message-process 	avg: 30.30ms, max: 68.10ms, count: 46650
+proposal (since-start)	count: 1698633
+request-queue   	avg: 30.90ms, max: 68.28ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 1599, reportSequence=1599500
+notify learning agent for episode 1599, exchangeSequence=1599600
+epoch: 1599, received next protocol: prime
+{0} processCheckpoints, checkpointNum:  1599
+[EPISODE REPORT] episode 1599: protocol = cheapbft , throughput = 11809.51req/s
+, episode time = 0.846775s, overall time = 1953.8590716421604s , time-ms = 17960
+96664881
+{0} processCheckpoints, checkpointNum:  1599
+{0} nextProtocol = prime
+{0} Update last stable checkpoint to  1599
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1599
+{0} [ATTACK STATE] time-ms=1796096664885 attacking=false protocol=prime effectiv
+e=false timer-ms=20
+sending report for episode 1600, reportSequence=1600500
+notify learning agent for episode 1600, exchangeSequence=1600600
+epoch: 1600, received next protocol: zyzzyva
+{0} processCheckpoints, checkpointNum:  1600
+[EPISODE REPORT] episode 1600: protocol = prime , throughput = 4541.18req/s , ep
+isode time = 2.2020721s, overall time = 1956.061143785715s , time-ms = 179609666
+7083
+{0} processCheckpoints, checkpointNum:  1600
+{0} Update last stable checkpoint to  1600
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1600
+{0} [ATTACK STATE] time-ms=1796096667163 attacking=false protocol=zyzzyva effect
+ive=false timer-ms=20
+22:44:27.322  Sending benchmark results to server.
+22:44:27.322  -- Node 0
+block-execute   	avg: 349.38us, max: 19.24ms, count: 3690
+current-episode 	value: 1601
+current-protocol	value: zyzzyva
+in-dark			value: false
+last-executed-sequence	num: 1601449
+message-process 	avg: 35.80ms, max: 106.19ms, count: 39365
+proposal (since-start)	count: 1700788
+request-queue   	avg: 38.39ms, max: 106.44ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 1601, reportSequence=1601500
+notify learning agent for episode 1601, exchangeSequence=1601600
+epoch: 1601, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1601: protocol = zyzzyva , throughput = 17768.97req/s ,
+ episode time = 0.56277883s, overall time = 1956.6239226162434s , time-ms = 1796
+096667646
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1601
+{0} processCheckpoints, checkpointNum:  1601
+{0} Update last stable checkpoint to  1601
+{0} processCheckpoints, checkpointNum:  1601
+sending report for episode 1602, reportSequence=1602500
+notify learning agent for episode 1602, exchangeSequence=1602600
+epoch: 1602, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1602: protocol = zyzzyva , throughput = 10878.64req/s ,
+ episode time = 0.91923285s, overall time = 1957.5431554615498s , time-ms = 1796
+096668565
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1602
+{0} processCheckpoints, checkpointNum:  1602
+{0} Update last stable checkpoint to  1602
+{0} processCheckpoints, checkpointNum:  1602
+sending report for episode 1603, reportSequence=1603500
+notify learning agent for episode 1603, exchangeSequence=1603600
+epoch: 1603, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1603: protocol = zyzzyva , throughput = 15897.10req/s ,
+ episode time = 0.6290454s, overall time = 1958.1722008883953s , time-ms = 17960
+96669195
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1603
+{0} processCheckpoints, checkpointNum:  1603
+{0} Update last stable checkpoint to  1603
+{0} processCheckpoints, checkpointNum:  1603
+sending report for episode 1604, reportSequence=1604500
+notify learning agent for episode 1604, exchangeSequence=1604600
+epoch: 1604, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1604: protocol = zyzzyva , throughput = 11498.89req/s ,
+ episode time = 0.8696489s, overall time = 1959.0418497622013s , time-ms = 17960
+96670064
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1604
+{0} processCheckpoints, checkpointNum:  1604
+{0} Update last stable checkpoint to  1604
+{0} processCheckpoints, checkpointNum:  1604
+22:44:30.327  Sending benchmark results to server.
+22:44:30.331  -- Node 0
+block-execute   	avg: 30.01ms, max: 158.60ms, count: 2065
+current-episode 	value: 1605
+current-protocol	value: zyzzyva
+in-dark			value: false
+last-executed-sequence	num: 1605457
+message-process 	avg: 26.51ms, max: 89.19ms, count: 29287
+proposal (since-start)	count: 1705450
+request-queue   	avg: 36.01ms, max: 89.39ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 1605, reportSequence=1605500
+notify learning agent for episode 1605, exchangeSequence=1605600
+epoch: 1605, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1605: protocol = zyzzyva , throughput = 13261.55req/s ,
+ episode time = 0.75405985s, overall time = 1959.795909613371s , time-ms = 17960
+96670819
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1605
+{0} processCheckpoints, checkpointNum:  1605
+{0} Update last stable checkpoint to  1605
+{0} processCheckpoints, checkpointNum:  1605
+sending report for episode 1606, reportSequence=1606500
+notify learning agent for episode 1606, exchangeSequence=1606600
+epoch: 1606, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1606: protocol = zyzzyva , throughput = 13951.93req/s ,
+ episode time = 0.71674657s, overall time = 1960.5126561820507s , time-ms = 1796
+096671536
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1606
+{0} processCheckpoints, checkpointNum:  1606
+{0} Update last stable checkpoint to  1606
+{0} processCheckpoints, checkpointNum:  1606
+sending report for episode 1607, reportSequence=1607500
+notify learning agent for episode 1607, exchangeSequence=1607600
+epoch: 1607, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1607: protocol = zyzzyva , throughput = 14307.29req/s ,
+ episode time = 0.69894433s, overall time = 1961.2116005122662s , time-ms = 1796
+096672235
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1607
+{0} processCheckpoints, checkpointNum:  1607
+{0} Update last stable checkpoint to  1607
+{0} processCheckpoints, checkpointNum:  1607
+sending report for episode 1608, reportSequence=1608500
+notify learning agent for episode 1608, exchangeSequence=1608600
+epoch: 1608, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1608: protocol = zyzzyva , throughput = 14514.28req/s ,
+ episode time = 0.6889765s, overall time = 1961.9005770385265s , time-ms = 17960
+96672924
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1608
+{0} processCheckpoints, checkpointNum:  1608
+{0} Update last stable checkpoint to  1608
+{0} processCheckpoints, checkpointNum:  1608
+sending report for episode 1609, reportSequence=1609500
+notify learning agent for episode 1609, exchangeSequence=1609600
+22:44:33.328  Sending benchmark results to server.
+22:44:33.329  -- Node 0
+block-execute   	avg: 2.83ms, max: 157.09ms, count: 3903
+current-episode 	value: 1609
+current-protocol	value: zyzzyva
+in-dark			value: false
+last-executed-sequence	num: 1609667
+message-process 	avg: 33.44ms, max: 105.88ms, count: 39131
+proposal (since-start)	count: 1710254
+request-queue   	avg: 34.42ms, max: 106.07ms
+slow-path       	ratio: 0.00
+
+
+epoch: 1609, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1609: protocol = zyzzyva , throughput = 16680.09req/s ,
+ episode time = 0.59951717s, overall time = 1962.500094205141s , time-ms = 17960
+96673524
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1609
+{0} processCheckpoints, checkpointNum:  1609
+{0} Update last stable checkpoint to  1609
+{0} processCheckpoints, checkpointNum:  1609
+sending report for episode 1610, reportSequence=1610500
+notify learning agent for episode 1610, exchangeSequence=1610600
+epoch: 1610, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1610: protocol = zyzzyva , throughput = 15054.16req/s ,
+ episode time = 0.664268s, overall time = 1963.1643622219563s , time-ms = 179609
+6674189
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1610
+{0} processCheckpoints, checkpointNum:  1610
+{0} Update last stable checkpoint to  1610
+{0} processCheckpoints, checkpointNum:  1610
+sending report for episode 1611, reportSequence=1611500
+notify learning agent for episode 1611, exchangeSequence=1611600
+epoch: 1611, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1611: protocol = zyzzyva , throughput = 16032.68req/s ,
+ episode time = 0.623726s, overall time = 1963.7880882322788s , time-ms = 179609
+6674812
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1611
+{0} processCheckpoints, checkpointNum:  1611
+{0} Update last stable checkpoint to  1611
+{0} processCheckpoints, checkpointNum:  1611
+sending report for episode 1612, reportSequence=1612500
+notify learning agent for episode 1612, exchangeSequence=1612600
+epoch: 1612, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1612: protocol = zyzzyva , throughput = 14541.73req/s ,
+ episode time = 0.68767625s, overall time = 1964.4757644832134s , time-ms = 1796
+096675500
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1612
+{0} Update last stable checkpoint to  1612
+{0} processCheckpoints, checkpointNum:  1612
+{0} processCheckpoints, checkpointNum:  1612
+sending report for episode 1613, reportSequence=1613500
+notify learning agent for episode 1613, exchangeSequence=1613600
+epoch: 1613, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1613: protocol = zyzzyva , throughput = 12854.17req/s ,
+ episode time = 0.7779578s, overall time = 1965.253722280264s , time-ms = 179609
+6676279
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1613
+{0} processCheckpoints, checkpointNum:  1613
+{0} Update last stable checkpoint to  1613
+{0} processCheckpoints, checkpointNum:  1613
+22:44:36.331  Sending benchmark results to server.
+22:44:36.333  -- Node 0
+block-execute   	avg: 19.69us, max: 2.40ms, count: 4120
+current-episode 	value: 1614
+current-protocol	value: zyzzyva
+in-dark			value: false
+last-executed-sequence	num: 1614086
+message-process 	avg: 34.37ms, max: 124.49ms, count: 41196
+proposal (since-start)	count: 1715302
+request-queue   	avg: 35.20ms, max: 124.59ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 1614, reportSequence=1614500
+notify learning agent for episode 1614, exchangeSequence=1614600
+epoch: 1614, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1614: protocol = zyzzyva , throughput = 13361.03req/s ,
+ episode time = 0.7484455s, overall time = 1966.0021677911282s , time-ms = 17960
+96677027
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1614
+{0} processCheckpoints, checkpointNum:  1614
+{0} Update last stable checkpoint to  1614
+{0} processCheckpoints, checkpointNum:  1614
+sending report for episode 1615, reportSequence=1615500
+notify learning agent for episode 1615, exchangeSequence=1615600
+epoch: 1615, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1615: protocol = zyzzyva , throughput = 16119.73req/s ,
+ episode time = 0.6203577s, overall time = 1966.6225254833698s , time-ms = 17960
+96677648
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1615
+{0} processCheckpoints, checkpointNum:  1615
+{0} Update last stable checkpoint to  1615
+{0} processCheckpoints, checkpointNum:  1615
+sending report for episode 1616, reportSequence=1616500
+notify learning agent for episode 1616, exchangeSequence=1616600
+epoch: 1616, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1616: protocol = zyzzyva , throughput = 17385.25req/s ,
+ episode time = 0.5752002s, overall time = 1967.1977256834507s , time-ms = 17960
+96678223
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1616
+{0} processCheckpoints, checkpointNum:  1616
+{0} Update last stable checkpoint to  1616
+{0} processCheckpoints, checkpointNum:  1616
+sending report for episode 1617, reportSequence=1617500
+notify learning agent for episode 1617, exchangeSequence=1617600
+epoch: 1617, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1617: protocol = zyzzyva , throughput = 14062.51req/s ,
+ episode time = 0.71111065s, overall time = 1967.9088363349438s , time-ms = 1796
+096678934
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1617
+{0} processCheckpoints, checkpointNum:  1617
+{0} Update last stable checkpoint to  1617
+{0} processCheckpoints, checkpointNum:  1617
+sending report for episode 1618, reportSequence=1618500
+notify learning agent for episode 1618, exchangeSequence=1618600
+epoch: 1618, received next protocol: zyzzyva
+22:44:39.335  Sending benchmark results to server.
+22:44:39.336  -- Node 0
+block-execute   	avg: 18.80us, max: 3.18ms, count: 4538
+current-episode 	value: 1618
+current-protocol	value: zyzzyva
+in-dark			value: false
+last-executed-sequence	num: 1618696
+message-process 	avg: 30.90ms, max: 61.53ms, count: 45382
+proposal (since-start)	count: 1720488
+request-queue   	avg: 31.68ms, max: 61.75ms
+slow-path       	ratio: 0.00
+
+
+[EPISODE REPORT] episode 1618: protocol = zyzzyva , throughput = 17107.48req/s ,
+ episode time = 0.5845398s, overall time = 1968.4933761060238s , time-ms = 17960
+96679519
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1618
+{0} processCheckpoints, checkpointNum:  1618
+{0} Update last stable checkpoint to  1618
+{0} processCheckpoints, checkpointNum:  1618
+sending report for episode 1619, reportSequence=1619500
+notify learning agent for episode 1619, exchangeSequence=1619600
+epoch: 1619, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1619: protocol = zyzzyva , throughput = 16239.18req/s ,
+ episode time = 0.61579466s, overall time = 1969.1091707646847s , time-ms = 1796
+096680135
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1619
+{0} processCheckpoints, checkpointNum:  1619
+{0} Update last stable checkpoint to  1619
+{0} processCheckpoints, checkpointNum:  1619
+sending report for episode 1620, reportSequence=1620500
+notify learning agent for episode 1620, exchangeSequence=1620600
+epoch: 1620, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1620: protocol = zyzzyva , throughput = 17444.29req/s ,
+ episode time = 0.5732534s, overall time = 1969.682424157858s , time-ms = 179609
+6680709
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1620
+{0} processCheckpoints, checkpointNum:  1620
+{0} Update last stable checkpoint to  1620
+{0} processCheckpoints, checkpointNum:  1620
+sending report for episode 1621, reportSequence=1621500
+notify learning agent for episode 1621, exchangeSequence=1621600
+epoch: 1621, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1621: protocol = zyzzyva , throughput = 18320.44req/s ,
+ episode time = 0.5458384s, overall time = 1970.2282625734806s , time-ms = 17960
+96681255
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1621
+{0} processCheckpoints, checkpointNum:  1621
+{0} Update last stable checkpoint to  1621
+{0} processCheckpoints, checkpointNum:  1621
+sending report for episode 1622, reportSequence=1622500
+notify learning agent for episode 1622, exchangeSequence=1622600
+epoch: 1622, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1622: protocol = zyzzyva , throughput = 14791.46req/s ,
+ episode time = 0.67606586s, overall time = 1970.9043284356594s , time-ms = 1796
+096681931
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1622
+{0} Update last stable checkpoint to  1622
+{0} processCheckpoints, checkpointNum:  1622
+{0} processCheckpoints, checkpointNum:  1622
+sending report for episode 1623, reportSequence=1623500
+notify learning agent for episode 1623, exchangeSequence=1623600
+22:44:42.340  Sending benchmark results to server.
+22:44:42.341  -- Node 0
+block-execute   	avg: 17.30us, max: 645.75us, count: 4410
+current-episode 	value: 1623
+current-protocol	value: zyzzyva
+in-dark			value: false
+last-executed-sequence	num: 1623616
+message-process 	avg: 32.41ms, max: 85.82ms, count: 44094
+proposal (since-start)	count: 1726085
+request-queue   	avg: 33.08ms, max: 86.02ms
+slow-path       	ratio: 0.00
+
+
+epoch: 1623, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1623: protocol = zyzzyva , throughput = 14311.76req/s ,
+ episode time = 0.698726s, overall time = 1971.603054434061s , time-ms = 1796096
+682630
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1623
+{0} processCheckpoints, checkpointNum:  1623
+{0} Update last stable checkpoint to  1623
+{0} processCheckpoints, checkpointNum:  1623
+sending report for episode 1624, reportSequence=1624500
+notify learning agent for episode 1624, exchangeSequence=1624600
+epoch: 1624, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1624: protocol = zyzzyva , throughput = 18075.01req/s ,
+ episode time = 0.5532502s, overall time = 1972.156304627657s , time-ms = 179609
+6683183
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1624
+{0} processCheckpoints, checkpointNum:  1624
+{0} Update last stable checkpoint to  1624
+{0} processCheckpoints, checkpointNum:  1624
+sending report for episode 1625, reportSequence=1625500
+notify learning agent for episode 1625, exchangeSequence=1625600
+epoch: 1625, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1625: protocol = zyzzyva , throughput = 15586.98req/s ,
+ episode time = 0.64156103s, overall time = 1972.7978656589985s , time-ms = 1796
+096683825
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1625
+{0} processCheckpoints, checkpointNum:  1625
+{0} Update last stable checkpoint to  1625
+{0} processCheckpoints, checkpointNum:  1625
+sending report for episode 1626, reportSequence=1626500
+notify learning agent for episode 1626, exchangeSequence=1626600
+epoch: 1626, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1626: protocol = zyzzyva , throughput = 16535.47req/s ,
+ episode time = 0.6047604s, overall time = 1973.4026260674s , time-ms = 17960966
+84430
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1626
+{0} processCheckpoints, checkpointNum:  1626
+{0} Update last stable checkpoint to  1626
+{0} processCheckpoints, checkpointNum:  1626
+sending report for episode 1627, reportSequence=1627500
+notify learning agent for episode 1627, exchangeSequence=1627600
+epoch: 1627, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1627: protocol = zyzzyva , throughput = 17394.97req/s ,
+ episode time = 0.5748788s, overall time = 1973.9775048792362s , time-ms = 17960
+96685005
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1627
+{0} processCheckpoints, checkpointNum:  1627
+{0} Update last stable checkpoint to  1627
+{0} processCheckpoints, checkpointNum:  1627
+sending report for episode 1628, reportSequence=1628500
+notify learning agent for episode 1628, exchangeSequence=1628600
+22:44:45.343  Sending benchmark results to server.
+22:44:45.344  -- Node 0
+block-execute   	avg: 16.94us, max: 4.47ms, count: 5001
+current-episode 	value: 1628
+current-protocol	value: zyzzyva
+in-dark			value: false
+last-executed-sequence	num: 1628604
+message-process 	avg: 28.26ms, max: 73.09ms, count: 50010
+proposal (since-start)	count: 1731663
+request-queue   	avg: 28.86ms, max: 73.30ms
+slow-path       	ratio: 0.00
+
+
+epoch: 1628, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1628: protocol = zyzzyva , throughput = 17425.74req/s ,
+ episode time = 0.57386357s, overall time = 1974.551368445158s , time-ms = 17960
+96685579
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1628
+{0} processCheckpoints, checkpointNum:  1628
+{0} Update last stable checkpoint to  1628
+{0} processCheckpoints, checkpointNum:  1628
+sending report for episode 1629, reportSequence=1629500
+notify learning agent for episode 1629, exchangeSequence=1629600
+epoch: 1629, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1629: protocol = zyzzyva , throughput = 17343.70req/s ,
+ episode time = 0.5765782s, overall time = 1975.1279466450214s , time-ms = 17960
+96686156
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1629
+{0} processCheckpoints, checkpointNum:  1629
+{0} Update last stable checkpoint to  1629
+{0} processCheckpoints, checkpointNum:  1629
+sending report for episode 1630, reportSequence=1630500
+notify learning agent for episode 1630, exchangeSequence=1630600
+epoch: 1630, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1630: protocol = zyzzyva , throughput = 15823.63req/s ,
+ episode time = 0.6319664s, overall time = 1975.7599130570889s , time-ms = 17960
+96686788
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1630
+{0} processCheckpoints, checkpointNum:  1630
+{0} Update last stable checkpoint to  1630
+{0} processCheckpoints, checkpointNum:  1630
+sending report for episode 1631, reportSequence=1631500
+notify learning agent for episode 1631, exchangeSequence=1631600
+epoch: 1631, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1631: protocol = zyzzyva , throughput = 16273.97req/s ,
+ episode time = 0.61447835s, overall time = 1976.3743914067745s , time-ms = 1796
+096687403
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1631
+{0} processCheckpoints, checkpointNum:  1631
+{0} Update last stable checkpoint to  1631
+{0} processCheckpoints, checkpointNum:  1631
+sending report for episode 1632, reportSequence=1632500
+notify learning agent for episode 1632, exchangeSequence=1632600
+epoch: 1632, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1632: protocol = zyzzyva , throughput = 14988.49req/s ,
+ episode time = 0.6671788s, overall time = 1977.0415702164173s , time-ms = 17960
+96688070
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1632
+{0} processCheckpoints, checkpointNum:  1632
+{0} Update last stable checkpoint to  1632
+{0} processCheckpoints, checkpointNum:  1632
+sending report for episode 1633, reportSequence=1633500
+22:44:48.345  Sending benchmark results to server.
+22:44:48.346  -- Node 0
+block-execute   	avg: 15.19us, max: 1.29ms, count: 4845
+current-episode 	value: 1633
+current-protocol	value: zyzzyva
+in-dark			value: false
+last-executed-sequence	num: 1633549
+message-process 	avg: 29.24ms, max: 78.40ms, count: 48452
+proposal (since-start)	count: 1737330
+request-queue   	avg: 29.80ms, max: 78.66ms
+slow-path       	ratio: 0.00
+
+
+notify learning agent for episode 1633, exchangeSequence=1633600
+epoch: 1633, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1633: protocol = zyzzyva , throughput = 16590.83req/s ,
+ episode time = 0.60274273s, overall time = 1977.6443129479885s , time-ms = 1796
+096688673
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1633
+{0} processCheckpoints, checkpointNum:  1633
+{0} Update last stable checkpoint to  1633
+{0} processCheckpoints, checkpointNum:  1633
+sending report for episode 1634, reportSequence=1634500
+notify learning agent for episode 1634, exchangeSequence=1634600
+epoch: 1634, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1634: protocol = zyzzyva , throughput = 19282.02req/s ,
+ episode time = 0.5186178s, overall time = 1978.1629307568073s , time-ms = 17960
+96689192
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1634
+{0} processCheckpoints, checkpointNum:  1634
+{0} Update last stable checkpoint to  1634
+{0} processCheckpoints, checkpointNum:  1634
+sending report for episode 1635, reportSequence=1635500
+notify learning agent for episode 1635, exchangeSequence=1635600
+epoch: 1635, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1635: protocol = zyzzyva , throughput = 16607.19req/s ,
+ episode time = 0.6021489s, overall time = 1978.7650796473026s , time-ms = 17960
+96689794
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1635
+{0} processCheckpoints, checkpointNum:  1635
+{0} Update last stable checkpoint to  1635
+{0} processCheckpoints, checkpointNum:  1635
+sending report for episode 1636, reportSequence=1636500
+notify learning agent for episode 1636, exchangeSequence=1636600
+epoch: 1636, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1636: protocol = zyzzyva , throughput = 13494.00req/s ,
+ episode time = 0.74107015s, overall time = 1979.5061497986317s , time-ms = 1796
+096690535
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1636
+{0} processCheckpoints, checkpointNum:  1636
+{0} Update last stable checkpoint to  1636
+{0} processCheckpoints, checkpointNum:  1636
+sending report for episode 1637, reportSequence=1637500
+notify learning agent for episode 1637, exchangeSequence=1637600
+epoch: 1637, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1637: protocol = zyzzyva , throughput = 17538.07req/s ,
+ episode time = 0.5701881s, overall time = 1980.076337903738s , time-ms = 179609
+6691106
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1637
+{0} processCheckpoints, checkpointNum:  1637
+{0} Update last stable checkpoint to  1637
+{0} processCheckpoints, checkpointNum:  1637
+22:44:51.343  Sending benchmark results to server.
+22:44:51.343  -- Node 0
+block-execute   	avg: 15.25us, max: 507.83us, count: 4992
+current-episode 	value: 1638
+current-protocol	value: zyzzyva
+in-dark			value: false
+last-executed-sequence	num: 1638386
+message-process 	avg: 28.35ms, max: 49.91ms, count: 49925
+proposal (since-start)	count: 1742829
+request-queue   	avg: 29.00ms, max: 50.10ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 1638, reportSequence=1638500
+notify learning agent for episode 1638, exchangeSequence=1638600
+epoch: 1638, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1638: protocol = zyzzyva , throughput = 15780.63req/s ,
+ episode time = 0.63368833s, overall time = 1980.7100262343884s , time-ms = 1796
+096691740
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1638
+{0} processCheckpoints, checkpointNum:  1638
+{0} Update last stable checkpoint to  1638
+{0} processCheckpoints, checkpointNum:  1638
+sending report for episode 1639, reportSequence=1639500
+notify learning agent for episode 1639, exchangeSequence=1639600
+epoch: 1639, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1639: protocol = zyzzyva , throughput = 18031.25req/s ,
+ episode time = 0.5545928s, overall time = 1981.2646190226078s , time-ms = 17960
+96692294
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1639
+{0} processCheckpoints, checkpointNum:  1639
+{0} Update last stable checkpoint to  1639
+{0} processCheckpoints, checkpointNum:  1639
+sending report for episode 1640, reportSequence=1640500
+notify learning agent for episode 1640, exchangeSequence=1640600
+epoch: 1640, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1640: protocol = zyzzyva , throughput = 15275.91req/s ,
+ episode time = 0.65462565s, overall time = 1981.9192446768284s , time-ms = 1796
+096692949
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1640
+{0} processCheckpoints, checkpointNum:  1640
+{0} Update last stable checkpoint to  1640
+{0} processCheckpoints, checkpointNum:  1640
+sending report for episode 1641, reportSequence=1641500
+notify learning agent for episode 1641, exchangeSequence=1641600
+epoch: 1641, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1641: protocol = zyzzyva , throughput = 17789.34req/s ,
+ episode time = 0.56213444s, overall time = 1982.481379121542s , time-ms = 17960
+96693512
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1641
+{0} Update last stable checkpoint to  1641
+{0} processCheckpoints, checkpointNum:  1641
+{0} processCheckpoints, checkpointNum:  1641
+sending report for episode 1642, reportSequence=1642500
+notify learning agent for episode 1642, exchangeSequence=1642600
+epoch: 1642, received next protocol: zyzzyva
+{0} [ATTACK COST] time-ms=1796096694038 effective-ms=612652
+[EPISODE REPORT] episode 1642: protocol = zyzzyva , throughput = 16963.78req/s ,
+ episode time = 0.58949125s, overall time = 1983.0708703696728s , time-ms = 1796
+096694101
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1642
+{0} processCheckpoints, checkpointNum:  1642
+{0} Update last stable checkpoint to  1642
+{0} processCheckpoints, checkpointNum:  1642
+22:44:54.347  Sending benchmark results to server.
+22:44:54.348  -- Node 0
+block-execute   	avg: 17.84us, max: 5.89ms, count: 4842
+current-episode 	value: 1643
+current-protocol	value: zyzzyva
+in-dark			value: false
+last-executed-sequence	num: 1643437
+message-process 	avg: 28.45ms, max: 92.81ms, count: 48415
+proposal (since-start)	count: 1748436
+request-queue   	avg: 29.10ms, max: 92.99ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 1643, reportSequence=1643500
+notify learning agent for episode 1643, exchangeSequence=1643600
+epoch: 1643, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1643: protocol = zyzzyva , throughput = 18934.33req/s ,
+ episode time = 0.52814114s, overall time = 1983.5990115106106s , time-ms = 1796
+096694630
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1643
+{0} processCheckpoints, checkpointNum:  1643
+{0} Update last stable checkpoint to  1643
+{0} processCheckpoints, checkpointNum:  1643
+sending report for episode 1644, reportSequence=1644500
+notify learning agent for episode 1644, exchangeSequence=1644600
+epoch: 1644, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1644: protocol = zyzzyva , throughput = 15339.60req/s ,
+ episode time = 0.6519074s, overall time = 1984.2509188950062s , time-ms = 17960
+96695282
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1644
+{0} Update last stable checkpoint to  1644
+{0} processCheckpoints, checkpointNum:  1644
+{0} processCheckpoints, checkpointNum:  1644
+sending report for episode 1645, reportSequence=1645500
+notify learning agent for episode 1645, exchangeSequence=1645600
+epoch: 1645, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1645: protocol = zyzzyva , throughput = 15199.52req/s ,
+ episode time = 0.6579154s, overall time = 1984.9088343083858s , time-ms = 17960
+96695940
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1645
+{0} processCheckpoints, checkpointNum:  1645
+{0} Update last stable checkpoint to  1645
+{0} processCheckpoints, checkpointNum:  1645
+sending report for episode 1646, reportSequence=1646500
+notify learning agent for episode 1646, exchangeSequence=1646600
+epoch: 1646, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1646: protocol = zyzzyva , throughput = 9656.62req/s ,
+episode time = 1.0355592s, overall time = 1985.9443934857845s , time-ms = 179609
+6696976
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1646
+{0} processCheckpoints, checkpointNum:  1646
+{0} Update last stable checkpoint to  1646
+{0} processCheckpoints, checkpointNum:  1646
+22:44:57.348  Sending benchmark results to server.
+22:44:57.349  -- Node 0
+block-execute   	avg: 16.54us, max: 3.05ms, count: 5057
+current-episode 	value: 1647
+current-protocol	value: zyzzyva
+in-dark			value: false
+last-executed-sequence	num: 1647460
+message-process 	avg: 27.73ms, max: 70.93ms, count: 50572
+proposal (since-start)	count: 1753006
+request-queue   	avg: 28.15ms, max: 71.11ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 1647, reportSequence=1647500
+notify learning agent for episode 1647, exchangeSequence=1647600
+epoch: 1647, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1647: protocol = zyzzyva , throughput = 13499.12req/s ,
+ episode time = 0.7407889s, overall time = 1986.6851823627949s , time-ms = 17960
+96697716
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1647
+{0} Update last stable checkpoint to  1647
+{0} processCheckpoints, checkpointNum:  1647
+{0} processCheckpoints, checkpointNum:  1647
+sending report for episode 1648, reportSequence=1648500
+notify learning agent for episode 1648, exchangeSequence=1648600
+epoch: 1648, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1648: protocol = zyzzyva , throughput = 15063.90req/s ,
+ episode time = 0.6638387s, overall time = 1987.3490210473537s , time-ms = 17960
+96698381
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1648
+{0} processCheckpoints, checkpointNum:  1648
+{0} Update last stable checkpoint to  1648
+{0} processCheckpoints, checkpointNum:  1648
+sending report for episode 1649, reportSequence=1649500
+notify learning agent for episode 1649, exchangeSequence=1649600
+epoch: 1649, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1649: protocol = zyzzyva , throughput = 16231.07req/s ,
+ episode time = 0.61610216s, overall time = 1987.965123206377s , time-ms = 17960
+96698997
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1649
+{0} processCheckpoints, checkpointNum:  1649
+{0} Update last stable checkpoint to  1649
+{0} processCheckpoints, checkpointNum:  1649
+sending report for episode 1650, reportSequence=1650500
+notify learning agent for episode 1650, exchangeSequence=1650600
+epoch: 1650, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1650: protocol = zyzzyva , throughput = 9220.26req/s ,
+episode time = 1.0845685s, overall time = 1989.0496917068958s , time-ms = 179609
+6700082
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1650
+{0} processCheckpoints, checkpointNum:  1650
+{0} Update last stable checkpoint to  1650
+{0} processCheckpoints, checkpointNum:  1650
+22:45:00.350  Sending benchmark results to server.
+22:45:00.353  -- Node 0
+block-execute   	avg: 16.60us, max: 1.09ms, count: 4372
+current-episode 	value: 1651
+current-protocol	value: zyzzyva
+in-dark			value: false
+last-executed-sequence	num: 1651302
+message-process 	avg: 32.13ms, max: 119.09ms, count: 43717
+proposal (since-start)	count: 1757381
+request-queue   	avg: 32.87ms, max: 119.37ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 1651, reportSequence=1651500
+notify learning agent for episode 1651, exchangeSequence=1651600
+epoch: 1651, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1651: protocol = zyzzyva , throughput = 14422.46req/s ,
+ episode time = 0.69336313s, overall time = 1989.7430548369884s , time-ms = 1796
+096700775
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1651
+{0} processCheckpoints, checkpointNum:  1651
+{0} Update last stable checkpoint to  1651
+{0} processCheckpoints, checkpointNum:  1651
+sending report for episode 1652, reportSequence=1652500
+notify learning agent for episode 1652, exchangeSequence=1652600
+epoch: 1652, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1652: protocol = zyzzyva , throughput = 15908.65req/s ,
+ episode time = 0.62858874s, overall time = 1990.3716435730457s , time-ms = 1796
+096701404
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1652
+{0} processCheckpoints, checkpointNum:  1652
+{0} Update last stable checkpoint to  1652
+{0} processCheckpoints, checkpointNum:  1652
+sending report for episode 1653, reportSequence=1653500
+notify learning agent for episode 1653, exchangeSequence=1653600
+epoch: 1653, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1653: protocol = zyzzyva , throughput = 14652.91req/s ,
+ episode time = 0.6824581s, overall time = 1991.0541016757488s , time-ms = 17960
+96702087
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1653
+{0} processCheckpoints, checkpointNum:  1653
+{0} Update last stable checkpoint to  1653
+{0} processCheckpoints, checkpointNum:  1653
+sending report for episode 1654, reportSequence=1654500
+notify learning agent for episode 1654, exchangeSequence=1654600
+epoch: 1654, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1654: protocol = zyzzyva , throughput = 17211.90req/s ,
+ episode time = 0.5809934s, overall time = 1991.635095089674s , time-ms = 179609
+6702670
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1654
+{0} processCheckpoints, checkpointNum:  1654
+{0} Update last stable checkpoint to  1654
+{0} processCheckpoints, checkpointNum:  1654
+sending report for episode 1655, reportSequence=1655500
+notify learning agent for episode 1655, exchangeSequence=1655600
+epoch: 1655, received next protocol: zyzzyva
+22:45:03.351  Sending benchmark results to server.
+22:45:03.352  -- Node 0
+block-execute   	avg: 18.86us, max: 4.77ms, count: 3824
+current-episode 	value: 1655
+current-protocol	value: zyzzyva
+in-dark			value: false
+last-executed-sequence	num: 1655895
+message-process 	avg: 36.67ms, max: 157.41ms, count: 38246
+proposal (since-start)	count: 1762611
+request-queue   	avg: 37.48ms, max: 164.48ms
+slow-path       	ratio: 0.00
+
+
+[EPISODE REPORT] episode 1655: protocol = zyzzyva , throughput = 13590.57req/s ,
+ episode time = 0.73580456s, overall time = 1992.3708996474743s , time-ms = 1796
+096703406
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1655
+{0} processCheckpoints, checkpointNum:  1655
+{0} Update last stable checkpoint to  1655
+{0} processCheckpoints, checkpointNum:  1655
+sending report for episode 1656, reportSequence=1656500
+notify learning agent for episode 1656, exchangeSequence=1656600
+epoch: 1656, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1656: protocol = zyzzyva , throughput = 8884.90req/s ,
+episode time = 1.1255054s, overall time = 1993.496405094862s , time-ms = 1796096
+704531
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1656
+{0} processCheckpoints, checkpointNum:  1656
+{0} Update last stable checkpoint to  1656
+{0} processCheckpoints, checkpointNum:  1656
+sending report for episode 1657, reportSequence=1657500
+notify learning agent for episode 1657, exchangeSequence=1657600
+epoch: 1657, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1657: protocol = zyzzyva , throughput = 15589.46req/s ,
+ episode time = 0.64145905s, overall time = 1994.1378641426563s , time-ms = 1796
+096705173
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1657
+{0} processCheckpoints, checkpointNum:  1657
+{0} Update last stable checkpoint to  1657
+{0} processCheckpoints, checkpointNum:  1657
+sending report for episode 1658, reportSequence=1658500
+notify learning agent for episode 1658, exchangeSequence=1658600
+epoch: 1658, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1658: protocol = zyzzyva , throughput = 14342.84req/s ,
+ episode time = 0.6972121s, overall time = 1994.8350762426853s , time-ms = 17960
+96705870
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1658
+{0} processCheckpoints, checkpointNum:  1658
+{0} Update last stable checkpoint to  1658
+{0} processCheckpoints, checkpointNum:  1658
+sending report for episode 1659, reportSequence=1659500
+notify learning agent for episode 1659, exchangeSequence=1659600
+epoch: 1659, received next protocol: zyzzyva
+22:45:06.362  Sending benchmark results to server.
+22:45:06.363  -- Node 0
+block-execute   	avg: 18.66us, max: 3.16ms, count: 4389
+current-episode 	value: 1659
+current-protocol	value: zyzzyva
+in-dark			value: false
+last-executed-sequence	num: 1659821
+message-process 	avg: 32.19ms, max: 114.90ms, count: 43885
+proposal (since-start)	count: 1767115
+request-queue   	avg: 32.95ms, max: 115.08ms
+slow-path       	ratio: 0.00
+
+
+[EPISODE REPORT] episode 1659: protocol = zyzzyva , throughput = 16645.22req/s ,
+ episode time = 0.60077304s, overall time = 1995.4358492791653s , time-ms = 1796
+096706471
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1659
+{0} processCheckpoints, checkpointNum:  1659
+{0} Update last stable checkpoint to  1659
+{0} processCheckpoints, checkpointNum:  1659
+sending report for episode 1660, reportSequence=1660500
+notify learning agent for episode 1660, exchangeSequence=1660600
+epoch: 1660, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1660: protocol = zyzzyva , throughput = 15236.45req/s ,
+ episode time = 0.65632105s, overall time = 1996.0921703279018s , time-ms = 1796
+096707128
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1660
+{0} processCheckpoints, checkpointNum:  1660
+{0} Update last stable checkpoint to  1660
+{0} processCheckpoints, checkpointNum:  1660
+sending report for episode 1661, reportSequence=1661500
+notify learning agent for episode 1661, exchangeSequence=1661600
+epoch: 1661, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1661: protocol = zyzzyva , throughput = 16788.09req/s ,
+ episode time = 0.5956605s, overall time = 1996.6878308355808s , time-ms = 17960
+96707724
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1661
+{0} processCheckpoints, checkpointNum:  1661
+{0} Update last stable checkpoint to  1661
+{0} processCheckpoints, checkpointNum:  1661
+sending report for episode 1662, reportSequence=1662500
+notify learning agent for episode 1662, exchangeSequence=1662600
+epoch: 1662, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1662: protocol = zyzzyva , throughput = 10590.10req/s ,
+ episode time = 0.94427854s, overall time = 1997.632109373808s , time-ms = 17960
+96708668
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1662
+{0} processCheckpoints, checkpointNum:  1662
+{0} Update last stable checkpoint to  1662
+{0} processCheckpoints, checkpointNum:  1662
+sending report for episode 1663, reportSequence=1663500
+notify learning agent for episode 1663, exchangeSequence=1663600
+epoch: 1663, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1663: protocol = zyzzyva , throughput = 15785.63req/s ,
+ episode time = 0.63348776s, overall time = 1998.2655971348286s , time-ms = 1796
+096709302
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1663
+{0} processCheckpoints, checkpointNum:  1663
+{0} Update last stable checkpoint to  1663
+{0} processCheckpoints, checkpointNum:  1663
+22:45:09.361  Sending benchmark results to server.
+22:45:09.361  -- Node 0
+block-execute   	avg: 23.63us, max: 4.61ms, count: 3800
+current-episode 	value: 1664
+current-protocol	value: zyzzyva
+in-dark			value: false
+last-executed-sequence	num: 1664095
+message-process 	avg: 37.57ms, max: 153.74ms, count: 38001
+proposal (since-start)	count: 1772023
+request-queue   	avg: 38.47ms, max: 154.16ms
+slow-path       	ratio: 0.00
+
+
+sending report for episode 1664, reportSequence=1664500
+notify learning agent for episode 1664, exchangeSequence=1664600
+epoch: 1664, received next protocol: zyzzyva
+[EPISODE REPORT] episode 1664: protocol = zyzzyva , throughput = 15123.73req/s ,
+ episode time = 0.6612126s, overall time = 1998.926809757948s , time-ms = 179609
+6709963
+{0} nextProtocol = zyzzyva
+leader mode set to be stable for the next episode
+{0} processCheckpoints, checkpointNum:  1664
+{0} processCheckpoints, checkpointNum:  1664
+{0} Update last stable checkpoint to  1664
+{0} processCheckpoints, checkpointNum:  1664
+sending report for episode 1665, reportSequence=1665500
+notify learning agent for episode 1665, exchangeSequence=1665600
+^C*** shutting down gRPC server since JVM is shutting down
+*** server shut down
+jaywang@Mac code %

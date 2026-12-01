@@ -3,7 +3,7 @@
 # results folder already has a config.yaml. Summary appended to results/p3-summary.txt.
 # (Plain case statements: macOS ships bash 3.2, which has no associative arrays.)
 cd ~/BFTBrain
-caffeinate -i -t 36000 &>/dev/null &
+caffeinate -i -t 43200 &>/dev/null &
 CAF=$!
 
 args_for() { case $1 in orig) echo "";; forget) echo "--replay-buffer 50";; dwell) echo "--dwell 1";; probe) echo "--probe 1";; probe40) echo "--probe 1 --probe-cap 40";; esac; }
