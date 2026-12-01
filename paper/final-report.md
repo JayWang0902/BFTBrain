@@ -94,17 +94,17 @@ The selector cannot observe the attack under Prime, so it must test. We add a sm
 - **Forgetting does not escape.** A bounded buffer drops old samples only when new ones arrive. Once the selector stays on Prime, the "leaving Prime" models receive no new samples, so the stale belief never expires.
 - **The dwell period hurts everywhere.** Damping slows every switch, including switching away from a bad choice. Without an attack, an early exploratory switch to Prime was held for ~170 epochs (−30%). In the trap test it left Prime *during* the attack and wandered after it.
 
-**Probe-aware attackers.** The attacker knows the selector probes. *Hold* attacks whenever a vulnerable protocol runs; after the selector settles, this means only during probes. *Rebait* goes quiet once the selector has settled on Prime, so a probe can succeed, and attacks again 60 s after the selector has left Prime. Both are active from 180 s to the end. The table shows throughput from when the selector first settles on Prime until 1,980 s, and how long the attacker must still actually attack after that point (mean ± sd over 3 runs, except hold/original: 1 run).
+**Probe-aware attackers.** The attacker knows the selector probes. *Hold* attacks whenever a vulnerable protocol runs; after the selector settles, this means only during probes. *Rebait* goes quiet once the selector has settled on Prime, so a probe can succeed, and attacks again 60 s after the selector has left Prime. Both are active from 180 s to the end. The table shows throughput from when the selector first settles on Prime until 1,980 s (trap: after the attack), mean ± sd over 3 runs (hold/original: 1 run), and whether the attacker can stop attacking and keep the damage.
 
-| Attacker | Original | + probing | Attacker's further attack time (original → probing) |
+| Attacker | Original | + probing | Can the attacker stop and keep the damage? (original → probing) |
 | --- | --- | --- | --- |
-| Trap, then leave (after the attack) | 4,710 ± 73 | 13,481 ± 945 | 0 → 0 |
-| Rebait | 4,741 ± 72 | 6,833 ± 109 | 14 ± 5 s → 293 ± 42 s |
-| Hold | 4,652 | 4,565 ± 87 | 18 s → 67 ± 15 s |
+| Trap, then leave | 4,710 ± 73 | 13,481 ± 945 | Yes → **No**: back on Zyzzyva 216 ± 22 s after it stops |
+| Rebait | 4,741 ± 72 | 6,833 ± 109 | Yes → **No**: each time it goes quiet, the selector escapes |
+| Hold | 4,652 | 4,565 ± 87 | Yes → **No**: it must attack every probe until the end |
 
-- **Rebait does not pay.** Without probing, the selector is stranded and the attacker never needs to attack again. With probing, the selector escapes each time, and when re-attacked it returns to Prime within about a minute, because its exploration is already done. It is lured back several times, yet still averages 44% more than the original, and the attacker must keep attacking (~5 minutes instead of ~15 s).
-- **Hold is the attacker's best option, and it is harmless beyond the attack itself.** The selector stays on Prime, within 2% of the original, which also leaves Prime briefly to explore (that is the attacker's 18 s under the original). Prime is the best protocol while the attack lasts.
-- **Takeaway.** With probing, none of the attackers we tested pushes the selector below the best protocol for the ongoing attack. The attacker can keep the system on Prime only by staying and attacking.
+- **Rebait does not pay.** Without probing, the selector stays stranded once the attacker goes quiet. With probing, the selector escapes each time, and when re-attacked it returns to Prime within about a minute, because its exploration is already done. It is lured back several times, yet still averages 44% more than the original.
+- **Hold is the attacker's best option, and it is harmless beyond the attack itself.** The selector stays on Prime, within 2% of the original, and Prime is the best protocol while the attack lasts. The attacker gets this only by staying present and attacking throughout.
+- **Takeaway.** Without probing, bait-and-stay is asymmetric: a bounded attack (about 10 minutes) buys unbounded damage, and the attacker can leave. With probing, the damage lasts only as long as the attacker stays and attacks, and during that time the selector is on the best protocol for the ongoing attack.
 
 ## 7 Insights and future work
 
