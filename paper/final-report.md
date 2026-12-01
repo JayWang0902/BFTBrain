@@ -1,4 +1,4 @@
-# Baited and Stranded: Adaptation Lag as an Attack Surface in Learning-Based BFT Protocol Selection
+# Adversarial Analysis of Adaptive BFT Protocol Selection: Timing Attacks and Randomized Probing
 
 Jay Wang, David Jiang
 

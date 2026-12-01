@@ -1,4 +1,4 @@
-# Adaptation Lag as an Attack Surface in Learning-Based BFT Protocol Selection
+# Adversarial Analysis of Adaptive BFT Protocol Selection: Timing Attacks and Randomized Probing
 
 > Working draft. Written as we go; converted to LaTeX at the end.
 > Notes for us are in `> [TODO]` / `> [NOTE]` blocks. Every number cites the run folder under `results/` it came from.
