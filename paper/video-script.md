@@ -1,6 +1,6 @@
 # Video script (≤ 10 minutes)
 
-Spoken text is ~1,000 words: about 7.5 minutes at a normal pace (~135 words per minute), 8.5 at a slow one, which leaves time for pauses and slide changes. Each section lists the slide, the time budget, and what to say. Numbers match `paper/final-report.md`. Speaker split is a suggestion: Jay takes the problem and the attack (slides 1–6), David takes the defense and the conclusions (slides 7–12).
+Spoken text is ~930 words: about 7 minutes at a normal pace (~135 words per minute), 8.5 at a slow one (~110), which leaves time for pauses and slide changes. Each section lists the slide, the time budget, and what to say. Numbers match `paper/final-report.md`. Speaker split is a suggestion: Jay takes the problem and the attack (slides 1–6), David takes the defense and the conclusions (slides 7–12).
 
 ---
 
@@ -34,7 +34,7 @@ Spoken text is ~1,000 words: about 7.5 minutes at a normal pace (~135 words per 
 
 **On screen:** "~10 minutes to settle on Prime" and the three causes as short bullets.
 
-> First finding: BFTBrain does adapt, but slowly. It takes about 10 minutes to settle on Prime. Three reasons. One, forced exploration: every untried transition must be tried once, and under attack each try is a slow epoch. Two, from Prime the attack is invisible, so the model keeps trying to leave. Three, epochs are a fixed number of requests, so an attacked epoch lasts tens of seconds, and decisions slow down exactly when they matter.
+> First finding: BFTBrain does adapt, but slowly. It takes about 10 minutes to settle on Prime. It's slow because every exploration step under attack is a slow epoch, and from Prime the attack is invisible, so the model keeps trying to leave.
 >
 > An attacker can exploit this lag in two ways. If it switches on and off faster than the lag, BFTBrain never catches up and does about the same as never adapting. But the second way is worse.
 
@@ -44,7 +44,7 @@ Spoken text is ~1,000 words: about 7.5 minutes at a normal pace (~135 words per 
 
 > Here the attacker attacks for about 15 minutes, long enough for BFTBrain to settle on Prime, and then stops. Look at what happens after the shaded region: nothing. BFTBrain stays on Prime at about 4,700 requests per second, instead of about 18,000 on Zyzzyva. That's a 74% loss with no attack going on, and it happened in all three of our runs.
 >
-> Why? Under Prime, the measured leader slowness is zero whether or not the attacker is active. And during the attack, BFTBrain tried every way out of Prime and got hit each time, so it learned that leaving is bad. When the attack stops, its view of the world doesn't change, so its decision doesn't change. We also checked BFTBrain's other model structures; they don't avoid this.
+> Why? Under Prime, the measured leader slowness is zero whether or not the attacker is active. And during the attack, BFTBrain tried every way out of Prime and got hit each time, so it learned that leaving is bad. When the attack stops, its view of the world doesn't change, so its decision doesn't change.
 >
 > So this is a bounded attack, about 10 minutes, that buys unbounded damage. The attacker can just leave.
 
@@ -68,7 +68,7 @@ Spoken text is ~1,000 words: about 7.5 minutes at a normal pace (~135 words per 
 
 > Here's the same trap test with probing, in blue. A few probes fail during the attack, those are the small dips. The first probe after the attack ends succeeds, on average 216 seconds later, and the selector goes back to Zyzzyva. Across three runs it averages about 13,500 requests per second after the attack, versus 4,700 for the original.
 >
-> We compared it with two obvious alternatives. Forgetting, a bounded replay buffer, doesn't escape: once the selector stays on Prime, the models for leaving Prime get no new samples, so the old belief never expires. A dwell period, from the closest related work, BFTide, slows every switch, including leaving a bad choice, and costs throughput in every scenario, about 30% even with no attack. Probing is the only one that escapes the trap, does as well as the original under on/off attacks, and costs nothing without an attack.
+> We compared it with two obvious alternatives. Forgetting, a bounded replay buffer, doesn't escape: once the selector stays on Prime, the models for leaving Prime get no new samples, so the old belief never expires. A dwell period, from BFTide, slows every switch and costs about 30% even with no attack. Probing is the only one that escapes the trap, does as well as the original under on/off attacks, and costs nothing without an attack.
 
 ## Slide 10 — What if the attacker knows about probing? (7:40–8:40) · David
 
@@ -90,12 +90,12 @@ Spoken text is ~1,000 words: about 7.5 minutes at a normal pace (~135 words per 
 
 **On screen:** three next steps; thank you.
 
-> Next, we want to reproduce this on a real cluster, try weaker and different attacks, and make recovery faster; in a first run, a lower probe cap halved the recovery time. Thanks for watching.
+> Next, we want to reproduce this on a real cluster, try weaker and different attacks, and make recovery faster. Thanks for watching.
 
 ---
 
 ## Recording notes
 
-- Read it once with a timer. If you're over 9:30, cut the three-causes list on slide 5 to one sentence, and the dwell-period sentence on slide 9.
+- Read it once with a timer. If you're still over 9:30, drop the forgetting/dwell comparison on slide 9 and let the table speak.
 - Show Figure 1 twice: orange only on slide 6 (the problem), both lines on slide 9 (the fix). The same picture telling both halves of the story is the most memorable thing in the video.
 - Say numbers rounded, as written here; the exact means and spreads are in the report.
