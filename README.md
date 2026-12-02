@@ -1,3 +1,39 @@
+# Adversarial Analysis of Adaptive BFT Protocol Selection
+
+Jay Wang, David Jiang
+
+This repository is a fork of [BFTBrain](https://github.com/JeffersonQin/BFTBrain). We show that an attacker who only chooses *when* to slow the leader can steer BFTBrain's protocol selector: it adapts slowly (~10 minutes), and an attack that drives it onto Prime and then stops leaves it stuck there at −74% throughput ("bait-and-stay"). We propose *randomized probing with back-off*, which escapes the trap and costs nothing without an attack.
+
+**Read first:** [`paper/final-report.md`](paper/final-report.md) (the 4-page report). [`paper/draft-v2.md`](paper/draft-v2.md) has the longer write-up, with the run folder behind every number.
+
+## What we changed
+
+| File | Change |
+| --- | --- |
+| `code/src/com/gbft/framework/fault/SlowProposalFault.java` | Timed and protocol-aware attackers (on/off, trap, hold, rebait), with `[ATTACK STATE]` / `[ATTACK COST]` logging |
+| `code/learning/learning_agent.py` | Randomized probing (`--probe 1`), dwell baseline (`--dwell 1`); forgetting uses the existing `--replay-buffer 50`. Also a start-up race fix |
+| `exp/pilot/` | Experiment configs (attack schedules) |
+| `scripts/pilot_run.sh`, `scripts/run_phase3_matrix.sh` | Run one experiment / the whole matrix on one machine |
+| `scripts/analyze_*.py`, `scripts/plot_trap.py` | Analysis and Figure 1 |
+| `results/` | Raw outputs of every run we report (`p3-<scenario>-<system>[-r2/-r3]`, plus earlier pilot and phase-2/3 runs) |
+| `paper/`, `reports/` | Report, drafts, video script, progress reports |
+
+## Reproducing
+
+Setup and single runs: [`LOCAL_SETUP.md`](LOCAL_SETUP.md). The main matrix (scenarios `trap`, `onoff`, `noattack`, `hold`, `rebait` × systems `orig`, `forget`, `dwell`, `probe`):
+
+```bash
+RUNS="trap:orig trap:probe onoff:orig onoff:probe" scripts/run_phase3_matrix.sh
+```
+
+Then `.venv/bin/python scripts/analyze_repeats.py` prints the tables of the report. Each run takes 15–35 minutes; all our runs used one laptop.
+
+Folders whose name contains `invalid` are kept for the record and are not used in the report (see `paper/draft-v2.md`).
+
+---
+
+*The original BFTBrain README follows.*
+
 # BFTBrain
 
 ## Mode 1 - No switching

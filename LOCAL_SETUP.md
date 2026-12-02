@@ -1,21 +1,26 @@
 # Running BFTBrain on one machine (our project setup)
 
-Everything for our project lives on the `attack-pilot` branch. The original README covers CloudLab; this file covers a single laptop.
+The original README covers CloudLab; this file covers a single laptop, which is how all our runs were done.
 
 ## Where things are
 
 | Path | What |
 | --- | --- |
-| `paper/draft-v2.md` | Paper draft, current working version (`draft-v1.md` = snapshot at the intermediate report) |
-| `reports/` | Progress reports: `progress-report-2026-11.*` = submitted intermediate report, `progress-report-v2.md` = working version |
+| `paper/final-report.md` | Final report |
+| `paper/draft-v2.md` | Longer write-up with the run folder behind every number (`draft-v1.md` = snapshot at the intermediate report) |
+| `paper/video-script.md` | Video script |
+| `reports/` | Progress reports: `progress-report-2026-11.*` = submitted intermediate report, `progress-report-v2.md` = later update |
 | `exp/pilot/` | Configs for our experiments |
 | `results/<run>/` | Outputs of each run: config, logs, benchmarks, learning-agent CSVs |
 | `scripts/pilot_run.sh` | Runs one unattended experiment and collects outputs |
+| `scripts/run_phase3_matrix.sh` | Runs a list of scenario × system experiments back to back |
 | `scripts/analyze_pilot.py` | Per-minute protocol share and throughput for a run |
+| `scripts/analyze_repeats.py` | Means ± sd over the 3 repeats (report tables) |
+| `scripts/plot_trap.py` | Figure 1 |
 
 ## One-time setup (macOS)
 
-1. Clone to `~/BFTBrain` (scripts assume this path) and check out `attack-pilot`.
+1. Clone to `~/BFTBrain` (scripts assume this path).
 2. Tools: `brew install maven tmux`, and a JDK 20 (the code needs exactly 20, e.g. Temurin 20.0.2) unpacked under `~/bft-tools/`.
 3. Python env for the learning agents:
 
