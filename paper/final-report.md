@@ -2,7 +2,7 @@
 
 Jay Wang, David Jiang
 
-> Draft of the final report (≤ 4 pages). Details and run folders are in `paper/draft-v2.md`. Key cells are means ± standard deviation over 3 runs (`scripts/analyze_repeats.py`); other cells are single runs.
+Code, data and analysis scripts: https://github.com/JayWang0902/BFTBrain
 
 ## Abstract
 
